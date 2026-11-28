@@ -101,7 +101,7 @@ Base Rent: $1,613
 2 Beds
 2 Baths
 1,045 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 Second Floor
 Amenities
 Redesigned Interior
@@ -117,7 +117,7 @@ Base Rent: $1,218
 1 Bed
 1 Bath
 800 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -134,7 +134,7 @@ Base Rent: $1,218
 1 Bed
 1 Bath
 800 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -281,10 +281,10 @@ Apply Now
 Rent Calc
 Unit #151537
 Monthly price from
-$1,266
+$1,271
 including fees
 Details
-Base Rent: $1,248
+Base Rent: $1,253
 1 Bed
 1 Bath
 800 Sq. Ft.
@@ -315,10 +315,10 @@ Apply Now
 Rent Calc
 Unit #151527
 Monthly price from
-$1,276
+$1,281
 including fees
 Details
-Base Rent: $1,258
+Base Rent: $1,263
 1 Bed
 1 Bath
 800 Sq. Ft.
@@ -344,23 +344,6 @@ Available Dec. 26, 2026
 First Floor
 Amenities
 Premium Yard
-Washer and Dryer
-Apply Now
-Rent Calc
-Unit #040436
-Monthly price from
-$1,361
-including fees
-Details
-Base Rent: $1,343
-1 Bed
-1 Bath
-844 Sq. Ft.
-Available Jan. 2, 2027
-Third Floor
-Amenities
-Vaulted Ceiling
-Redesigned Interior
 Washer and Dryer
 Apply Now
 Rent Calc
@@ -436,10 +419,10 @@ Apply Now
 Rent Calc
 Unit #101034
 Monthly price from
-$1,531
+$1,526
 including fees
 Details
-Base Rent: $1,513
+Base Rent: $1,508
 2 Beds
 2 Baths
 1,045 Sq. Ft.
@@ -466,10 +449,10 @@ Apply Now
 Rent Calc
 Unit #141426
 Monthly price from
-$1,236
+$1,241
 including fees
 Details
-Base Rent: $1,218
+Base Rent: $1,223
 1 Bed
 1 Bath
 844 Sq. Ft.
@@ -482,10 +465,10 @@ Apply Now
 Rent Calc
 Unit #202032
 Monthly price from
-$1,351
+$1,356
 including fees
 Details
-Base Rent: $1,333
+Base Rent: $1,338
 1 Bed
 1 Bath
 844 Sq. Ft.

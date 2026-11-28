@@ -131,9 +131,6 @@ Community Fee Guide
 
 Whether you're a current resident or an interested prospect, we want to make it easy to understand what your rent includes and what may constitute additional fees. To help with this, we've created a fee list below so you can quickly see what fees may apply in addition to your base rent.
 
-A place to call home.
-Floorplans
-Book a Tour
 The Bowie
 311 Bowie Street
 Austin, TX 78703
@@ -367,7 +364,7 @@ Check Availability
 Floor 24
 1121 sq. ft.
 Starting at $3,963
-Available Nov 28
+Available Now
 View on Map
 Lease Now
 #2314
@@ -774,7 +771,7 @@ Lease Now
 Floor 24
 534 sq. ft.
 Starting at $2,214
-Available Nov 28
+Available Now
 View on Map
 Lease Now
 #2011
@@ -972,7 +969,7 @@ Check Availability
 Floor 13
 1092 sq. ft.
 Starting at $3,662
-Available Nov 28
+Available Now
 View on Map
 Lease Now
 #2708
@@ -1262,7 +1259,7 @@ Check Availability
 Floor 26
 703 sq. ft.
 Starting at $2,686
-Available Nov 28
+Available Now
 View on Map
 Lease Now
 #2016
@@ -1354,7 +1351,7 @@ Check Availability
 Floor 27
 1206 sq. ft.
 Starting at $4,184
-Available Nov 28
+Available Now
 View on Map
 Lease Now
 #3107
@@ -1446,7 +1443,7 @@ Check Availability
 Floor 12
 1148 sq. ft.
 Starting at $3,963
-Available Nov 28
+Available Now
 View on Map
 Lease Now
 #1503
@@ -1542,18 +1539,18 @@ A4b
 Starting at $2,753
 Book a Tour
 Check Availability
-#2807
-Floor 28
-842 sq. ft.
-Starting at $3,172
-Available Now
-View on Map
-Lease Now
 #1508
 Floor 15
 842 sq. ft.
 Starting at $2,901
 Available Dec 02
+View on Map
+Lease Now
+#2807
+Floor 28
+842 sq. ft.
+Starting at $3,184
+Available Dec 04
 View on Map
 Lease Now
 #1007
@@ -1680,7 +1677,7 @@ Lease Now
 Floor 11
 837 sq. ft.
 Starting at $2,842
-Available Nov 28
+Available Now
 View on Map
 Lease Now
 #3011

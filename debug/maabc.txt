@@ -116,7 +116,7 @@ Base Rent: $2,390
 2 Beds
 2.5 Baths
 1,230 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 1st Floor
 Amenities
 Two Car Garage
@@ -134,7 +134,7 @@ Base Rent: $2,265
 2 Beds
 2.5 Baths
 1,230 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 1st Floor
 Amenities
 Two Car Garage
@@ -153,7 +153,7 @@ Base Rent: $2,660
 3 Beds
 3.5 Baths
 1,545 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 1st Floor
 Amenities
 Tandem Garage
@@ -172,7 +172,7 @@ Base Rent: $2,120
 2 Beds
 2.5 Baths
 1,274 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 1st Floor
 Amenities
 Tandem Garage
@@ -201,10 +201,10 @@ Apply Now
 Rent Calc
 Unit #223
 Monthly price from
-$2,328
+$2,323
 including fees
 Details
-Base Rent: $2,310
+Base Rent: $2,305
 2 Beds
 2.5 Baths
 1,274 Sq. Ft.
@@ -219,10 +219,10 @@ Apply Now
 Rent Calc
 Unit #2031
 Monthly price from
-$2,058
+$2,053
 including fees
 Details
-Base Rent: $2,040
+Base Rent: $2,035
 1 Bed
 1 Bath
 837 Sq. Ft.
@@ -273,10 +273,10 @@ Apply Now
 Rent Calc
 Unit #121
 Monthly price from
-$2,503
+$2,498
 including fees
 Details
-Base Rent: $2,485
+Base Rent: $2,480
 2 Beds
 2.5 Baths
 1,230 Sq. Ft.

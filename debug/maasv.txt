@@ -116,7 +116,7 @@ Base Rent: $1,728
 2 Baths
 1,352 Sq. Ft.
 High-Speed WiFi
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -133,7 +133,7 @@ Base Rent: $1,378
 1 Bath
 912 Sq. Ft.
 High-Speed WiFi
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -150,7 +150,7 @@ Base Rent: $1,213
 1 Bath
 740 Sq. Ft.
 High-Speed WiFi
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 Second Floor
 Amenities
 Kitchen & Bath Upgrades
@@ -167,7 +167,7 @@ Base Rent: $1,418
 1 Bath
 838 Sq. Ft.
 High-Speed WiFi
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 First Floor
 Amenities
 Pool Location
@@ -186,7 +186,7 @@ Base Rent: $1,638
 2 Baths
 1,352 Sq. Ft.
 High-Speed WiFi
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -245,10 +245,10 @@ Rent Calc
 Unit #04417
 Special Offer
 Monthly price from
-$1,671
+$1,666
 including fees
 Details
-Base Rent: $1,568
+Base Rent: $1,563
 2 Beds
 2 Baths
 1,069 Sq. Ft.
@@ -279,10 +279,10 @@ Apply Now
 Rent Calc
 Unit #111121
 Monthly price from
-$1,366
+$1,361
 including fees
 Details
-Base Rent: $1,263
+Base Rent: $1,258
 1 Bed
 1 Bath
 838 Sq. Ft.
@@ -294,10 +294,10 @@ Apply Now
 Rent Calc
 Unit #02216
 Monthly price from
-$1,361
+$1,356
 including fees
 Details
-Base Rent: $1,258
+Base Rent: $1,253
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -313,10 +313,10 @@ Apply Now
 Rent Calc
 Unit #05511
 Monthly price from
-$1,891
+$1,886
 including fees
 Details
-Base Rent: $1,788
+Base Rent: $1,783
 3 Beds
 2 Baths
 1,352 Sq. Ft.

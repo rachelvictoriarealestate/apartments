@@ -40,156 +40,6 @@ All
 3+ bedrooms
 All filters
 
-A2
-
-1 bed
-·
-1 bath
-·
-788 sq. ft.
-
-Total from
-$1,149
-
-Base rent from $1,088
-
-Unit | Building
-
-Lease
-
-Total
-
-Base Rent
-
-Available
-
-Unit 2534
-
-25
-
-12 mo
-
-$1,149
-
-$1,088
-
-January 30th, 2027
-View details
-, Unit 2534
-
-Unit 3021
-
-30
-
-12 mo
-
-$1,339
-
-$1,278
-
-January 17th, 2027
-View details
-, Unit 3021
-
-Unit 0224
-
-2
-
-12 mo
-
-$1,349
-
-$1,288
-
-January 27th, 2027
-View details
-, Unit 0224
-
-Unit 2531
-
-25
-
-12 mo
-
-$1,364
-
-$1,303
-
-January 27th, 2027
-View details
-, Unit 2531
-
-Unit 3034
-
-30
-
-12 mo
-
-$1,369
-
-$1,308
-
-February 3rd, 2027
-View details
-, Unit 3034
-
-Unit 2211
-
-22
-
-14 mo
-
-$1,394
-
-$1,333
-
-Now
-View details
-, Unit 2211
-
-Unit 4014
-
-40
-
-12 mo
-
-$1,434
-
-$1,373
-
-January 16th, 2027
-View details
-, Unit 4014
-
-Unit 2512
-
-25
-
-12 mo
-
-$1,434
-
-$1,373
-
-January 2nd, 2027
-View details
-, Unit 2512
-
-Unit 4012
-
-40
-
-14 mo
-
-$1,549
-
-$1,488
-
-Now
-View details
-, Unit 4012
-Show 9 available
-
 A3
 
 1 bed
@@ -382,6 +232,142 @@ View details
 , Unit 1917
 Show 12 available
 
+A2
+
+1 bed
+·
+1 bath
+·
+788 sq. ft.
+
+Total from
+$1,339
+
+Base rent from $1,278
+
+Unit | Building
+
+Lease
+
+Total
+
+Base Rent
+
+Available
+
+Unit 3021
+
+30
+
+12 mo
+
+$1,339
+
+$1,278
+
+January 17th, 2027
+View details
+, Unit 3021
+
+Unit 0224
+
+2
+
+12 mo
+
+$1,349
+
+$1,288
+
+January 27th, 2027
+View details
+, Unit 0224
+
+Unit 2531
+
+25
+
+12 mo
+
+$1,364
+
+$1,303
+
+January 27th, 2027
+View details
+, Unit 2531
+
+Unit 3034
+
+30
+
+12 mo
+
+$1,369
+
+$1,308
+
+February 3rd, 2027
+View details
+, Unit 3034
+
+Unit 2211
+
+22
+
+14 mo
+
+$1,394
+
+$1,333
+
+Now
+View details
+, Unit 2211
+
+Unit 4014
+
+40
+
+12 mo
+
+$1,434
+
+$1,373
+
+January 16th, 2027
+View details
+, Unit 4014
+
+Unit 2512
+
+25
+
+12 mo
+
+$1,434
+
+$1,373
+
+January 2nd, 2027
+View details
+, Unit 2512
+
+Unit 4012
+
+40
+
+14 mo
+
+$1,544
+
+$1,483
+
+Now
+View details
+, Unit 4012
+Show 8 available
+
 A1
 
 1 bed
@@ -425,9 +411,9 @@ Unit 1322
 
 14 mo
 
-$1,568
+$1,563
 
-$1,507
+$1,502
 
 Now
 View details
@@ -517,7 +503,7 @@ Unit 0125
 
 1
 
-12 mo
+13 mo
 
 $1,622
 
@@ -545,7 +531,7 @@ Unit 0625
 
 6
 
-12 mo
+15 mo
 
 $1,627
 
@@ -559,7 +545,7 @@ Unit 1928
 
 19
 
-12 mo
+13 mo
 
 $1,637
 
@@ -601,7 +587,7 @@ Unit 1914
 
 19
 
-12 mo
+13 mo
 
 $1,706
 
@@ -629,7 +615,7 @@ Unit 1911
 
 19
 
-12 mo
+13 mo
 
 $1,718
 
@@ -681,7 +667,7 @@ Unit 2424
 
 24
 
-12 mo
+13 mo
 
 $1,716
 
@@ -723,7 +709,7 @@ Unit 1432
 
 14
 
-12 mo
+13 mo
 
 $1,767
 
@@ -785,7 +771,7 @@ $1,857
 
 $1,796
 
-November 28th, 2026
+Now
 View details
 , Unit 1411
 
@@ -971,11 +957,25 @@ $2,383
 January 30th, 2027
 View details
 , Unit 0934
+
+Unit 3613
+
+36
+
+12 mo
+
+$2,804
+
+$2,743
+
+February 1st, 2027
+View details
+, Unit 3613
 Apply now
 Contact leasing office
 Office hours
 Today
-9:00am - 6:00pm
+10:00am - 5:00pm
 
 Costs and pricing
 
@@ -1107,78 +1107,6 @@ Submit
 
 By clicking "Submit," you consent to receive email communications from Greystar solely in connection with your inquiry and the specific property you have expressed interest in. You confirm that the contact information provided is your own. Your information will be processed in accordance with our Global Privacy Policy. You may unsubscribe from these communications at any time by clicking the unsubscribe link or replying "unsubscribe" to any message.
 
-Similar communities
-
-Similar communities
-
-You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
-
-Jovie Belterra
-167 Hargraves Dr, Austin, TX 78737
-
-12 month lease from
-$1,807
-
-Base rent from $1,699
-
-New Listing
-Anthem at Ledge Stone
-383 Rocky Ridge Trail, Austin, TX 78737
-
-18 month lease from
-$1,185
-
-Base rent from $1,075
-
-Alexan Garza Ranch
-4009 Sabio Drive, Austin, TX 78749
-
-15 month lease from
-$1,415
-
-Base rent from $1,354
-
-Barton Creek Villas
-2716 Barton Creek Blvd., Austin, TX 78735
-
-Contact the community for more information on price and availability
-
-Renovated
-Sonora Apartments & Homes
-8350 W US HWY 290, Austin, TX 78736
-
-Contact the community for more information on price and availability
-
-New Listing
-Broadstone North Lamar
-6709 N. Lamar Blvd, Austin, TX 78752
-
-12 month lease from
-$1,453
-
-Base rent from $1,355
-
-Specials
-The Mia
-14305 Tandem Blvd, Austin, TX 78728
-
-12 month lease from
-$1,539
-
-Base rent from $1,399
-
-Move In Specials
-Overture Arboretum
-10600 Jollyville Road, Austin, TX 78759
-
-12 month lease from
-$3,012
-
-Base rent from $2,950
-
-Active Adult
-1 of 7
-Search Greystar Communities
 Find a rental
 Search for homes
 Homes to rent

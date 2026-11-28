@@ -107,7 +107,7 @@ Base Rent: $2,390
 2 Beds
 2 Baths
 1,252 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 2nd Floor
 Amenities
 Double Vanity
@@ -125,7 +125,7 @@ Base Rent: $2,125
 2 Beds
 2 Baths
 966 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 2nd Floor
 Amenities
 Washer and Dryer
@@ -143,29 +143,13 @@ Base Rent: $1,550
 1 Bed
 1 Bath
 505 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 4th Floor
 Amenities
 City View
 Washer and Dryer
 Phase 2 1B
 Show more
-Apply Now
-Rent Calc
-Unit #2017
-Monthly price from
-$1,450
-including fees
-Details
-Base Rent: $1,410
-1 Bed
-1 Bath
-593 Sq. Ft.
-Available Nov. 27, 2026
-2nd Floor
-Amenities
-Medium Balcony
-Smart Home Technology
 Apply Now
 Rent Calc
 Unit #2025
@@ -178,31 +162,12 @@ Base Rent: $1,460
 1 Bed
 1 Bath
 593 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 2nd Floor
 Amenities
 Medium Balcony
 RENW Washer and Dryer
 Smart Home Technology
-Apply Now
-Rent Calc
-Unit #II 328
-Special Offer
-Monthly price from
-$1,460
-including fees
-Details
-Base Rent: $1,420
-1 Bed
-1 Bath
-505 Sq. Ft.
-Available Nov. 27, 2026
-2nd Floor
-Amenities
-Washer and Dryer
-Phase 2 1B
-Smart Home Technology
-Show more
 Apply Now
 Rent Calc
 Unit #1067
@@ -215,7 +180,7 @@ Base Rent: $2,360
 2 Beds
 2 Baths
 1,146 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 1st Floor
 Amenities
 Double Vanity
@@ -234,7 +199,7 @@ Base Rent: $1,975
 2 Beds
 2 Baths
 986 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 3rd Floor
 Amenities
 Medium Balcony
@@ -253,7 +218,7 @@ Base Rent: $2,430
 2 Beds
 2 Baths
 1,190 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 2nd Floor
 Amenities
 City View
@@ -271,7 +236,7 @@ Base Rent: $2,390
 2 Beds
 2 Baths
 1,130 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 Amenities
 Washer and Dryer
 Double Vanity
@@ -288,7 +253,7 @@ Base Rent: $1,555
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 1st Floor
 Amenities
 Washer and Dryer
@@ -306,7 +271,7 @@ Base Rent: $1,420
 1 Bed
 1 Bath
 505 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 2nd Floor
 Amenities
 Washer and Dryer
@@ -325,7 +290,7 @@ Base Rent: $2,015
 2 Beds
 2 Baths
 986 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 1st Floor
 Amenities
 Large Balcony
@@ -343,7 +308,7 @@ Base Rent: $2,005
 2 Beds
 2 Baths
 986 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 4th Floor
 Amenities
 Medium Balcony
@@ -361,7 +326,7 @@ Base Rent: $1,550
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 1st Floor
 Amenities
 Pool View
@@ -379,7 +344,7 @@ Base Rent: $1,525
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 1st Floor
 Amenities
 Washer and Dryer
@@ -397,7 +362,7 @@ Base Rent: $1,515
 1 Bed
 1 Bath
 601 Sq. Ft.
-Available Nov. 27, 2026
+Available Nov. 28, 2026
 4th Floor
 Amenities
 Pool View
@@ -1005,10 +970,10 @@ Apply Now
 Rent Calc
 Unit #2007
 Monthly price from
-$1,655
+$1,660
 including fees
 Details
-Base Rent: $1,615
+Base Rent: $1,620
 1 Bed
 1 Bath
 713 Sq. Ft.
@@ -1022,10 +987,10 @@ Apply Now
 Rent Calc
 Unit #3008
 Monthly price from
-$1,810
+$1,815
 including fees
 Details
-Base Rent: $1,770
+Base Rent: $1,775
 1 Bed
 1 Bath
 888 Sq. Ft.

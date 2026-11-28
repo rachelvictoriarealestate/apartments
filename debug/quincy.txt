@@ -1,9 +1,11 @@
 === LIST https://quincyatx.com/floorplans/
 Your Privacy Choices
 
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy.
+We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy. Please review your choices.
 
-I understand
+Accept All
+Customize Settings
+Reject All
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
 Skip to main content
@@ -100,10 +102,10 @@ Floor
 0 avail
 Floor
 24
-1 avail
+0 avail
 Floor
 25
-2 avail
+1 avail
 Floor
 26
 3 avail
@@ -133,8 +135,8 @@ Studio
 
 Floor Plan layout: S2
 
-$2,115 /mo*
-15 months$1,952 Base Rent
+$2,120 /mo*
+16 months$1,957 Base Rent
 
 S1
 
@@ -221,7 +223,7 @@ Lease Violation Fee
 Non-Sufficient Funds Fee	$30.00	Per Occurrence	Situational
 Transfer Fee 
 	$500.00 - $2,000.00	Per Occurrence	Situational
-Date of Issuance: 11/27/2026
+Date of Issuance: 11/28/2026
 Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
  Download PDF
 The Quincy
@@ -449,11 +451,7 @@ Guided Tours
 91 Red River St.
 Austin, TX 78701
 Select a Date
-November 2026
-Sun
-29
-Mon
-30
+December 2026
 Tue
 1
 Wed
@@ -508,7 +506,9 @@ Sat
 26
 Sun
 27
-November
+Mon
+28
+December
 Sun
 Mon
 Tue
@@ -516,6 +516,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -546,6 +548,7 @@ Sat
 28
 29
 30
+31
 1
 2
 3
@@ -555,14 +558,20 @@ Sat
 7
 8
 9
-10
-11
-12
 Choose a Time
-Sunday, November 29, 2026
+Tuesday, December 1, 2026
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
 2:00 pm
 2:30 pm
 3:00 pm
+3:30 pm
+4:00 pm
+4:30 pm
+5:00 pm
 Next
 Select Your Tour
 Back
@@ -673,9 +682,9 @@ Studio
 1 bath
 415 sq. ft.
 Only 1 left!
-$2,115 /mo*
-15 months
-$1,952 Base Rent
+$2,120 /mo*
+16 months
+$1,957 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -783,9 +792,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 12
 415 sq. ft.
-$2,115 /mo*
-15 months
-$1,952 Base Rent
+$2,120 /mo*
+16 months
+$1,957 Base Rent
 Available Jan 15
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -819,11 +828,7 @@ Guided Tours
 91 Red River St.
 Austin, TX 78701
 Select a Date
-November 2026
-Sun
-29
-Mon
-30
+December 2026
 Tue
 1
 Wed
@@ -878,7 +883,9 @@ Sat
 26
 Sun
 27
-November
+Mon
+28
+December
 Sun
 Mon
 Tue
@@ -886,6 +893,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -916,6 +925,7 @@ Sat
 28
 29
 30
+31
 1
 2
 3
@@ -925,14 +935,20 @@ Sat
 7
 8
 9
-10
-11
-12
 Choose a Time
-Sunday, November 29, 2026
+Tuesday, December 1, 2026
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
 2:00 pm
 2:30 pm
 3:00 pm
+3:30 pm
+4:00 pm
+4:30 pm
+5:00 pm
 Next
 Select Your Tour
 Back
@@ -1042,10 +1058,10 @@ S4
 Studio
 1 bath
 519 sq. ft.
-Only 3 left!
-$2,359 - $2,950 /mo*
+Only 2 left!
+$2,427 - $2,950 /mo*
 16 months
-$2,196 - $2,787 Base Rent
+$2,264 - $2,787 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -1157,21 +1173,13 @@ $2,950 /mo*
 8 months
 $2,787 Base Rent
 Available Now
-#2503
-Building 1
-Floor 25
-519 sq. ft.
-$2,359 /mo*
-16 months
-$2,196 Base Rent
-Available Dec 05
 #2603
 Building 1
 Floor 26
 519 sq. ft.
-$2,421 /mo*
-15 months
-$2,258 Base Rent
+$2,427 /mo*
+16 months
+$2,264 Base Rent
 Available Jan 21
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -1205,11 +1213,7 @@ Guided Tours
 91 Red River St.
 Austin, TX 78701
 Select a Date
-November 2026
-Sun
-29
-Mon
-30
+December 2026
 Tue
 1
 Wed
@@ -1264,7 +1268,9 @@ Sat
 26
 Sun
 27
-November
+Mon
+28
+December
 Sun
 Mon
 Tue
@@ -1272,6 +1278,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -1302,6 +1310,7 @@ Sat
 28
 29
 30
+31
 1
 2
 3
@@ -1311,14 +1320,20 @@ Sat
 7
 8
 9
-10
-11
-12
 Choose a Time
-Sunday, November 29, 2026
+Tuesday, December 1, 2026
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
 2:00 pm
 2:30 pm
 3:00 pm
+3:30 pm
+4:00 pm
+4:30 pm
+5:00 pm
 Next
 Select Your Tour
 Back
@@ -1575,11 +1590,7 @@ Guided Tours
 91 Red River St.
 Austin, TX 78701
 Select a Date
-November 2026
-Sun
-29
-Mon
-30
+December 2026
 Tue
 1
 Wed
@@ -1634,7 +1645,9 @@ Sat
 26
 Sun
 27
-November
+Mon
+28
+December
 Sun
 Mon
 Tue
@@ -1642,6 +1655,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -1672,6 +1687,7 @@ Sat
 28
 29
 30
+31
 1
 2
 3
@@ -1681,14 +1697,20 @@ Sat
 7
 8
 9
-10
-11
-12
 Choose a Time
-Sunday, November 29, 2026
+Tuesday, December 1, 2026
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
 2:00 pm
 2:30 pm
 3:00 pm
+3:30 pm
+4:00 pm
+4:30 pm
+5:00 pm
 Next
 Select Your Tour
 Back
@@ -1953,11 +1975,7 @@ Guided Tours
 91 Red River St.
 Austin, TX 78701
 Select a Date
-November 2026
-Sun
-29
-Mon
-30
+December 2026
 Tue
 1
 Wed
@@ -2012,7 +2030,9 @@ Sat
 26
 Sun
 27
-November
+Mon
+28
+December
 Sun
 Mon
 Tue
@@ -2020,6 +2040,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -2050,6 +2072,7 @@ Sat
 28
 29
 30
+31
 1
 2
 3
@@ -2059,14 +2082,20 @@ Sat
 7
 8
 9
-10
-11
-12
 Choose a Time
-Sunday, November 29, 2026
+Tuesday, December 1, 2026
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
 2:00 pm
 2:30 pm
 3:00 pm
+3:30 pm
+4:00 pm
+4:30 pm
+5:00 pm
 Next
 Select Your Tour
 Back
@@ -2339,11 +2368,7 @@ Guided Tours
 91 Red River St.
 Austin, TX 78701
 Select a Date
-November 2026
-Sun
-29
-Mon
-30
+December 2026
 Tue
 1
 Wed
@@ -2398,7 +2423,9 @@ Sat
 26
 Sun
 27
-November
+Mon
+28
+December
 Sun
 Mon
 Tue
@@ -2406,6 +2433,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -2436,6 +2465,7 @@ Sat
 28
 29
 30
+31
 1
 2
 3
@@ -2445,14 +2475,20 @@ Sat
 7
 8
 9
-10
-11
-12
 Choose a Time
-Sunday, November 29, 2026
+Tuesday, December 1, 2026
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
 2:00 pm
 2:30 pm
 3:00 pm
+3:30 pm
+4:00 pm
+4:30 pm
+5:00 pm
 Next
 Select Your Tour
 Back
@@ -2733,11 +2769,7 @@ Guided Tours
 91 Red River St.
 Austin, TX 78701
 Select a Date
-November 2026
-Sun
-29
-Mon
-30
+December 2026
 Tue
 1
 Wed
@@ -2792,7 +2824,9 @@ Sat
 26
 Sun
 27
-November
+Mon
+28
+December
 Sun
 Mon
 Tue
@@ -2800,6 +2834,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -2830,6 +2866,7 @@ Sat
 28
 29
 30
+31
 1
 2
 3
@@ -2839,14 +2876,20 @@ Sat
 7
 8
 9
-10
-11
-12
 Choose a Time
-Sunday, November 29, 2026
+Tuesday, December 1, 2026
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
 2:00 pm
 2:30 pm
 3:00 pm
+3:30 pm
+4:00 pm
+4:30 pm
+5:00 pm
 Next
 Select Your Tour
 Back
@@ -3120,11 +3163,7 @@ Guided Tours
 91 Red River St.
 Austin, TX 78701
 Select a Date
-November 2026
-Sun
-29
-Mon
-30
+December 2026
 Tue
 1
 Wed
@@ -3179,7 +3218,9 @@ Sat
 26
 Sun
 27
-November
+Mon
+28
+December
 Sun
 Mon
 Tue
@@ -3187,6 +3228,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -3217,6 +3260,7 @@ Sat
 28
 29
 30
+31
 1
 2
 3
@@ -3226,14 +3270,20 @@ Sat
 7
 8
 9
-10
-11
-12
 Choose a Time
-Sunday, November 29, 2026
+Tuesday, December 1, 2026
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
 2:00 pm
 2:30 pm
 3:00 pm
+3:30 pm
+4:00 pm
+4:30 pm
+5:00 pm
 Next
 Select Your Tour
 Back
@@ -3506,11 +3556,7 @@ Guided Tours
 91 Red River St.
 Austin, TX 78701
 Select a Date
-November 2026
-Sun
-29
-Mon
-30
+December 2026
 Tue
 1
 Wed
@@ -3565,7 +3611,9 @@ Sat
 26
 Sun
 27
-November
+Mon
+28
+December
 Sun
 Mon
 Tue
@@ -3573,6 +3621,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -3603,6 +3653,7 @@ Sat
 28
 29
 30
+31
 1
 2
 3
@@ -3612,14 +3663,20 @@ Sat
 7
 8
 9
-10
-11
-12
 Choose a Time
-Sunday, November 29, 2026
+Tuesday, December 1, 2026
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
 2:00 pm
 2:30 pm
 3:00 pm
+3:30 pm
+4:00 pm
+4:30 pm
+5:00 pm
 Next
 Select Your Tour
 Back
@@ -3884,11 +3941,7 @@ Guided Tours
 91 Red River St.
 Austin, TX 78701
 Select a Date
-November 2026
-Sun
-29
-Mon
-30
+December 2026
 Tue
 1
 Wed
@@ -3943,7 +3996,9 @@ Sat
 26
 Sun
 27
-November
+Mon
+28
+December
 Sun
 Mon
 Tue
@@ -3951,6 +4006,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -3981,6 +4038,7 @@ Sat
 28
 29
 30
+31
 1
 2
 3
@@ -3990,14 +4048,20 @@ Sat
 7
 8
 9
-10
-11
-12
 Choose a Time
-Sunday, November 29, 2026
+Tuesday, December 1, 2026
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
 2:00 pm
 2:30 pm
 3:00 pm
+3:30 pm
+4:00 pm
+4:30 pm
+5:00 pm
 Next
 Select Your Tour
 Back
@@ -4255,11 +4319,7 @@ Guided Tours
 91 Red River St.
 Austin, TX 78701
 Select a Date
-November 2026
-Sun
-29
-Mon
-30
+December 2026
 Tue
 1
 Wed
@@ -4314,7 +4374,9 @@ Sat
 26
 Sun
 27
-November
+Mon
+28
+December
 Sun
 Mon
 Tue
@@ -4322,6 +4384,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -4352,6 +4416,7 @@ Sat
 28
 29
 30
+31
 1
 2
 3
@@ -4361,14 +4426,20 @@ Sat
 7
 8
 9
-10
-11
-12
 Choose a Time
-Sunday, November 29, 2026
+Tuesday, December 1, 2026
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
 2:00 pm
 2:30 pm
 3:00 pm
+3:30 pm
+4:00 pm
+4:30 pm
+5:00 pm
 Next
 Select Your Tour
 Back

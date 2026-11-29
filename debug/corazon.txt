@@ -1,4 +1,4 @@
-=== LIST https://www.corazonatxapartments.com/apartments/tx/austin/floor-plans?xdtid=d102fb41-7805-4b7e-ac25-1e1c1135dd54#/
+=== LIST https://www.corazonatxapartments.com/apartments/tx/austin/floor-plans?xdtid=48a9304e-bcd7-4e6e-ba66-6510ec12ee6b#/
 ___
 MENU
 RESIDENT PORTAL
@@ -85,10 +85,10 @@ A2
 730 Sq.Ft
 
 Total Rent + Mandatory Fees
-$2,490
+$2,158
 
 Base Rent
-$2,316
+$1,984
 
 All prices are based on 12 month lease term
 
@@ -103,10 +103,10 @@ A4
 765 Sq.Ft
 
 Total Rent + Mandatory Fees
-$2,464
+$2,486
 
 Base Rent
-$2,290
+$2,312
 
 All prices are based on 12 month lease term
 

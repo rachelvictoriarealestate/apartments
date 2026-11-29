@@ -480,16 +480,6 @@ Open Floor Plan Unit Virtual Tour
 Schedule A Tour
 Apply Now
 VIEW UNIT TOUR
-A5
-1 Bed
-1 Bath
-994 Sq. Ft.
-Move-in Jan 19, 2027
-STARTING FROM
-$4,339
-/month
-1 unit
-View Floor Plan
 A6
 1 Bed
 1 Bath
@@ -509,6 +499,15 @@ $4,775
 /month
 1 unit
 View Floor Plan
+A4
+1 Bed
+1 Bath
+990 Sq. Ft.
+Waitlist
+STARTING FROM
+$4,119
+/month
+Join Waitlist
 More Floor Plans
 
 A NEW STANDARD OF ELEGANCE
@@ -1165,7 +1164,7 @@ B6
 1,515 Sq. Ft.
 Available now
 STARTING FROM
-$6,495
+$6,435
 /month
 Only 2 units left
 View Floor Plan
@@ -1250,12 +1249,18 @@ Apartment Map
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
 
 STARTING FROM
-$6,495
+$6,435
 /month
 Apply Now
 Schedule A Tour
-3818
+3518
 Best Price
+Move-in Jan 19, 2027
+STARTING FROM
+$6,435
+/month
+View Unit
+3818
 Available now
 STARTING FROM
 $6,495
@@ -1267,9 +1272,10 @@ STARTING FROM
 $6,555
 /month
 View Unit
-2 Units Available
-1–2 of 2
+3 Units Available
+1–2 of 3
 2 Available now
+1 Available from Jan 19, 2027
 Units
 MOVE-IN DATE
 SORT BY
@@ -1278,8 +1284,29 @@ Default Order
 Price: Low To High
 Price: High To Low
 Available: Soonest
-2 Units Available
+3 Units Available
 2 Available now
+1 Available from Jan 19, 2027
+UNIT
+3518
+STARTING FROM
+$6,435
+/month
+AVAILABILITY
+Jan 19, 2027
+BEDS
+2
+BATHS
+2.5
+SIZE
+1,515 Sq. Ft.
+Open Floor Plan Unit Special
+Open Property Apartment Map
+Open Floor Plan Unit Video
+Open Floor Plan Unit Virtual Tour
+Schedule A Tour
+Apply Now
+VIEW UNIT TOUR
 UNIT
 3818
 STARTING FROM

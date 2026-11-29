@@ -316,9 +316,9 @@ A2
 648 sq. ft.
 
 Total from
-$1,463
+$1,473
 
-Base rent from $1,410
+Base rent from $1,420
 
 Unit | Building
 
@@ -329,20 +329,6 @@ Total
 Base Rent
 
 Available
-
-Unit 1346
-
-1
-
-12 mo
-
-$1,463
-
-$1,410
-
-Now
-View details
-, Unit 1346
 
 Unit 2107
 
@@ -413,7 +399,7 @@ $1,500
 January 30th, 2027
 View details
 , Unit 1411
-Show 6 available
+Show 5 available
 
 A3
 
@@ -586,7 +572,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-10:00am - 5:00pm
+Closed
 
 Costs and pricing
 

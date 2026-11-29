@@ -74,7 +74,7 @@ Closed
 MAA South Lamar is the center of all that's great about living in Austin. Residents flock to three pools, a poolside kitchen, and a dog park welcoming all breeds. The luxury apartment homes have smart home technology, modern kitchens, EV charging stations, and more! Step outside and explore one of Austin’s most iconic green spaces at nearby Zilker Park, or head to Lady Bird Lake just a mile away for kayaking and scenic trails. In South Lamar, you’ll find local favorites at every turn—savor sushi at Uchi, catch live country dancing at Broken Spoke, or unwind over pasta at It’s Italian Cucina. Downtown and Barton Creek Mall are both close when you’re in the mood for shopping, dining, or catching a show. During festival season, you’ll love the easy access to ACL and SXSW. Meanwhile, cultural favorites like the Umlauf Sculpture Garden + Museum, Warren Wildlife Gallery, and The Long Center for the Performing Arts are all just a short drive away. And when it’s game day, the excitement at Texas Longhorns games in the Moody Center is never far from home. The neighborhood is also zoned for the excellent Austin Independent School District, making it great for families.
 
 Monthly price from
-$1,450 - $5,060
+$1,455 - $5,060
 including fees
 Bedrooms
 Studio, 1 - 2 bd
@@ -107,7 +107,7 @@ Base Rent: $2,390
 2 Beds
 2 Baths
 1,252 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 2nd Floor
 Amenities
 Double Vanity
@@ -125,7 +125,7 @@ Base Rent: $2,125
 2 Beds
 2 Baths
 966 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 2nd Floor
 Amenities
 Washer and Dryer
@@ -143,7 +143,7 @@ Base Rent: $1,550
 1 Bed
 1 Bath
 505 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 4th Floor
 Amenities
 City View
@@ -162,7 +162,7 @@ Base Rent: $1,460
 1 Bed
 1 Bath
 593 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 2nd Floor
 Amenities
 Medium Balcony
@@ -180,7 +180,7 @@ Base Rent: $2,360
 2 Beds
 2 Baths
 1,146 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 1st Floor
 Amenities
 Double Vanity
@@ -199,7 +199,7 @@ Base Rent: $1,975
 2 Beds
 2 Baths
 986 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 3rd Floor
 Amenities
 Medium Balcony
@@ -218,7 +218,7 @@ Base Rent: $2,430
 2 Beds
 2 Baths
 1,190 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 2nd Floor
 Amenities
 City View
@@ -236,7 +236,7 @@ Base Rent: $2,390
 2 Beds
 2 Baths
 1,130 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 Amenities
 Washer and Dryer
 Double Vanity
@@ -253,7 +253,7 @@ Base Rent: $1,555
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 1st Floor
 Amenities
 Washer and Dryer
@@ -271,7 +271,7 @@ Base Rent: $1,420
 1 Bed
 1 Bath
 505 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 2nd Floor
 Amenities
 Washer and Dryer
@@ -290,7 +290,7 @@ Base Rent: $2,015
 2 Beds
 2 Baths
 986 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 1st Floor
 Amenities
 Large Balcony
@@ -308,7 +308,7 @@ Base Rent: $2,005
 2 Beds
 2 Baths
 986 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 4th Floor
 Amenities
 Medium Balcony
@@ -326,7 +326,7 @@ Base Rent: $1,550
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 1st Floor
 Amenities
 Pool View
@@ -344,7 +344,7 @@ Base Rent: $1,525
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 1st Floor
 Amenities
 Washer and Dryer
@@ -362,7 +362,7 @@ Base Rent: $1,515
 1 Bed
 1 Bath
 601 Sq. Ft.
-Available Nov. 28, 2026
+Available Nov. 29, 2026
 4th Floor
 Amenities
 Pool View
@@ -448,10 +448,10 @@ Apply Now
 Rent Calc
 Unit #4016
 Monthly price from
-$1,665
+$1,670
 including fees
 Details
-Base Rent: $1,625
+Base Rent: $1,630
 1 Bed
 1 Bath
 713 Sq. Ft.
@@ -466,10 +466,10 @@ Apply Now
 Rent Calc
 Unit #4014
 Monthly price from
-$1,845
+$1,850
 including fees
 Details
-Base Rent: $1,805
+Base Rent: $1,810
 1 Bed
 1 Bath
 846 Sq. Ft.
@@ -484,10 +484,10 @@ Apply Now
 Rent Calc
 Unit #2009
 Monthly price from
-$1,795
+$1,800
 including fees
 Details
-Base Rent: $1,755
+Base Rent: $1,760
 1 Bed
 1 Bath
 888 Sq. Ft.
@@ -502,10 +502,10 @@ Apply Now
 Rent Calc
 Unit #II 223
 Monthly price from
-$1,485
+$1,490
 including fees
 Details
-Base Rent: $1,445
+Base Rent: $1,450
 1 Bed
 1 Bath
 505 Sq. Ft.
@@ -970,10 +970,10 @@ Apply Now
 Rent Calc
 Unit #2007
 Monthly price from
-$1,660
+$1,665
 including fees
 Details
-Base Rent: $1,620
+Base Rent: $1,625
 1 Bed
 1 Bath
 713 Sq. Ft.
@@ -987,10 +987,10 @@ Apply Now
 Rent Calc
 Unit #3008
 Monthly price from
-$1,815
+$1,820
 including fees
 Details
-Base Rent: $1,775
+Base Rent: $1,780
 1 Bed
 1 Bath
 888 Sq. Ft.
@@ -1053,6 +1053,24 @@ Amenities
 Double Vanity
 Extra Large Balcony
 Built-in Bookshelves
+Show more
+Apply Now
+Rent Calc
+Unit #1064
+Monthly price from
+$1,695
+including fees
+Details
+Base Rent: $1,655
+Studio
+1 Bath
+703 Sq. Ft.
+Available Feb. 27, 2027
+1st Floor
+Amenities
+Large Balcony
+Built-in Bookshelves
+Built-in Desk
 Show more
 Apply Now
 Rent Calc

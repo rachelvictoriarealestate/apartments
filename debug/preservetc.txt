@@ -359,9 +359,9 @@ Unit 4012
 
 14 mo
 
-$1,544
+$1,540
 
-$1,483
+$1,479
 
 Now
 View details
@@ -411,9 +411,9 @@ Unit 1322
 
 14 mo
 
-$1,563
+$1,558
 
-$1,502
+$1,497
 
 Now
 View details
@@ -531,7 +531,7 @@ Unit 0625
 
 6
 
-15 mo
+13 mo
 
 $1,627
 
@@ -649,9 +649,9 @@ B1
 1054 sq. ft.
 
 Total from
-$1,716
+$1,742
 
-Base rent from $1,655
+Base rent from $1,681
 
 Unit | Building
 
@@ -662,20 +662,6 @@ Total
 Base Rent
 
 Available
-
-Unit 2424
-
-24
-
-13 mo
-
-$1,716
-
-$1,655
-
-Now
-View details
-, Unit 2424
 
 Unit 0431
 
@@ -765,7 +751,7 @@ Unit 1411
 
 14
 
-15 mo
+13 mo
 
 $1,857
 
@@ -788,7 +774,7 @@ $1,801
 December 10th, 2026
 View details
 , Unit 1412
-Show 9 available
+Show 8 available
 
 A4
 
@@ -975,7 +961,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-10:00am - 5:00pm
+Closed
 
 Costs and pricing
 

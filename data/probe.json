@@ -1,49 +1,104 @@
 {
- "checked": "2026-11-25T15:19:26.905Z",
+ "checked": "2026-11-30T15:10:05.063Z",
  "results": [
   {
-   "id": "urbaneast",
-   "name": "Urban East",
-   "area": "East Riverside",
-   "url": "https://urbaneastatx.com/",
-   "finalUrl": "https://urbaneastatx.com/",
-   "http": 200,
-   "platform": "jonah",
-   "status": "readable",
-   "priceCount": 1,
-   "twoBedFrom": null,
-   "note": "Prices visible"
-  },
-  {
-   "id": "crosstown",
-   "name": "Crosstown",
-   "area": "East Riverside",
-   "url": "https://crosstownatx.com/",
-   "finalUrl": "https://crosstownatx.com/",
-   "http": 200,
-   "platform": "jonah",
-   "status": "no-prices",
-   "note": "Page loads but shows no prices here"
-  },
-  {
-   "id": "metropolis",
-   "name": "Metropolis Apartments",
-   "area": "East Riverside · Pleasant Valley",
-   "url": "https://www.metropolisapartmentsaustin.com/",
-   "finalUrl": "https://www.metropolisapartmentsaustin.com/",
-   "http": 200,
+   "id": "atlasnl",
+   "name": "Atlas North Lamar",
+   "area": "North Loop",
+   "url": "https://atlasnorthlamar.prospectportal.com/",
+   "finalUrl": "https://atlasnorthlamar.prospectportal.com/",
+   "http": 403,
    "platform": "unknown",
+   "status": "blocked",
+   "note": "Site blocks automated visitors"
+  },
+  {
+   "id": "flora",
+   "name": "Flora",
+   "area": "North Loop",
+   "url": "https://www.equityapartments.com/austin/north-loop/flora-apartments",
+   "finalUrl": "https://www.equityapartments.com/austin/north-loop/flora-apartments",
+   "http": 403,
+   "platform": "unknown",
+   "status": "blocked",
+   "note": "Site blocks automated visitors"
+  },
+  {
+   "id": "bridgewp",
+   "name": "Bridge at Windsor Park",
+   "area": "Windsor Park",
+   "url": "https://www.rentcafe.com/apartments/tx/austin/windsor-park-tower-lp/default.aspx",
+   "finalUrl": "https://www.rentcafe.com/apartments/tx/austin/windsor-park-tower-lp/default.aspx",
+   "http": 403,
+   "platform": "rentcafe",
+   "status": "blocked",
+   "note": "Site blocks automated visitors"
+  },
+  {
+   "id": "highgrove",
+   "name": "Highgrove",
+   "area": "Windsor Park · Mueller",
+   "url": "https://www.highgroveaustin.com/",
+   "status": "error",
+   "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.highgroveaustin.com/"
+  },
+  {
+   "id": "highgrove2",
+   "name": "Highgrove",
+   "area": "Windsor Park · Mueller",
+   "url": "https://www.highgroveatx.com/",
+   "finalUrl": "https://www.highgroveatx.com/",
+   "http": 403,
+   "platform": "unknown",
+   "status": "blocked",
+   "note": "Site blocks automated visitors"
+  },
+  {
+   "id": "mosaic",
+   "name": "Mosaic at Mueller",
+   "area": "Mueller",
+   "url": "https://www.mosaicatmueller.com/",
+   "status": "error",
+   "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.mosaicatmueller.com/"
+  },
+  {
+   "id": "lowell",
+   "name": "Lowell at Mueller",
+   "area": "Windsor Park · Mueller",
+   "url": "https://www.lowellatmueller.com/",
+   "status": "error",
+   "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.lowellatmueller.com/"
+  },
+  {
+   "id": "lowell2",
+   "name": "Lowell at Mueller",
+   "area": "Windsor Park · Mueller",
+   "url": "https://www.thelowellatmueller.com/",
+   "finalUrl": "https://www.thelowellatmueller.com/",
+   "http": 200,
+   "platform": "g5",
    "status": "no-prices",
    "note": "Page loads but shows no prices here"
   },
   {
-   "id": "oscar",
-   "name": "The Oscar",
-   "area": "East Riverside",
-   "url": "https://www.theoscaratx.com/",
-   "finalUrl": "https://www.theoscaratx.com/",
+   "id": "cityview",
+   "name": "City View at Mueller",
+   "area": "Windsor Park · Mueller",
+   "url": "https://www.harborgroupmanagement.com/apartments/tx/austin/city-view-at-mueller/floor-plans",
+   "finalUrl": "https://www.harborgroupmanagement.com/apartments/tx/austin/city-view-at-mueller/floor-plans",
+   "http": 410,
+   "platform": "unknown",
+   "status": "blocked",
+   "note": "Site blocks automated visitors"
+  },
+  {
+   "id": "muellerx",
+   "name": "Mueller Crossing",
+   "area": "Mueller · Manor Rd",
+   "url": "https://www.muellercrossing.com/",
+   "finalUrl": "https://www.muellercrossing.com/",
    "http": 200,
-   "platform": "repli360",
+   "platform": "rentcafe",
    "status": "no-prices",
    "note": "Page loads but shows no prices here"
   }

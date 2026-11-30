@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:16:40.405Z",
+ "updated": "2026-11-30T17:19:15.808Z",
  "communities": [
   {
    "id": "alexan",
@@ -596,6 +596,84 @@
    "count": 0,
    "lat": 30.297894,
    "lng": -97.688203
+  },
+  {
+   "id": "tanglewoodn",
+   "name": "Tanglewood North",
+   "area": "Hyde Park · North Loop",
+   "priceType": "from",
+   "url": "https://www.apartments.com/tanglewood-north-apartments-austin-tx/0ygmnn1/",
+   "note": "2 beds seen from about $1,150 (Nov 2026); 1960s two-story community, cats and dogs allowed, on-site laundry rooms; no official site, checked by hand",
+   "status": "manual",
+   "checked": "2026-11-30T17:19:15.808Z",
+   "count": 0,
+   "lat": 30.304267,
+   "lng": -97.717278
+  },
+  {
+   "id": "hydepark12",
+   "name": "Hyde Park I & II",
+   "area": "Hyde Park",
+   "priceType": "from",
+   "url": "https://www.apartments.com/hyde-park-i-ii-austin-tx/0czbtw3/",
+   "note": "2 bed / 1 bath (about 635 sq ft) seen around $1,250 (Nov 2026); on-site laundry; across from Shipe Park; checked by hand",
+   "status": "manual",
+   "checked": "2026-11-30T17:19:15.808Z",
+   "count": 0,
+   "lat": 30.30819,
+   "lng": -97.728215
+  },
+  {
+   "id": "oakpark",
+   "name": "Oak Park Apartments",
+   "area": "Hyde Park",
+   "priceType": "from",
+   "url": "https://apartments.com/oak-park-austin-tx/rfvxmr0",
+   "note": "2 bed / 1 bath (858–924 sq ft) seen around $1,640–$1,790; hardwood floors, on-site laundry rooms, cats and dogs allowed; checked by hand",
+   "status": "manual",
+   "checked": "2026-11-30T17:19:15.808Z",
+   "count": 0,
+   "lat": 30.307092,
+   "lng": -97.723965
+  },
+  {
+   "id": "threevillas",
+   "name": "Three Villas",
+   "area": "North Loop",
+   "priceType": "from",
+   "url": "https://www.apartments.com/three-villas-apartments-north-loop-austin-tx/vzddpkg/",
+   "note": "2 bed / 2 bath (997 sq ft) seen around $1,650–$1,850; in-unit washer/dryer, vinyl floors; downstairs units have a fenced yard; 12 units; checked by hand",
+   "status": "manual",
+   "checked": "2026-11-30T17:19:15.808Z",
+   "count": 0,
+   "lat": 30.323721,
+   "lng": -97.734925
+  },
+  {
+   "id": "harmonsq",
+   "name": "Harmon Square",
+   "area": "North Loop · Hyde Park",
+   "priceType": "from",
+   "url": "https://apartments.com/harmon-square-austin-tx/0m837d2",
+   "note": "2 bed / 1 bath (665–680 sq ft) seen around $1,100–$1,550; renovated, gated, two-story; wood-style floors; some units have in-unit washer/dryer; checked by hand",
+   "status": "manual",
+   "checked": "2026-11-30T17:19:15.808Z",
+   "count": 0,
+   "lat": 30.306531,
+   "lng": -97.713885
+  },
+  {
+   "id": "millersq",
+   "name": "Miller Square & Spanish Trails",
+   "area": "Hancock · Hyde Park",
+   "priceType": "from",
+   "url": "https://www.harborgroupmanagement.com/apartments/tx/austin/miller-square-spanish-trails/floor-plans",
+   "note": "2 bed / 1 bath (about 725 sq ft) seen around $1,150 (2026); on-site laundry; floor plan page says call for details, so checked by hand",
+   "status": "manual",
+   "checked": "2026-11-30T17:19:15.808Z",
+   "count": 0,
+   "lat": 30.298095,
+   "lng": -97.721113
   }
  ],
  "listings": [

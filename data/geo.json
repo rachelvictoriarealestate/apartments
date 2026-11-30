@@ -223,5 +223,35 @@
   "address": "5020 Manor Rd, Austin, TX",
   "lat": 30.297894,
   "lng": -97.688203
+ },
+ "tanglewoodn": {
+  "address": "1020 E 45th St, Austin, TX",
+  "lat": 30.304267,
+  "lng": -97.717278
+ },
+ "hydepark12": {
+  "address": "4413 Speedway, Austin, TX",
+  "lat": 30.30819,
+  "lng": -97.728215
+ },
+ "oakpark": {
+  "address": "4505 Duval St, Austin, TX",
+  "lat": 30.307092,
+  "lng": -97.723965
+ },
+ "threevillas": {
+  "address": "612 W North Loop Blvd, Austin, TX",
+  "lat": 30.323721,
+  "lng": -97.734925
+ },
+ "harmonsq": {
+  "address": "4719 Harmon Ave, Austin, TX",
+  "lat": 30.306531,
+  "lng": -97.713885
+ },
+ "millersq": {
+  "address": "920 E 40th St, Austin, TX",
+  "lat": 30.298095,
+  "lng": -97.721113
  }
 }

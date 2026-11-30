@@ -340,7 +340,7 @@ function render() {
 
   const nComm = new Set(list.map((g) => g.c)).size;
   $("#count").textContent = `${rows.length} apartments · ${list.length} floorplans · ${nComm} ${nComm === 1 ? "community" : "communities"}`;
-  $("#list").innerHTML = list.length ? list.map((g) => card(g)).join("") : `<div class="empty">Nothing matches yet. Try a higher budget, another area, or a later move-in date.</div>`;
+  $("#list").innerHTML = list.length ? list.map((g) => card(g)).join("") : `<div class="empty">${DATA && DATA.manual && DATA.manual.length ? "No live prices for these buildings. See the communities I check by hand below." : "Nothing matches yet. Try a higher budget, another area, or a later move-in date."}</div>`;
   if (CLIENT && DATA) renderClientExtras();
   updateMap(rows);
   updateTray();
@@ -395,7 +395,7 @@ function updateMap(rows) {
     m.bindPopup(`<b>${esc(c.name)}</b><br>${esc(c.area)}<br>${esc(c.note || "Rachel checks this one by hand")}<br><button data-goto="${esc(c.id)}">See it</button>`);
     m.addTo(pinLayer); pts.push([c.lat, c.lng]);
   }
-  const key = [...byC.keys()].sort().join(",");
+  const key = [...byC.keys()].sort().join(",") + "|" + ((DATA && DATA.manual) || []).map((c) => c.id).sort().join(",");
   if (key !== lastPinKey && pts.length) { map.fitBounds(pts, { padding: [40, 40], maxZoom: 15 }); lastPinKey = key; }
 }
 document.addEventListener("click", (e) => {

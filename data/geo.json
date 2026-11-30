@@ -193,5 +193,35 @@
   "address": "2200 S Pleasant Valley Rd, Austin, TX",
   "lat": 30.231406,
   "lng": -97.726033
+ },
+ "atlasnl": {
+  "address": "5629 N Lamar Blvd, Austin, TX",
+  "lat": 30.324546,
+  "lng": -97.727123
+ },
+ "flora": {
+  "address": "5406 Middle Fiskville Rd, Austin, TX",
+  "lat": 30.316859,
+  "lng": -97.714663
+ },
+ "bridgewp": {
+  "address": "6007 N Interstate 35, Austin, TX",
+  "lat": 30.320784,
+  "lng": -97.705947
+ },
+ "highgrove": {
+  "address": "5900 Cameron Rd, Austin, TX",
+  "lat": 30.316631,
+  "lng": -97.700569
+ },
+ "lowell": {
+  "address": "1200 Broadmoor Dr, Austin, TX",
+  "lat": 30.311422,
+  "lng": -97.705466
+ },
+ "muellerx": {
+  "address": "5020 Manor Rd, Austin, TX",
+  "lat": 30.297894,
+  "lng": -97.688203
  }
 }

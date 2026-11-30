@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:02:41.857Z",
+ "updated": "2026-11-30T15:12:19.202Z",
  "communities": [
   {
    "id": "alexan",
@@ -518,6 +518,86 @@
    "count": 0,
    "lat": 30.231406,
    "lng": -97.726033
+  },
+  {
+   "id": "atlasnl",
+   "name": "Atlas North Lamar",
+   "area": "North Loop",
+   "priceType": "from",
+   "url": "https://atlasnorthlamar.prospectportal.com/",
+   "note": "2 beds seen around $2,000–$2,150 on listing sites (Nov 2026); in-unit washer/dryer; site blocks automated visits, so checked by hand",
+   "status": "manual",
+   "checked": "2026-11-30T15:12:19.202Z",
+   "count": 0,
+   "lat": 30.324546,
+   "lng": -97.727123
+  },
+  {
+   "id": "flora",
+   "name": "Flora",
+   "area": "North Loop",
+   "priceType": "from",
+   "url": "https://www.equityapartments.com/austin/north-loop/flora-apartments",
+   "note": "2 beds (864–987 sq ft) seen up to about $1,725 (2026); in-unit washer/dryer; site blocks automated visits, so checked by hand",
+   "status": "manual",
+   "checked": "2026-11-30T15:12:19.202Z",
+   "count": 0,
+   "lat": 30.316859,
+   "lng": -97.714663
+  },
+  {
+   "id": "bridgewp",
+   "name": "Bridge at Windsor Park",
+   "area": "Windsor Park",
+   "priceType": "from",
+   "url": "https://www.rentcafe.com/apartments/tx/austin/windsor-park-tower-lp/default.aspx",
+   "note": "2 beds (966–1,148 sq ft) seen from about $1,500 with specials (Nov 2026); some units income-restricted; site blocks automated visits",
+   "status": "manual",
+   "checked": "2026-11-30T15:12:19.202Z",
+   "count": 0,
+   "lat": 30.320784,
+   "lng": -97.705947
+  },
+  {
+   "id": "highgrove",
+   "name": "Highgrove",
+   "area": "Windsor Park · Mueller",
+   "priceType": "from",
+   "url": "https://www.highgroveatx.com/",
+   "note": "2 beds seen from about $1,876 (Nov 2026); in-unit washer/dryer; some units may be income-restricted; site blocks automated visits",
+   "status": "manual",
+   "checked": "2026-11-30T15:12:19.202Z",
+   "count": 0,
+   "lat": 30.316631,
+   "lng": -97.700569
+  },
+  {
+   "id": "lowell",
+   "name": "Lowell at Mueller",
+   "area": "Windsor Park · Mueller",
+   "priceType": "from",
+   "url": "https://www.thelowellatmueller.com/floorplans",
+   "status": "pending",
+   "checked": "2026-11-30T15:12:19.202Z",
+   "lastGood": null,
+   "count": 0,
+   "error": "",
+   "lat": 30.311422,
+   "lng": -97.705466
+  },
+  {
+   "id": "muellerx",
+   "name": "Mueller Crossing",
+   "area": "Mueller · Manor Rd",
+   "priceType": "from",
+   "url": "https://www.muellercrossing.com/floorplans",
+   "status": "pending",
+   "checked": "2026-11-30T15:12:19.202Z",
+   "lastGood": null,
+   "count": 0,
+   "error": "",
+   "lat": 30.297894,
+   "lng": -97.688203
   }
  ],
  "listings": [

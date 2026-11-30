@@ -6,8 +6,8 @@
    "leaflet: ok",
    "pins: ok",
    "count: ok",
-   "click pin: locator.click: Element is outside of the viewport",
-   "popup: locator.innerText: Timeout 3000ms exceeded.",
+   "click pin: ok",
+   "popup: ok",
    "width: ok",
    "shot: ok"
   ],
@@ -20,6 +20,7 @@
    "Ask Rachel"
   ],
   "count": "0 apartments · 0 floorplans · 0 communities",
+  "popup": "Atlas North Lamar\nNorth Loop\n2 beds seen around $2,000–$2,150 on listing sites (Nov 2026); in-unit washer/dryer; site blocks automated visits, so checked by hand\nSee it",
   "scrollWidth": 1280,
   "errors": []
  },
@@ -31,7 +32,7 @@
    "pins: ok",
    "count: ok",
    "click pin: ok",
-   "popup: locator.innerText: Timeout 3000ms exceeded.",
+   "popup: ok",
    "width: ok",
    "shot: ok"
   ],
@@ -44,6 +45,7 @@
    "Ask Rachel"
   ],
   "count": "0 apartments · 0 floorplans · 0 communities",
+  "popup": "Atlas North Lamar\nNorth Loop\n2 beds seen around $2,000–$2,150 on listing sites (Nov 2026); in-unit washer/dryer; site blocks automated visits, so checked by hand\nSee it",
   "scrollWidth": 390,
   "errors": []
  }

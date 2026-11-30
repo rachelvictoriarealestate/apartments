@@ -1,0 +1,29 @@
+{
+  "slug": "barbara-ann",
+  "name": "Barbara-Ann",
+  "title": "Your North Loop, Windsor Park & Mueller apartment search",
+  "intro": "Here are apartment communities close to Hyde Park, in North Loop, Windsor Park and Mueller, with 2-bedroom homes around your $2,000 budget. These buildings don't allow automated price checks, so I look each one up by hand. For every community I'll look for first-floor homes with a split floor plan (bedrooms on opposite sides, not sharing a wall), central AC, no carpet in the living areas, laundry, parking, and a cat-friendly pet policy. Save the ones that catch your eye and send them to me, and I'll come back with the current units and pricing.",
+  "filters": {
+    "beds": [
+      2
+    ],
+    "max": 2000,
+    "movein": "2027-01-14"
+  },
+  "communities": [],
+  "manual": [
+    "flora",
+    "bridgewp",
+    "highgrove",
+    "muellerx",
+    "atlasnl"
+  ],
+  "picks": [],
+  "flags": {
+    "flora": "In-unit washer and dryer. I'll check which 2-bedroom layouts have the bedrooms split.",
+    "bridgewp": "Five-story building with elevators. Some homes here are income-restricted; I'll confirm which units you qualify for.",
+    "highgrove": "In-unit washer and dryer. Some homes here may be income-restricted; I'll confirm which units you qualify for.",
+    "muellerx": "Two-story townhomes, so both bedrooms are upstairs. I'll confirm the pet policy for cats.",
+    "atlasnl": "Most 2-bedrooms here have been listed at or a little over $2,000, so this one is a stretch."
+  }
+}

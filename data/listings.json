@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:12:19.202Z",
+ "updated": "2026-11-30T15:16:40.405Z",
  "communities": [
   {
    "id": "alexan",
@@ -576,12 +576,11 @@
    "name": "Lowell at Mueller",
    "area": "Windsor Park · Mueller",
    "priceType": "from",
-   "url": "https://www.thelowellatmueller.com/floorplans",
-   "status": "pending",
-   "checked": "2026-11-30T15:12:19.202Z",
-   "lastGood": null,
+   "url": "https://www.thelowellatmueller.com/",
+   "note": "1 and 2 beds, renovated 1969 community; listing sites show income-restricted units and on-site laundry (Nov 2026); floor plan page address not found yet, so checked by hand",
+   "status": "manual",
+   "checked": "2026-11-30T15:16:40.405Z",
    "count": 0,
-   "error": "",
    "lat": 30.311422,
    "lng": -97.705466
   },
@@ -590,12 +589,11 @@
    "name": "Mueller Crossing",
    "area": "Mueller · Manor Rd",
    "priceType": "from",
-   "url": "https://www.muellercrossing.com/floorplans",
-   "status": "pending",
-   "checked": "2026-11-30T15:12:19.202Z",
-   "lastGood": null,
+   "url": "https://www.muellercrossing.com/",
+   "note": "2 bed / 1.5 bath townhomes (990 sq ft) seen around $1,400–$1,670 (Nov 2026); small boutique community; checked by hand",
+   "status": "manual",
+   "checked": "2026-11-30T15:16:40.405Z",
    "count": 0,
-   "error": "",
    "lat": 30.297894,
    "lng": -97.688203
   }

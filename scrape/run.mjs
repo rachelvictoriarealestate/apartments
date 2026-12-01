@@ -267,6 +267,8 @@ const READERS = { jonah: readJonah, rentcafe: readRentCafe, leaseleads: readLeas
 // ---------------- main ----------------
 
 async function main() {
+  let HAND = [];
+  try { HAND = JSON.parse(await fs.readFile("data/hand-listings.json", "utf8")).listings || []; } catch {}
   let previous = { listings: [], communities: [] };
   try { previous = JSON.parse(await fs.readFile(OUT, "utf8")); } catch {}
   await fs.mkdir(DEBUG_DIR, { recursive: true });
@@ -286,8 +288,16 @@ async function main() {
     const prevMeta = previous.communities.find((x) => x.id === c.id) || {};
     if (only && !only.includes(c.id)) { listings.push(...prevRows); communities.push(prevMeta.id ? prevMeta : { ...pick(c), status: "pending" }); continue; }
     if (c.manual) {
-      // Rachel checks these by hand; they appear on client pages without live prices.
-      communities.push({ ...pick(c), status: "manual", note: c.note || "", checked: today.toISOString(), count: 0 });
+      // Rachel checks these by hand. Prices she entered in data/hand-listings.json show as listings;
+      // otherwise the community appears on client pages without prices.
+      const hand = HAND.filter((r) => r.c === c.id);
+      if (hand.length) {
+        const lastChecked = hand.map((r) => r.checked).sort().at(-1);
+        hand.forEach((r) => listings.push({ ...r, hand: true }));
+        communities.push({ ...pick(c), status: "hand", note: c.note || "", checked: new Date(lastChecked + "T12:00:00").toISOString(), count: hand.length });
+      } else {
+        communities.push({ ...pick(c), status: "manual", note: c.note || "", checked: today.toISOString(), count: 0 });
+      }
       continue;
     }
     if (c.blocked) {

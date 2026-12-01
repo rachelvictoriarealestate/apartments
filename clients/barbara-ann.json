@@ -2,12 +2,13 @@
   "slug": "barbara-ann",
   "name": "Barbara-Ann",
   "title": "Your Hyde Park, North Loop, Windsor Park & Mueller apartment search",
-  "intro": "Here are apartment communities in and around Hyde Park, from the small, charming 1960s buildings on Speedway and Duval to North Loop, Hancock, Windsor Park and Mueller, with 2-bedroom homes around your $2,000 budget. None of these buildings allow automated price checks, so I look each one up by hand. For every community I'll look for first-floor homes with a split floor plan (bedrooms on opposite sides, not sharing a wall), central AC, no carpet in the living areas, laundry, parking, and a cat-friendly pet policy. Save the ones that catch your eye and send them to me, and I'll come back with the current units and pricing.",
+  "intro": "Here are apartment communities in and around Hyde Park, from the small, charming 1960s buildings on Speedway and Duval to North Loop, Hancock, Windsor Park and Mueller, with 2-bedroom homes around your $2,000 budget. None of these buildings allow automated price checks, so I look each one up by hand. Prices marked \"Rachel checked\" are from my own check on that date. For every community I'll look for first-floor homes with a split floor plan (bedrooms on opposite sides, not sharing a wall), central AC, no carpet in the living areas, laundry, parking, and a cat-friendly pet policy. Save the ones that catch your eye and send them to me, and I'll come back with the current units and pricing.",
   "filters": {
     "beds": [
-      2
+      2,
+      3
     ],
-    "max": 2000,
+    "max": 2050,
     "movein": "2027-01-14"
   },
   "communities": [],
@@ -24,7 +25,13 @@
     "muellerx",
     "atlasnl"
   ],
-  "picks": [],
+  "picks": [
+    {
+      "c": "muellerx",
+      "plan": "C1",
+      "note": "A 3-bedroom townhome where the bedrooms are separated, the best layout I've found so far for bedrooms that don't share a wall."
+    }
+  ],
   "flags": {
     "flora": "In-unit washer and dryer. I'll check which 2-bedroom layouts have the bedrooms split.",
     "bridgewp": "Five-story building with elevators. Some homes here are income-restricted; I'll confirm which units you qualify for.",

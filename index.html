@@ -245,8 +245,10 @@ Promise.all([getJSON(BASE + "data/listings.json"), slugM ? getJSON(BASE + "clien
     CLIENT = client;
     if (CLIENT) {
       const allow = new Set(CLIENT.communities || []);
+      // Hand-checked communities with prices Rachel entered show as regular listings.
+      (CLIENT.manual || []).forEach((id) => { const c = d.communities.find((x) => x.id === id); if (c && c.status === "hand") allow.add(id); });
       d.listings = d.listings.filter((r) => allow.has(r.c));
-      d.manual = d.communities.filter((c) => (CLIENT.manual || []).includes(c.id));
+      d.manual = d.communities.filter((c) => (CLIENT.manual || []).includes(c.id) && !allow.has(c.id));
       d.communities = d.communities.filter((c) => allow.has(c.id));
       setupClient();
     }
@@ -254,7 +256,9 @@ Promise.all([getJSON(BASE + "data/listings.json"), slugM ? getJSON(BASE + "clien
     d.communities.forEach((c) => (COMM[c.id] = c));
     // Hide a community whose last good read is more than 7 days old, so clients never see outdated listings.
     const fresh = (c) => c && (c.status === "ok" || (c.lastGood && Date.now() - new Date(c.lastGood) < 7 * 864e5));
-    ROWS = d.listings.filter((r) => fresh(COMM[r.c])).map((r) => ({ ...r, id: [r.c, r.plan, r.unit || ""].join("|") }));
+    // Prices Rachel entered by hand show for 14 days after she checked them.
+    const freshHand = (r) => r.checked && Date.now() - new Date(r.checked + "T12:00:00") < 14 * 864e5;
+    ROWS = d.listings.filter((r) => (r.hand ? freshHand(r) : fresh(COMM[r.c]))).map((r) => ({ ...r, id: [r.c, r.plan, r.unit || ""].join("|") }));
     // drop saved picks that no longer exist
     const ids = new Set(ROWS.map((r) => r.id));
     saved = new Set([...saved].filter((id) => ids.has(id) || id.includes("|by hand|")));
@@ -416,7 +420,10 @@ function card(g, pickNote) {
     : `<div class="thumb none">Floorplan on community site</div>`;
   const sqfts = [...new Set(g.rows.map((r) => r.sqft).filter(Boolean))].sort((a, b) => a - b);
   const sq = sqfts.length ? (sqfts.length > 1 ? sqfts[0].toLocaleString() + "–" + sqfts.at(-1).toLocaleString() : sqfts[0].toLocaleString()) + " sq ft" : "";
-  const stale = c.status === "stale" && c.lastGood ? `<span class="tag stale">Prices from ${new Date(c.lastGood).toLocaleDateString("en-US", { month: "short", day: "numeric" })}</span>` : "";
+  const handDate = g.rows.filter((r) => r.hand && r.checked).map((r) => r.checked).sort()[0];
+  const stale = handDate
+    ? `<span class="tag stale">Rachel checked ${new Date(handDate + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" })}</span>`
+    : c.status === "stale" && c.lastGood ? `<span class="tag stale">Prices from ${new Date(c.lastGood).toLocaleDateString("en-US", { month: "short", day: "numeric" })}</span>` : "";
   const showAll = expanded.has(g.key) || g.rows.length <= 3;
   const visible = showAll ? g.rows : g.rows.slice(0, 3);
   return `<article class="card" data-c="${esc(g.c)}">${flag ? `<div class="flag" role="note">${esc(flag)}</div>` : ""}

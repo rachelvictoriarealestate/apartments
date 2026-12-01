@@ -161,7 +161,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -193,7 +193,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -257,7 +257,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -289,7 +289,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -321,7 +321,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -505,7 +505,7 @@ Virtual Tours
 
 C4
 
-4 AVAILABLE UNITS
+5 AVAILABLE UNITS
 
 Bed
 
@@ -521,7 +521,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -553,7 +553,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -585,7 +585,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 

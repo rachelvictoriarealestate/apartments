@@ -80,7 +80,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -114,7 +114,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -164,7 +164,7 @@ Virtual Tours
 
 White River
 
-4 AVAILABLE UNITS
+3 AVAILABLE UNITS
 
 Bed
 
@@ -182,7 +182,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -368,6 +368,40 @@ Our 2-bedroom, 2-bathroom apartments come in a variety of layouts and floorplans
 
 Virtual Tours
 
+Rio Grande
+
+1 AVAILABLE UNIT
+
+Bed
+
+2
+
+Bath
+
+2
+
+SQFT
+
+1659
+
+1673
+
+Available
+
+2/20/2027
+
+Total Monthly Price Starting at
+
+$5,328.50/mo.
+
+(Base Rent $5,326)
+
+Get Pricing
+
+Square footage & measurements are approximate, and floor plan details may vary.
+
+Virtual Tours
+
 Canadian
 
 0 AVAILABLE UNITS
@@ -409,30 +443,6 @@ SQFT
 1262
 
 1277
-
-Contact Office
-
-Square footage & measurements are approximate, and floor plan details may vary.
-
-Virtual Tours
-
-Rio Grande
-
-0 AVAILABLE UNITS
-
-Bed
-
-2
-
-Bath
-
-2
-
-SQFT
-
-1659
-
-1673
 
 Contact Office
 

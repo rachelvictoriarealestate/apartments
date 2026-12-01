@@ -78,7 +78,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -110,7 +110,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -142,7 +142,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 
@@ -264,7 +264,7 @@ SQFT
 
 Available
 
-Now
+12/1/2026
 
 Total Monthly Price Starting at
 

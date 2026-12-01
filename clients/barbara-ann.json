@@ -2,7 +2,7 @@
   "slug": "barbara-ann",
   "name": "Barbara-Ann",
   "title": "Your Hyde Park, North Loop, Windsor Park & Mueller apartment search",
-  "intro": "Here are apartment communities in and around Hyde Park, from the small, charming 1960s buildings on Speedway and Duval to North Loop, Hancock, Windsor Park and Mueller, with 2-bedroom homes around your $2,000 budget. None of these buildings allow automated price checks, so I look each one up by hand. Prices marked \"Rachel checked\" are from my own check on that date. For every community I'll look for first-floor homes with a split floor plan (bedrooms on opposite sides, not sharing a wall), central AC, no carpet in the living areas, laundry, parking, and a cat-friendly pet policy. Save the ones that catch your eye and send them to me, and I'll come back with the current units and pricing.",
+  "intro": "Here are the apartments I checked by hand in and around Hyde Park, North Loop, Hancock, Windsor Park and Mueller, with 2-bedroom homes around your $2,000 budget. Prices marked \"Rachel checked\" are from my own check on that date. I'm looking for first-floor homes with a split floor plan (bedrooms on opposite sides, not sharing a wall), central AC, no carpet in the living areas, laundry, parking, and a cat-friendly pet policy. Save the ones that catch your eye and send them to me, and I'll confirm the details before we tour.",
   "filters": {
     "beds": [
       2,
@@ -16,14 +16,9 @@
     "threevillas",
     "oakpark",
     "harmonsq",
-    "tanglewoodn",
-    "hydepark12",
     "millersq",
-    "flora",
     "bridgewp",
-    "highgrove",
-    "muellerx",
-    "atlasnl"
+    "muellerx"
   ],
   "picks": [
     {
@@ -33,16 +28,11 @@
     }
   ],
   "flags": {
-    "flora": "In-unit washer and dryer. I'll check which 2-bedroom layouts have the bedrooms split.",
     "bridgewp": "Five-story building with elevators. Some homes here are income-restricted; I'll confirm which units you qualify for.",
-    "highgrove": "In-unit washer and dryer. Some homes here may be income-restricted; I'll confirm which units you qualify for.",
     "muellerx": "Townhome-style community. Layouts vary, so I'll confirm which ones keep the bedrooms apart, plus the pet policy for cats.",
-    "atlasnl": "Most 2-bedrooms here have been listed at or a little over $2,000, so this one is a stretch.",
-    "threevillas": "A true 2 bed / 2 bath with a washer and dryer in the unit, and the downstairs homes have their own fenced yard. Only 12 units, so openings are rare. I'll confirm the pet policy.",
+    "threevillas": "This one opens January 10, a little after your move-in date, but I included it in case it works because of the location. A true 2 bed / 2 bath with a washer and dryer in the unit, and the downstairs homes have their own fenced yard.",
     "oakpark": "The roomiest Hyde Park option, with hardwood floors. Laundry is in on-site laundry rooms.",
     "harmonsq": "Renovated, gated and two-story, with wood-style floors. Some homes have a washer and dryer; the 2-bedrooms are on the smaller side.",
-    "tanglewoodn": "Two-story buildings with two pools; listing sites say heat and AC are included in rent. Laundry is in on-site laundry rooms.",
-    "hydepark12": "A small building across from Shipe Park. The 2-bedrooms are compact (about 635 sq ft), with an on-site laundry room.",
     "millersq": "On the Hancock edge of Hyde Park. On-site laundry, and some homes have carpet, so I'll check flooring."
   }
 }

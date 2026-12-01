@@ -1,15 +1,137 @@
 {
  "about": "Apartments Rachel checked by hand at communities whose sites block automated price checks. The daily refresh copies these into listings.json. Each row shows on client pages with a 'Rachel checked <date>' tag and is hidden 14 days after its checked date. Edit or remove rows here when prices change.",
  "listings": [
-  { "c": "oakpark", "plan": "B1", "unit": "275", "beds": 2, "baths": 1, "sqft": 858, "price": 1801, "available": "now", "checked": "2026-11-30", "url": "https://www.rainieratx.com/listings/detail/8f0d673c-7c4f-42e5-95e7-9c441a899bec" },
-  { "c": "oakpark", "plan": "B1", "unit": "162", "beds": 2, "baths": 1, "sqft": 858, "price": 1926, "available": "now", "checked": "2026-11-30", "url": "https://www.rainieratx.com/listings/detail/229e2f14-25da-4846-a791-affd7123bf32" },
-  { "c": "oakpark", "plan": "B1", "unit": "170", "beds": 2, "baths": 1, "sqft": 858, "price": 1801, "available": "2026-12-29", "checked": "2026-11-30", "url": "https://www.rainieratx.com/listings/detail/229e2f14-25da-4846-a791-affd7123bf32" },
-  { "c": "harmonsq", "plan": "2 bed / 1 bath", "unit": "4715-202", "beds": 2, "baths": 1, "sqft": 650, "price": 899, "available": "now", "checked": "2026-11-30", "url": "https://www.gbatx.com/listings/detail/90665cf4-aac6-4fe9-9a2d-4257e5c6161b" },
-  { "c": "millersq", "plan": "B1", "unit": "116", "beds": 2, "baths": 1, "sqft": 738, "price": 1264, "available": "now", "checked": "2026-11-30", "url": "https://www.harborgroupmanagement.com/apartments/tx/austin/miller-square-spanish-trails/b1/listing" },
-  { "c": "millersq", "plan": "B1", "unit": "217", "beds": 2, "baths": 1, "sqft": 738, "price": 1264, "available": "2026-12-29", "checked": "2026-11-30", "url": "https://www.harborgroupmanagement.com/apartments/tx/austin/miller-square-spanish-trails/b1/listing" },
-  { "c": "millersq", "plan": "C1", "unit": "216", "beds": 3, "baths": 1, "sqft": 900, "price": 1624, "available": "2026-12-29", "checked": "2026-11-30", "url": "https://www.harborgroupmanagement.com/apartments/tx/austin/miller-square-spanish-trails/c1/listing" },
-  { "c": "bridgewp", "plan": "B4", "beds": 2, "baths": 2, "sqft": 1148, "price": 2032, "available": "2027-01-02", "checked": "2026-11-30", "url": "https://www.windsorparktowers.com/floorplans" },
-  { "c": "muellerx", "plan": "2 bed / 2 bath", "unit": "D-222", "beds": 2, "baths": 2, "sqft": 1038, "price": 1789, "available": "2026-12-08", "checked": "2026-11-30", "special": "50% off first month + $200 admin fee credit", "url": "https://www.muellercrossing.com/units/D-222" },
-  { "c": "muellerx", "plan": "C1", "unit": "J-140", "beds": 3, "baths": 2.5, "sqft": 1421, "price": 2014, "available": "now", "checked": "2026-11-30", "url": "https://www.muellercrossing.com/units/J-140" }
+  {
+   "c": "threevillas",
+   "plan": "2 bed / 2 bath",
+   "unit": "614D",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 997,
+   "price": 1599,
+   "available": "2027-01-10",
+   "checked": "2026-11-30",
+   "url": "https://www.gbatx.com/listings/detail/7a20090c-74f4-4faf-8520-b0ae954a5f0a"
+  },
+  {
+   "c": "oakpark",
+   "plan": "B1",
+   "unit": "275",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 858,
+   "price": 1801,
+   "available": "now",
+   "checked": "2026-11-30",
+   "url": "https://www.rainieratx.com/listings/detail/8f0d673c-7c4f-42e5-95e7-9c441a899bec"
+  },
+  {
+   "c": "oakpark",
+   "plan": "B1",
+   "unit": "162",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 858,
+   "price": 1926,
+   "available": "now",
+   "checked": "2026-11-30",
+   "url": "https://www.rainieratx.com/listings/detail/229e2f14-25da-4846-a791-affd7123bf32"
+  },
+  {
+   "c": "oakpark",
+   "plan": "B1",
+   "unit": "170",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 858,
+   "price": 1801,
+   "available": "2026-12-29",
+   "checked": "2026-11-30",
+   "url": "https://www.rainieratx.com/listings/detail/229e2f14-25da-4846-a791-affd7123bf32"
+  },
+  {
+   "c": "harmonsq",
+   "plan": "2 bed / 1 bath",
+   "unit": "4715-202",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 650,
+   "price": 899,
+   "available": "now",
+   "checked": "2026-11-30",
+   "url": "https://www.gbatx.com/listings/detail/90665cf4-aac6-4fe9-9a2d-4257e5c6161b"
+  },
+  {
+   "c": "millersq",
+   "plan": "B1",
+   "unit": "116",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 738,
+   "price": 1264,
+   "available": "now",
+   "checked": "2026-11-30",
+   "url": "https://www.harborgroupmanagement.com/apartments/tx/austin/miller-square-spanish-trails/b1/listing"
+  },
+  {
+   "c": "millersq",
+   "plan": "B1",
+   "unit": "217",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 738,
+   "price": 1264,
+   "available": "2026-12-29",
+   "checked": "2026-11-30",
+   "url": "https://www.harborgroupmanagement.com/apartments/tx/austin/miller-square-spanish-trails/b1/listing"
+  },
+  {
+   "c": "millersq",
+   "plan": "C1",
+   "unit": "216",
+   "beds": 3,
+   "baths": 1,
+   "sqft": 900,
+   "price": 1624,
+   "available": "2026-12-29",
+   "checked": "2026-11-30",
+   "url": "https://www.harborgroupmanagement.com/apartments/tx/austin/miller-square-spanish-trails/c1/listing"
+  },
+  {
+   "c": "bridgewp",
+   "plan": "B4",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1148,
+   "price": 2032,
+   "available": "2027-01-02",
+   "checked": "2026-11-30",
+   "url": "https://www.windsorparktowers.com/floorplans"
+  },
+  {
+   "c": "muellerx",
+   "plan": "2 bed / 2 bath",
+   "unit": "D-222",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1038,
+   "price": 1789,
+   "available": "2026-12-08",
+   "checked": "2026-11-30",
+   "special": "50% off first month + $200 admin fee credit",
+   "url": "https://www.muellercrossing.com/units/D-222"
+  },
+  {
+   "c": "muellerx",
+   "plan": "C1",
+   "unit": "J-140",
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 1421,
+   "price": 2014,
+   "available": "now",
+   "checked": "2026-11-30",
+   "url": "https://www.muellercrossing.com/units/J-140"
+  }
  ]
 }

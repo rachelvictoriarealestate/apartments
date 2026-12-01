@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:09:41.402Z",
+ "updated": "2026-12-01T02:24:02.297Z",
  "communities": [
   {
    "id": "alexan",
@@ -635,9 +635,9 @@
    "priceType": "from",
    "url": "https://www.apartments.com/three-villas-apartments-north-loop-austin-tx/vzddpkg/",
    "note": "2 bed / 2 bath (997 sq ft) seen around $1,650–$1,850; in-unit washer/dryer, vinyl floors; downstairs units have a fenced yard; 12 units; checked by hand",
-   "status": "manual",
-   "checked": "2026-11-30T23:57:06.832Z",
-   "count": 0,
+   "status": "hand",
+   "checked": "2026-11-30T12:00:00.000Z",
+   "count": 1,
    "lat": 30.323721,
    "lng": -97.734925
   },
@@ -11208,6 +11208,19 @@
    "available": "2026-12-29",
    "checked": "2026-11-30",
    "url": "https://www.rainieratx.com/listings/detail/229e2f14-25da-4846-a791-affd7123bf32",
+   "hand": true
+  },
+  {
+   "c": "threevillas",
+   "plan": "2 bed / 2 bath",
+   "unit": "614D",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 997,
+   "price": 1599,
+   "available": "2027-01-10",
+   "checked": "2026-11-30",
+   "url": "https://www.gbatx.com/listings/detail/7a20090c-74f4-4faf-8520-b0ae954a5f0a",
    "hand": true
   },
   {

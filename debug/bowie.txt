@@ -366,7 +366,7 @@ Check Availability
 #2414
 Floor 24
 1121 sq. ft.
-Starting at $3,963
+Starting at $3,966
 Available Now
 View on Map
 Lease Now
@@ -451,14 +451,14 @@ Check Availability
 #3013
 Floor 30
 1305 sq. ft.
-Starting at $4,339
+Starting at $4,346
 Available Now
 View on Map
 Lease Now
 #2813
 Floor 28
 1305 sq. ft.
-Starting at $4,324
+Starting at $4,331
 Available Now
 View on Map
 Lease Now
@@ -558,12 +558,12 @@ B5b
 2 bed
 2 bath
 1353 sq. ft.
-Starting at $4,234
+Starting at $4,241
 Book a Tour
 Check Availability
 #1714
 1353 sq. ft.
-Starting at $4,234
+Starting at $4,241
 Available Now
 View Virtual Tour
 Lease Now
@@ -648,14 +648,14 @@ Check Availability
 #2013
 Floor 20
 938 sq. ft.
-Starting at $3,157
+Starting at $3,161
 Available Now
 View on Map
 Lease Now
 #1613
 Floor 16
 938 sq. ft.
-Starting at $3,310
+Starting at $3,298
 Available Dec 08
 View on Map
 Lease Now
@@ -760,13 +760,13 @@ Book a Tour
 Check Availability
 #1311
 534 sq. ft.
-Starting at $2,070
+Starting at $2,076
 Available Now
 Lease Now
 #2410
 Floor 24
 534 sq. ft.
-Starting at $2,214
+Starting at $2,226
 Available Now
 View on Map
 Lease Now
@@ -964,7 +964,7 @@ Check Availability
 #1309
 Floor 13
 1092 sq. ft.
-Starting at $3,662
+Starting at $3,663
 Available Now
 View on Map
 Lease Now
@@ -1070,7 +1070,7 @@ Check Availability
 #2605
 Floor 26
 872 sq. ft.
-Starting at $3,089
+Starting at $3,092
 Available Now
 View on Map
 Lease Now
@@ -1176,7 +1176,7 @@ Check Availability
 #2615
 Floor 26
 703 sq. ft.
-Starting at $2,686
+Starting at $2,687
 Available Now
 View on Map
 Lease Now
@@ -1268,7 +1268,7 @@ Check Availability
 #2709
 Floor 27
 1206 sq. ft.
-Starting at $4,184
+Starting at $4,189
 Available Now
 View on Map
 Lease Now
@@ -1353,7 +1353,7 @@ Check Availability
 #1203
 Floor 12
 1148 sq. ft.
-Starting at $3,963
+Starting at $3,966
 Available Now
 View on Map
 Lease Now
@@ -1581,20 +1581,20 @@ A3
 1 bed
 1 bath
 837 sq. ft.
-Starting at $2,842
+Starting at $2,844
 Book a Tour
 Check Availability
 #2711
 Floor 27
 837 sq. ft.
-Starting at $3,137
+Starting at $3,149
 Available Now
 View on Map
 Lease Now
 #1112
 Floor 11
 837 sq. ft.
-Starting at $2,842
+Starting at $2,844
 Available Now
 View on Map
 Lease Now
@@ -1785,7 +1785,7 @@ Check Availability
 #3302
 Floor 33
 896 sq. ft.
-Starting at $3,306
+Starting at $3,310
 Available Now
 View on Map
 Lease Now

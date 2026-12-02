@@ -442,14 +442,21 @@ $3,705
 Apply Now
 Schedule A Tour
 3114
+Best Price
 Move-in Jan 30, 2027
 STARTING FROM
 $3,705
 /month
 View Unit
-1 Unit Available
-1 of 1
-1 Available from Jan 30, 2027
+4214
+Move-in Feb 6, 2027
+STARTING FROM
+$3,925
+/month
+View Unit
+2 Units Available
+1–2 of 2
+2 Available from Jan 30, 2027
 Units
 MOVE-IN DATE
 SORT BY
@@ -458,8 +465,8 @@ Default Order
 Price: Low To High
 Price: High To Low
 Available: Soonest
-1 Unit Available
-1 Available from Jan 30, 2027
+2 Units Available
+2 Available from Jan 30, 2027
 UNIT
 3114
 STARTING FROM
@@ -480,6 +487,35 @@ Open Floor Plan Unit Virtual Tour
 Schedule A Tour
 Apply Now
 VIEW UNIT TOUR
+UNIT
+4214
+STARTING FROM
+$3,925
+/month
+AVAILABILITY
+Feb 6, 2027
+BEDS
+1
+BATHS
+1
+SIZE
+844 Sq. Ft.
+Open Floor Plan Unit Special
+Open Property Apartment Map
+Open Floor Plan Unit Video
+Open Floor Plan Unit Virtual Tour
+Schedule A Tour
+Apply Now
+VIEW UNIT TOUR
+A4
+1 Bed
+1 Bath
+990 Sq. Ft.
+Waitlist
+STARTING FROM
+$4,119
+/month
+Join Waitlist
 A5
 1 Bed
 1 Bath
@@ -499,16 +535,6 @@ STARTING FROM
 $4,130
 /month
 Join Waitlist
-A7
-1 Bed
-1 Bath
-1,009 Sq. Ft.
-Move-in Feb 3, 2027
-STARTING FROM
-$4,775
-/month
-1 unit
-View Floor Plan
 More Floor Plans
 
 A NEW STANDARD OF ELEGANCE
@@ -981,15 +1007,16 @@ STARTING FROM
 $15,815
 /month
 Join Waitlist
-B8
+B5
 2 Beds
-2.5 Baths
-1,899 Sq. Ft.
-Waitlist
+2 Baths
+1,503 Sq. Ft.
+Available now
 STARTING FROM
-$9,809
+$7,575
 /month
-Join Waitlist
+Only 2 units left
+View Floor Plan
 More Floor Plans
 
 A NEW STANDARD OF ELEGANCE
@@ -1364,13 +1391,13 @@ STARTING FROM
 $15,815
 /month
 Join Waitlist
-B7
+B5
 2 Beds
 2 Baths
-1,607 Sq. Ft.
+1,503 Sq. Ft.
 Available now
 STARTING FROM
-$7,830
+$7,575
 /month
 Only 2 units left
 View Floor Plan
@@ -1455,26 +1482,19 @@ Apartment Map
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
 
 STARTING FROM
-$7,830
+$7,900
 /month
 Apply Now
 Schedule A Tour
-4312
-Best Price
-Available now
-STARTING FROM
-$7,830
-/month
-View Unit
 4412
 Available now
 STARTING FROM
 $7,900
 /month
 View Unit
-2 Units Available
-1–2 of 2
-2 Available now
+1 Unit Available
+1 of 1
+1 Available now
 Units
 MOVE-IN DATE
 SORT BY
@@ -1483,28 +1503,8 @@ Default Order
 Price: Low To High
 Price: High To Low
 Available: Soonest
-2 Units Available
-2 Available now
-UNIT
-4312
-STARTING FROM
-$7,830
-/month
-AVAILABILITY
-Available now
-BEDS
-2
-BATHS
-2
-SIZE
-1,607 Sq. Ft.
-Open Floor Plan Unit Special
-Open Property Apartment Map
-Open Floor Plan Unit Video
-Open Floor Plan Unit Virtual Tour
-Schedule A Tour
-Apply Now
-VIEW UNIT TOUR
+1 Unit Available
+1 Available now
 UNIT
 4412
 STARTING FROM

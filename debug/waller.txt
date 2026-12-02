@@ -254,20 +254,6 @@ February 1st, 2027
 View details
 , Unit 1905
 
-Unit 1205
-
-1
-
-13 mo
-
-$2,010
-
-$1,805
-
-Now
-View details
-, Unit 1205
-
 Unit 2705
 
 1
@@ -408,7 +394,7 @@ $2,430
 
 $2,225
 
-December 2nd, 2026
+Now
 View details
 , Unit 710
 
@@ -642,21 +628,6 @@ Now
 View details
 , Unit 807
 
-Unit 2507
-
-1
-
-13 mo
-
-$2,755
-
-$2,550
-
-Now
-View details
-, Unit 2507
-Show 4 available
-
 T-12
 
 1 bed
@@ -721,6 +692,86 @@ $2,630
 December 11th, 2026
 View details
 , Unit 2312
+
+T-06
+
+1 bed
+·
+1 bath
+·
+661 sq. ft.
+
+Total from
+$2,630
+
+Base rent from $2,425
+
+Unit | Building
+
+Lease
+
+Total
+
+Base Rent
+
+Available
+
+Unit 806
+
+1
+
+13 mo
+
+$2,630
+
+$2,425
+
+January 20th, 2027
+View details
+, Unit 806
+
+Unit 706
+
+1
+
+13 mo
+
+$2,630
+
+$2,425
+
+January 7th, 2027
+View details
+, Unit 706
+
+Unit 2506
+
+1
+
+13 mo
+
+$2,780
+
+$2,575
+
+December 28th, 2026
+View details
+, Unit 2506
+
+Unit 2906
+
+1
+
+13 mo
+
+$2,820
+
+$2,615
+
+January 24th, 2027
+View details
+, Unit 2906
+Show 4 available
 
 T-13
 
@@ -824,71 +875,20 @@ December 28th, 2026
 View details
 , Unit 1204
 
-Unit 2504
+Unit 2004
 
 1
 
 13 mo
 
-$2,805
+$2,755
 
-$2,600
+$2,550
 
-Now
+February 22nd, 2027
 View details
-, Unit 2504
+, Unit 2004
 Show 4 available
-
-T-06
-
-1 bed
-·
-1 bath
-·
-661 sq. ft.
-
-Total from
-$2,780
-
-Base rent from $2,575
-
-Unit | Building
-
-Lease
-
-Total
-
-Base Rent
-
-Available
-
-Unit 2506
-
-1
-
-13 mo
-
-$2,780
-
-$2,575
-
-January 2nd, 2027
-View details
-, Unit 2506
-
-Unit 2906
-
-1
-
-13 mo
-
-$2,820
-
-$2,615
-
-January 24th, 2027
-View details
-, Unit 2906
 
 T-01
 
@@ -940,20 +940,6 @@ $3,225
 Now
 View details
 , Unit 701A
-
-Unit 2401
-
-1
-
-13 mo
-
-$3,555
-
-$3,350
-
-February 16th, 2027
-View details
-, Unit 2401
 
 T-08
 
@@ -1410,6 +1396,10 @@ Map
 Experience a culture hub, world-class dining, and unparalleled nightlife in Austin's Downtown/Warehouse District. Find your next apartment in Texas's capital city.
 Explore Downtown Austin
 GS
+Keyboard shortcuts
+Map data ©2026 Google
+Terms
+Report a map error
 Pricing and costs
 What is Total Monthly Leasing Price (TMLP)?
 

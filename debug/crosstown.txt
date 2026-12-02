@@ -45,9 +45,9 @@ Studio
 418 sq. ft.
 
 Total from
-$1,008
+$1,003
 
-Base rent from $955
+Base rent from $950
 
 Unit | Building
 
@@ -58,6 +58,20 @@ Total
 Base Rent
 
 Available
+
+Unit 2111
+
+2
+
+12 mo
+
+$1,003
+
+$950
+
+Now
+View details
+, Unit 2111
 
 Unit 2206
 
@@ -73,6 +87,48 @@ January 16th, 2027
 View details
 , Unit 2206
 
+Unit 1127
+
+1
+
+12 mo
+
+$1,048
+
+$995
+
+Now
+View details
+, Unit 1127
+
+Unit 1529
+
+1
+
+12 mo
+
+$1,048
+
+$995
+
+Now
+View details
+, Unit 1529
+
+Unit 1230
+
+1
+
+12 mo
+
+$1,048
+
+$995
+
+Now
+View details
+, Unit 1230
+
 Unit 1438
 
 1
@@ -86,20 +142,6 @@ $1,015
 February 16th, 2027
 View details
 , Unit 1438
-
-Unit 2111
-
-2
-
-12 mo
-
-$1,103
-
-$1,050
-
-Now
-View details
-, Unit 2111
 
 Unit 2209
 
@@ -115,6 +157,20 @@ Now
 View details
 , Unit 2209
 
+Unit 1442
+
+1
+
+12 mo
+
+$1,108
+
+$1,055
+
+Now
+View details
+, Unit 1442
+
 Unit 2309
 
 2
@@ -129,34 +185,6 @@ Now
 View details
 , Unit 2309
 
-Unit 1127
-
-1
-
-12 mo
-
-$1,148
-
-$1,095
-
-Now
-View details
-, Unit 1127
-
-Unit 1529
-
-1
-
-12 mo
-
-$1,148
-
-$1,095
-
-Now
-View details
-, Unit 1529
-
 Unit 2105
 
 2
@@ -167,23 +195,23 @@ $1,203
 
 $1,150
 
-December 2nd, 2026
+Now
 View details
 , Unit 2105
 
-Unit 1138
+Unit 1227
 
 1
 
 12 mo
 
-$1,248
+$1,233
 
-$1,195
+$1,180
 
-December 8th, 2026
+Now
 View details
-, Unit 1138
+, Unit 1227
 
 Unit 1106
 
@@ -199,20 +227,6 @@ January 2nd, 2027
 View details
 , Unit 1106
 
-Unit 1442
-
-1
-
-12 mo
-
-$1,308
-
-$1,255
-
-Now
-View details
-, Unit 1442
-
 Unit 1331
 
 1
@@ -226,20 +240,6 @@ $1,280
 Now
 View details
 , Unit 1331
-
-Unit 1227
-
-1
-
-12 mo
-
-$1,333
-
-$1,280
-
-Now
-View details
-, Unit 1227
 
 Unit 1429
 
@@ -265,9 +265,9 @@ A1
 555 sq. ft.
 
 Total from
-$1,428
+$1,458
 
-Base rent from $1,375
+Base rent from $1,405
 
 Unit | Building
 
@@ -278,20 +278,6 @@ Total
 Base Rent
 
 Available
-
-Unit 1340
-
-1
-
-12 mo
-
-$1,428
-
-$1,375
-
-December 15th, 2026
-View details
-, Unit 1340
 
 Unit 1019
 
@@ -447,9 +433,9 @@ B1
 768 sq. ft.
 
 Total from
-$1,663
+$1,563
 
-Base rent from $1,610
+Base rent from $1,510
 
 Unit | Building
 
@@ -467,9 +453,9 @@ Unit 1237
 
 12 mo
 
-$1,663
+$1,563
 
-$1,610
+$1,510
 
 Now
 View details
@@ -481,9 +467,9 @@ Unit 1337
 
 12 mo
 
-$1,693
+$1,593
 
-$1,640
+$1,540
 
 Now
 View details
@@ -541,9 +527,9 @@ B2
 980 sq. ft.
 
 Total from
-$1,768
+$1,668
 
-Base rent from $1,715
+Base rent from $1,615
 
 Unit | Building
 
@@ -561,9 +547,9 @@ Unit 1444
 
 12 mo
 
-$1,768
+$1,668
 
-$1,715
+$1,615
 
 Now
 View details

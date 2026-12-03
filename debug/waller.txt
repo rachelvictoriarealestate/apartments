@@ -76,20 +76,6 @@ January 11th, 2027
 View details
 , Unit 711
 
-Unit 1911
-
-1
-
-13 mo
-
-$1,950
-
-$1,745
-
-Now
-View details
-, Unit 1911
-
 Unit 811
 
 1
@@ -215,7 +201,7 @@ $1,890
 December 7th, 2026
 View details
 , Unit 911
-Show 11 available
+Show 10 available
 
 T-05
 
@@ -264,7 +250,7 @@ $2,065
 
 $1,860
 
-December 4th, 2026
+Now
 View details
 , Unit 2705
 
@@ -332,6 +318,21 @@ $1,975
 January 5th, 2027
 View details
 , Unit 809
+
+Unit 1309
+
+1
+
+13 mo
+
+$2,210
+
+$2,005
+
+February 17th, 2027
+View details
+, Unit 1309
+Show 4 available
 
 T-10
 
@@ -492,9 +493,9 @@ T-03
 559 sq. ft.
 
 Total from
-$2,460
+$2,465
 
-Base rent from $2,255
+Base rent from $2,260
 
 Unit | Building
 
@@ -505,20 +506,6 @@ Total
 Base Rent
 
 Available
-
-Unit 1303
-
-1
-
-13 mo
-
-$2,460
-
-$2,255
-
-Now
-View details
-, Unit 1303
 
 Unit 1503
 
@@ -561,7 +548,6 @@ $2,410
 Now
 View details
 , Unit 3003
-Show 4 available
 
 T-07
 
@@ -665,6 +651,20 @@ January 15th, 2027
 View details
 , Unit 612
 
+Unit 812
+
+1
+
+13 mo
+
+$2,705
+
+$2,500
+
+February 22nd, 2027
+View details
+, Unit 812
+
 Unit 2012
 
 1
@@ -692,6 +692,7 @@ $2,630
 December 11th, 2026
 View details
 , Unit 2312
+Show 4 available
 
 T-06
 
@@ -810,6 +811,20 @@ January 15th, 2027
 View details
 , Unit 613
 
+Unit 813
+
+1
+
+13 mo
+
+$2,630
+
+$2,425
+
+February 15th, 2027
+View details
+, Unit 813
+
 T-04
 
 1 bed
@@ -861,20 +876,6 @@ January 15th, 2027
 View details
 , Unit 604
 
-Unit 1204
-
-1
-
-13 mo
-
-$2,660
-
-$2,455
-
-December 28th, 2026
-View details
-, Unit 1204
-
 Unit 2004
 
 1
@@ -888,7 +889,6 @@ $2,550
 February 22nd, 2027
 View details
 , Unit 2004
-Show 4 available
 
 T-01
 
@@ -1509,6 +1509,69 @@ Submit
 
 By clicking "Submit," you consent to receive email communications from Greystar solely in connection with your inquiry and the specific property you have expressed interest in. You confirm that the contact information provided is your own. Your information will be processed in accordance with our Global Privacy Policy. You may unsubscribe from these communications at any time by clicking the unsubscribe link or replying "unsubscribe" to any message.
 
+Similar communities
+
+Similar communities
+
+You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
+
+Ashton Austin
+101 Colorado St., Austin, TX 78701
+
+18 month lease from
+$3,074
+
+Base rent from $2,916
+
+SEVEN Apartments
+615 W 7th St, Austin, TX 78701
+
+12 month lease from
+$2,393
+
+Base rent from $2,331
+
+700 River
+700 River Street, Austin, TX 78701
+
+12 month lease from
+$2,774
+
+Base rent from $2,516
+
+Lux Living
+Railyard Apartments
+201 E. 4th Street, Austin, TX 78701
+
+Contact the community for more information on price and availability
+
+Renovated
+Pressler Apartments
+507 Pressler Street, Austin, TX 78703
+
+Contact the community for more information on price and availability
+
+Northshore Apartments
+110 San Antonio Street, Austin, TX 78701
+
+Contact the community for more information on price and availability
+
+5th Street Commons Apartments
+1611 West 5th Street, Austin, TX 78703
+
+Contact the community for more information on price and availability
+
+Location
+Laurel
+2001 Ed Bluestein Blvd, Austin, TX 78721
+
+18 month lease from
+$1,258
+
+Base rent from $1,199
+
+1 of 7
+Search Greystar Communities
 Find a rental
 Search for homes
 Homes to rent

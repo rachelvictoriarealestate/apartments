@@ -60,11 +60,11 @@ Studio
 1 bath
 531 - 807 sq. ft.
 
-$1,558.37 - $1,674.37 /mo*
+$1,309.37 - $1,674.37 /mo*
 
 Only 2 Left!
 
-15 months$1,441 - $1,557 Base Rent
+14 months$1,192 - $1,557 Base Rent
 * Total Monthly Leasing Price
 
 New Homes Available
@@ -96,11 +96,11 @@ A1 Affordable
 
 Find out if you qualify
 
-$1,218.37 - $1,311.37 /mo*
+$1,292.37 /mo*
 
-Only 3 Left!
+Only 1 Left!
 
-12 months$1,101 - $1,194 Base Rent
+12 months$1,175 Base Rent
 * Total Monthly Leasing Price
 
 New Homes Available
@@ -113,8 +113,8 @@ A2
 1 bath
 710 sq. ft.
 
-$1,469.37 - $1,574.37 /mo*
-15 months$1,352 - $1,457 Base Rent
+$1,509.37 - $1,574.37 /mo*
+15 months$1,392 - $1,457 Base Rent
 * Total Monthly Leasing Price
 
 Income Restrictions Apply
@@ -159,8 +159,8 @@ A3 Affordable
 
 Find out if you qualify
 
-$1,243.37 - $1,511.37 /mo*
-12 months$1,126 - $1,394 Base Rent
+$1,199.37 - $1,511.37 /mo*
+12 months$1,082 - $1,394 Base Rent
 * Total Monthly Leasing Price
 
 New Homes Available
@@ -386,9 +386,9 @@ Studio
 1 bath
 531 - 807 sq. ft.
 Only 2 Left!
-$1,558.37 - $1,674.37 /mo*
-15 months
-$1,441 - $1,557 Base Rent
+$1,309.37 - $1,674.37 /mo*
+14 months
+$1,192 - $1,557 Base Rent
 Virtual Tour
 Book a Tour
 Check Availability
@@ -396,9 +396,9 @@ Check Availability
 Building 3
 Floor 1
 531 sq. ft.
-$1,558.37 /mo*
-15 months
-$1,441 Base Rent
+$1,309.37 /mo*
+14 months
+$1,192 Base Rent
 Available Now
 #1415
 Building 3
@@ -758,24 +758,16 @@ A1 Affordable
 1 bath
 661 - 737 sq. ft.
 Find out if you qualify
-Only 3 Left!
-$1,218.37 - $1,311.37 /mo*
+Only 1 Left!
+$1,292.37 /mo*
 12 months
-$1,101 - $1,194 Base Rent
+$1,175 Base Rent
 Do You Qualify?
 Income Restrictions Apply
 Our community is part of the Affordable Rental Program. We offer income-based apartments in Austin as part of the program designed to reduce the barrier to affordable quality housing for the working force community in Austin.
 Find Out If You Qualify
 Book a Tour
 Check Availability
-#1434
-Building 3
-Floor 4
-737 sq. ft.
-$1,218.37 /mo*
-12 months
-$1,101 Base Rent
-Available Now
 #2218
 Building 2
 Floor 2
@@ -783,14 +775,6 @@ Floor 2
 $1,292.37 /mo*
 12 months
 $1,175 Base Rent
-Available Now
-#2134
-Building 2
-Floor 1
-690 sq. ft.
-$1,311.37 /mo*
-12 months
-$1,194 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -959,29 +943,13 @@ A2
 1 bed
 1 bath
 710 sq. ft.
-$1,469.37 - $1,574.37 /mo*
+$1,509.37 - $1,574.37 /mo*
 15 months
-$1,352 - $1,457 Base Rent
+$1,392 - $1,457 Base Rent
 New Homes Available
 Book a Tour
 Check Availability
-#2419
-Building 2
-Floor 4
-698 sq. ft.
-$1,469.37 /mo*
-15 months
-$1,352 Base Rent
-Available Now
 #2314
-Building 2
-Floor 3
-698 sq. ft.
-$1,509.37 /mo*
-15 months
-$1,392 Base Rent
-Available Now
-#2340
 Building 2
 Floor 3
 698 sq. ft.
@@ -1756,15 +1724,23 @@ A3 Affordable
 1 bath
 735 - 760 sq. ft.
 Find out if you qualify
-$1,243.37 - $1,511.37 /mo*
+$1,199.37 - $1,511.37 /mo*
 12 months
-$1,126 - $1,394 Base Rent
+$1,082 - $1,394 Base Rent
 Do You Qualify?
 Income Restrictions Apply
 Our community is part of the Affordable Rental Program. We offer income-based apartments in Austin as part of the program designed to reduce the barrier to affordable quality housing for the working force community in Austin.
 Find Out If You Qualify
 Book a Tour
 Check Availability
+#1110
+Building 3
+Floor 1
+735 sq. ft.
+$1,199.37 /mo*
+12 months
+$1,082 Base Rent
+Available Now
 #1112
 Building 3
 Floor 1
@@ -3371,9 +3347,9 @@ Available Now
 Building 1
 Floor 4
 1101 sq. ft.
-$1,618.37 /mo*
+$1,614.37 /mo*
 12 months
-$1,501 Base Rent
+$1,497 Base Rent
 Available Now
 #5117
 Building 1

@@ -117,7 +117,7 @@ Floor
 0 avail
 Floor
 29
-3 avail
+2 avail
 Floor
 30
 2 avail
@@ -135,8 +135,8 @@ Studio
 
 Floor Plan layout: S1
 
-$2,072 /mo*
-7 months$1,909 Base Rent
+$2,038 /mo*
+7 months$1,875 Base Rent
 
 S2
 
@@ -150,8 +150,8 @@ Studio
 
 Floor Plan layout: S2
 
-$2,110 /mo*
-16 months$1,947 Base Rent
+$2,086 /mo*
+16 months$1,923 Base Rent
 
 S1
 
@@ -165,8 +165,8 @@ Studio
 
 Floor Plan layout: S1
 
-$1,979 /mo*
-16 months$1,816 Base Rent
+$1,955 /mo*
+16 months$1,792 Base Rent
 
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 
@@ -238,7 +238,7 @@ Lease Violation Fee
 Non-Sufficient Funds Fee	$30.00	Per Occurrence	Situational
 Transfer Fee 
 	$500.00 - $2,000.00	Per Occurrence	Situational
-Date of Issuance: 12/1/2026
+Date of Issuance: 12/2/2026
 Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
  Download PDF
 The Quincy
@@ -320,9 +320,9 @@ Studio
 1 bath
 382 sq. ft.
 Only 2 left!
-$1,979 - $2,072 /mo*
+$1,955 - $2,038 /mo*
 16 months
-$1,816 - $1,909 Base Rent
+$1,792 - $1,875 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -430,17 +430,17 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 12
 382 sq. ft.
-$2,072 /mo*
+$2,038 /mo*
 7 months
-$1,909 Base Rent
+$1,875 Base Rent
 Available Now
 #1204
 Building 1
 Floor 12
 382 sq. ft.
-$1,979 /mo*
+$1,955 /mo*
 16 months
-$1,816 Base Rent
+$1,792 Base Rent
 Available Feb 07
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -531,6 +531,10 @@ Wed
 30
 Thu
 31
+Fri
+1
+Sat
+2
 December
 Sun
 Mon
@@ -583,19 +587,6 @@ Sat
 9
 Choose a Time
 Friday, December 4, 2026
-10:00 am
-10:30 am
-11:00 am
-11:30 am
-12:00 pm
-12:30 pm
-1:00 pm
-1:30 pm
-2:00 pm
-2:30 pm
-3:00 pm
-3:30 pm
-4:00 pm
 4:30 pm
 5:00 pm
 Next
@@ -708,9 +699,9 @@ Studio
 1 bath
 415 sq. ft.
 Only 1 left!
-$2,110 /mo*
+$2,086 /mo*
 16 months
-$1,947 Base Rent
+$1,923 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -818,9 +809,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 12
 415 sq. ft.
-$2,110 /mo*
+$2,086 /mo*
 16 months
-$1,947 Base Rent
+$1,923 Base Rent
 Available Jan 15
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -911,6 +902,10 @@ Wed
 30
 Thu
 31
+Fri
+1
+Sat
+2
 December
 Sun
 Mon
@@ -963,19 +958,6 @@ Sat
 9
 Choose a Time
 Friday, December 4, 2026
-10:00 am
-10:30 am
-11:00 am
-11:30 am
-12:00 pm
-12:30 pm
-1:00 pm
-1:30 pm
-2:00 pm
-2:30 pm
-3:00 pm
-3:30 pm
-4:00 pm
 4:30 pm
 5:00 pm
 Next
@@ -1088,9 +1070,9 @@ Studio
 1 bath
 519 sq. ft.
 Only 2 left!
-$2,417 - $2,970 /mo*
+$2,393 - $2,946 /mo*
 16 months
-$2,254 - $2,807 Base Rent
+$2,230 - $2,783 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -1198,17 +1180,17 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 30
 519 sq. ft.
-$2,970 /mo*
+$2,946 /mo*
 7 months
-$2,807 Base Rent
+$2,783 Base Rent
 Available Now
 #2603
 Building 1
 Floor 26
 519 sq. ft.
-$2,417 /mo*
+$2,393 /mo*
 16 months
-$2,254 Base Rent
+$2,230 Base Rent
 Available Jan 21
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -1299,6 +1281,10 @@ Wed
 30
 Thu
 31
+Fri
+1
+Sat
+2
 December
 Sun
 Mon
@@ -1351,19 +1337,6 @@ Sat
 9
 Choose a Time
 Friday, December 4, 2026
-10:00 am
-10:30 am
-11:00 am
-11:30 am
-12:00 pm
-12:30 pm
-1:00 pm
-1:30 pm
-2:00 pm
-2:30 pm
-3:00 pm
-3:30 pm
-4:00 pm
 4:30 pm
 5:00 pm
 Next
@@ -1679,6 +1652,10 @@ Wed
 30
 Thu
 31
+Fri
+1
+Sat
+2
 December
 Sun
 Mon
@@ -1731,19 +1708,6 @@ Sat
 9
 Choose a Time
 Friday, December 4, 2026
-10:00 am
-10:30 am
-11:00 am
-11:30 am
-12:00 pm
-12:30 pm
-1:00 pm
-1:30 pm
-2:00 pm
-2:30 pm
-3:00 pm
-3:30 pm
-4:00 pm
 4:30 pm
 5:00 pm
 Next
@@ -2067,6 +2031,10 @@ Wed
 30
 Thu
 31
+Fri
+1
+Sat
+2
 December
 Sun
 Mon
@@ -2119,19 +2087,6 @@ Sat
 9
 Choose a Time
 Friday, December 4, 2026
-10:00 am
-10:30 am
-11:00 am
-11:30 am
-12:00 pm
-12:30 pm
-1:00 pm
-1:30 pm
-2:00 pm
-2:30 pm
-3:00 pm
-3:30 pm
-4:00 pm
 4:30 pm
 5:00 pm
 Next
@@ -2244,9 +2199,9 @@ A3C
 1 bath
 770 sq. ft.
 Only 3 left!
-$3,193 - $3,656 /mo*
+$3,197 - $3,660 /mo*
 16 months
-$3,030 - $3,493 Base Rent
+$3,034 - $3,497 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -2354,25 +2309,25 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 22
 770 sq. ft.
-$3,193 /mo*
+$3,197 /mo*
 16 months
-$3,030 Base Rent
+$3,034 Base Rent
 Available Dec 17
 #2913
 Building 1
 Floor 29
 770 sq. ft.
-$3,394 /mo*
+$3,398 /mo*
 16 months
-$3,231 Base Rent
+$3,235 Base Rent
 Available Dec 27
 #3013
 Building 1
 Floor 30
 770 sq. ft.
-$3,656 /mo*
+$3,660 /mo*
 16 months
-$3,493 Base Rent
+$3,497 Base Rent
 Available Dec 27
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -2463,6 +2418,10 @@ Wed
 30
 Thu
 31
+Fri
+1
+Sat
+2
 December
 Sun
 Mon
@@ -2515,19 +2474,6 @@ Sat
 9
 Choose a Time
 Friday, December 4, 2026
-10:00 am
-10:30 am
-11:00 am
-11:30 am
-12:00 pm
-12:30 pm
-1:00 pm
-1:30 pm
-2:00 pm
-2:30 pm
-3:00 pm
-3:30 pm
-4:00 pm
 4:30 pm
 5:00 pm
 Next
@@ -2640,9 +2586,9 @@ A3A
 1 bath
 775 sq. ft.
 Only 3 left!
-$3,069 - $3,114 /mo*
+$3,073 - $3,118 /mo*
 16 months
-$2,906 - $2,951 Base Rent
+$2,910 - $2,955 Base Rent
 Virtual Tour
 PDF
 Schedule a Tour
@@ -2751,25 +2697,25 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 26
 775 sq. ft.
-$3,114 /mo*
+$3,118 /mo*
 16 months
-$2,951 Base Rent
+$2,955 Base Rent
 Available Now
 #2005
 Building 1
 Floor 20
 775 sq. ft.
-$3,069 /mo*
-16 months
-$2,906 Base Rent
+$3,073 /mo*
+15 months
+$2,910 Base Rent
 Available Jan 02
 #2205
 Building 1
 Floor 22
 775 sq. ft.
-$3,094 /mo*
+$3,098 /mo*
 15 months
-$2,931 Base Rent
+$2,935 Base Rent
 Available Jan 05
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -2860,6 +2806,10 @@ Wed
 30
 Thu
 31
+Fri
+1
+Sat
+2
 December
 Sun
 Mon
@@ -2912,19 +2862,6 @@ Sat
 9
 Choose a Time
 Friday, December 4, 2026
-10:00 am
-10:30 am
-11:00 am
-11:30 am
-12:00 pm
-12:30 pm
-1:00 pm
-1:30 pm
-2:00 pm
-2:30 pm
-3:00 pm
-3:30 pm
-4:00 pm
 4:30 pm
 5:00 pm
 Next
@@ -3037,9 +2974,9 @@ A3B
 1 bath
 778 sq. ft.
 Only 3 left!
-$2,995 - $3,278 /mo*
+$2,998 - $3,282 /mo*
 16 months
-$2,832 - $3,115 Base Rent
+$2,835 - $3,119 Base Rent
 Virtual Tour
 PDF
 Schedule a Tour
@@ -3148,25 +3085,25 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 27
 778 sq. ft.
-$3,153 /mo*
+$3,157 /mo*
 16 months
-$2,990 Base Rent
+$2,994 Base Rent
 Available Dec 31
 #1504
 Building 1
 Floor 15
 778 sq. ft.
-$2,995 /mo*
-16 months
-$2,832 Base Rent
-Available Feb 04
+$2,998 /mo*
+15 months
+$2,835 Base Rent
+Available Jan 31
 #2904
 Building 1
 Floor 29
 778 sq. ft.
-$3,278 /mo*
+$3,282 /mo*
 16 months
-$3,115 Base Rent
+$3,119 Base Rent
 Available Feb 07
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -3257,6 +3194,10 @@ Wed
 30
 Thu
 31
+Fri
+1
+Sat
+2
 December
 Sun
 Mon
@@ -3309,19 +3250,6 @@ Sat
 9
 Choose a Time
 Friday, December 4, 2026
-10:00 am
-10:30 am
-11:00 am
-11:30 am
-12:00 pm
-12:30 pm
-1:00 pm
-1:30 pm
-2:00 pm
-2:30 pm
-3:00 pm
-3:30 pm
-4:00 pm
 4:30 pm
 5:00 pm
 Next
@@ -3433,10 +3361,10 @@ A4A
 1 bed
 1 bath
 818 sq. ft.
-Only 3 left!
-$3,339 - $3,430 /mo*
+Only 2 left!
+$3,343 - $3,434 /mo*
 16 months
-$3,176 - $3,267 Base Rent
+$3,180 - $3,271 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -3544,25 +3472,17 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 25
 818 sq. ft.
-$3,339 /mo*
+$3,343 /mo*
 16 months
-$3,176 Base Rent
-Available Now
-#2914
-Building 1
-Floor 29
-818 sq. ft.
-$3,364 /mo*
-16 months
-$3,201 Base Rent
+$3,180 Base Rent
 Available Now
 #2615
 Building 1
 Floor 26
 818 sq. ft.
-$3,430 /mo*
+$3,434 /mo*
 16 months
-$3,267 Base Rent
+$3,271 Base Rent
 Available Feb 04
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -3653,6 +3573,10 @@ Wed
 30
 Thu
 31
+Fri
+1
+Sat
+2
 December
 Sun
 Mon
@@ -3705,19 +3629,6 @@ Sat
 9
 Choose a Time
 Friday, December 4, 2026
-10:00 am
-10:30 am
-11:00 am
-11:30 am
-12:00 pm
-12:30 pm
-1:00 pm
-1:30 pm
-2:00 pm
-2:30 pm
-3:00 pm
-3:30 pm
-4:00 pm
 4:30 pm
 5:00 pm
 Next
@@ -3830,9 +3741,9 @@ A4B
 1 bath
 874 sq. ft.
 Only 2 left!
-$3,216 - $3,224 /mo*
+$3,220 - $3,228 /mo*
 16 months
-$3,053 - $3,061 Base Rent
+$3,057 - $3,065 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -3940,17 +3851,17 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 15
 874 sq. ft.
-$3,224 /mo*
+$3,228 /mo*
 16 months
-$3,061 Base Rent
+$3,065 Base Rent
 Available Dec 09
 #1312
 Building 1
 Floor 13
 874 sq. ft.
-$3,216 /mo*
+$3,220 /mo*
 15 months
-$3,053 Base Rent
+$3,057 Base Rent
 Available Jan 31
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -4041,6 +3952,10 @@ Wed
 30
 Thu
 31
+Fri
+1
+Sat
+2
 December
 Sun
 Mon
@@ -4093,19 +4008,6 @@ Sat
 9
 Choose a Time
 Friday, December 4, 2026
-10:00 am
-10:30 am
-11:00 am
-11:30 am
-12:00 pm
-12:30 pm
-1:00 pm
-1:30 pm
-2:00 pm
-2:30 pm
-3:00 pm
-3:30 pm
-4:00 pm
 4:30 pm
 5:00 pm
 Next
@@ -4332,7 +4234,7 @@ Floor 22
 $4,147 /mo*
 16 months
 $3,984 Base Rent
-Available Dec 27
+Available Dec 26
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
 Where bold luxury meets inner grit.
@@ -4422,6 +4324,10 @@ Wed
 30
 Thu
 31
+Fri
+1
+Sat
+2
 December
 Sun
 Mon
@@ -4474,19 +4380,6 @@ Sat
 9
 Choose a Time
 Friday, December 4, 2026
-10:00 am
-10:30 am
-11:00 am
-11:30 am
-12:00 pm
-12:30 pm
-1:00 pm
-1:30 pm
-2:00 pm
-2:30 pm
-3:00 pm
-3:30 pm
-4:00 pm
 4:30 pm
 5:00 pm
 Next

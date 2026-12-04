@@ -40,9 +40,9 @@ Studio - 2 Bedrooms
 
 Total Monthly Price Starting at
 
-$2,570.50
+$1,994.50
 
-(Base Rent $2,568)
+(Base Rent $1,992)
 
 Schedule a Tour
 Floor Plans & Pricing
@@ -84,6 +84,38 @@ Square footage & measurements are approximate, and floor plan details may vary.
 1 Bedrooms
 
 We have a variety of 1-bedroom apartment floorplans to suit your lifestyle, including floor plans with with an office/den to work at home.
+
+Virtual Tours
+
+A2A
+
+1 AVAILABLE UNIT
+
+Bed
+
+1
+
+Bath
+
+1
+
+SQFT
+
+676
+
+Available
+
+Now
+
+Total Monthly Price Starting at
+
+$1,994.50/mo.
+
+(Base Rent $1,992)
+
+Get Pricing
+
+Square footage & measurements are approximate, and floor plan details may vary.
 
 Virtual Tours
 
@@ -145,33 +177,11 @@ Now
 
 Total Monthly Price Starting at
 
-$2,621.50/mo.
+$2,646.50/mo.
 
-(Base Rent $2,619)
+(Base Rent $2,644)
 
 Get Pricing
-
-Square footage & measurements are approximate, and floor plan details may vary.
-
-Virtual Tours
-
-A2A
-
-0 AVAILABLE UNITS
-
-Bed
-
-1
-
-Bath
-
-1
-
-SQFT
-
-676
-
-Contact Office
 
 Square footage & measurements are approximate, and floor plan details may vary.
 
@@ -361,28 +371,6 @@ Square footage & measurements are approximate, and floor plan details may vary.
 
 Virtual Tours
 
-A4B
-
-0 AVAILABLE UNITS
-
-Bed
-
-1
-
-Bath
-
-1
-
-SQFT
-
-831
-
-Contact Office
-
-Square footage & measurements are approximate, and floor plan details may vary.
-
-Virtual Tours
-
 A6D
 
 Den/Office
@@ -400,6 +388,28 @@ Bath
 SQFT
 
 1010
+
+Contact Office
+
+Square footage & measurements are approximate, and floor plan details may vary.
+
+Virtual Tours
+
+A4B
+
+0 AVAILABLE UNITS
+
+Bed
+
+1
+
+Bath
+
+1
+
+SQFT
+
+831
 
 Contact Office
 
@@ -437,7 +447,7 @@ Virtual Tours
 
 C4A
 
-2 AVAILABLE UNITS
+3 AVAILABLE UNITS
 
 Bed
 
@@ -459,9 +469,9 @@ Now
 
 Total Monthly Price Starting at
 
-$2,570.50/mo.
+$2,577.50/mo.
 
-(Base Rent $2,568)
+(Base Rent $2,575)
 
 Get Pricing
 
@@ -491,9 +501,9 @@ Available
 
 Total Monthly Price Starting at
 
-$2,722.50/mo.
+$2,723.50/mo.
 
-(Base Rent $2,720)
+(Base Rent $2,721)
 
 Get Pricing
 
@@ -525,9 +535,9 @@ Available
 
 Total Monthly Price Starting at
 
-$2,956.50/mo.
+$2,957.50/mo.
 
-(Base Rent $2,954)
+(Base Rent $2,955)
 
 Get Pricing
 
@@ -557,9 +567,9 @@ Now
 
 Total Monthly Price Starting at
 
-$3,466.50/mo.
+$3,457.50/mo.
 
-(Base Rent $3,464)
+(Base Rent $3,455)
 
 Get Pricing
 
@@ -591,30 +601,6 @@ Square footage & measurements are approximate, and floor plan details may vary.
 
 Virtual Tours
 
-C4
-
-0 AVAILABLE UNITS
-
-Bed
-
-2
-
-Bath
-
-2
-
-SQFT
-
-1043
-
-1099
-
-Contact Office
-
-Square footage & measurements are approximate, and floor plan details may vary.
-
-Virtual Tours
-
 C8AD
 
 Den/Office
@@ -632,6 +618,30 @@ Bath
 SQFT
 
 1437
+
+Contact Office
+
+Square footage & measurements are approximate, and floor plan details may vary.
+
+Virtual Tours
+
+C4
+
+0 AVAILABLE UNITS
+
+Bed
+
+2
+
+Bath
+
+2
+
+SQFT
+
+1043
+
+1099
 
 Contact Office
 

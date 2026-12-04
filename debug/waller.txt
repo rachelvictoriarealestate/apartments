@@ -399,6 +399,20 @@ Now
 View details
 , Unit 710
 
+Unit 1410
+
+1
+
+13 mo
+
+$2,470
+
+$2,265
+
+February 8th, 2027
+View details
+, Unit 1410
+
 Unit 1810
 
 1
@@ -482,7 +496,7 @@ $2,385
 Now
 View details
 , Unit 2610
-Show 9 available
+Show 10 available
 
 T-03
 
@@ -1515,10 +1529,19 @@ Similar communities
 
 You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
 
+700 River
+700 River Street, Austin, TX 78701
+
+12 month lease from
+$2,774
+
+Base rent from $2,516
+
+Lux Living
 Ashton Austin
 101 Colorado St., Austin, TX 78701
 
-18 month lease from
+17 month lease from
 $3,074
 
 Base rent from $2,916
@@ -1531,26 +1554,12 @@ $2,393
 
 Base rent from $2,331
 
-700 River
-700 River Street, Austin, TX 78701
-
-12 month lease from
-$2,774
-
-Base rent from $2,516
-
-Lux Living
 Railyard Apartments
 201 E. 4th Street, Austin, TX 78701
 
 Contact the community for more information on price and availability
 
 Renovated
-Pressler Apartments
-507 Pressler Street, Austin, TX 78703
-
-Contact the community for more information on price and availability
-
 Northshore Apartments
 110 San Antonio Street, Austin, TX 78701
 
@@ -1562,14 +1571,20 @@ Contact the community for more information on price and availability
 Contact the community for more information on price and availability
 
 Location
-Laurel
-2001 Ed Bluestein Blvd, Austin, TX 78721
+Pressler Apartments
+507 Pressler Street, Austin, TX 78703
 
-18 month lease from
-$1,258
+Contact the community for more information on price and availability
 
-Base rent from $1,199
+The Banks of Springdale
+5521 Springdale Road, Austin, TX 78723
 
+15 month lease from
+$1,125
+
+Base rent from $1,090
+
+Move In Specials
 1 of 7
 Search Greystar Communities
 Find a rental

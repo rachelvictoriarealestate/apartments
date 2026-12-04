@@ -102,9 +102,9 @@ B10
 2 Bath
 1,513 ft2
 Avail. Now
-$3,487.89
+$3,489.89
 /mo
-$3,300 Base Rent
+$3,302 Base Rent
 15 Mo.
 Special
 567
@@ -135,9 +135,9 @@ B3
 2 Bath
 1,105 ft2
 Avail. Now
-$2,862.89
+$2,864.89
 /mo
-$2,675 Base Rent
+$2,677 Base Rent
 15 Mo.
 Special
 467
@@ -534,7 +534,7 @@ Required
 No
 Costs overview footnotes
 
-Date: December 3, 2026
+Date: December 4, 2026
 
 All pricing set forth above is current, but is subject to change at any time prior to submitting your application. You may be required to pay a security deposit and/or a credit risk premium, the amount of which may vary based on your credit and lease/mortgage history (and other criteria), but will not exceed any legal maximum. Some charges may not apply to affordable housing units. Contact us with any questions and/or request a copy of the lease and any applicable addenda before submitting your application.
 

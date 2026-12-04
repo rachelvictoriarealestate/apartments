@@ -114,9 +114,9 @@ Now
 
 Total Monthly Price Starting at
 
-$2,950.49/mo.
+$2,948.49/mo.
 
-(Base Rent $2,888)
+(Base Rent $2,886)
 
 Get Pricing
 
@@ -146,9 +146,9 @@ Now
 
 Total Monthly Price Starting at
 
-$3,084.49/mo.
+$3,082.49/mo.
 
-(Base Rent $3,022)
+(Base Rent $3,020)
 
 Get Pricing
 
@@ -236,9 +236,9 @@ Available
 
 Total Monthly Price Starting at
 
-$4,377.49/mo.
+$4,370.49/mo.
 
-(Base Rent $4,315)
+(Base Rent $4,308)
 
 Get Pricing
 
@@ -268,9 +268,9 @@ Now
 
 Total Monthly Price Starting at
 
-$5,061.49/mo.
+$5,070.49/mo.
 
-(Base Rent $4,999)
+(Base Rent $5,008)
 
 Get Pricing
 

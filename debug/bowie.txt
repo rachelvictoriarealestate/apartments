@@ -46,7 +46,7 @@ Floor
 5 avail
 Floor
 15
-7 avail
+6 avail
 Floor
 16
 2 avail
@@ -58,7 +58,7 @@ Floor
 0 avail
 Floor
 19
-4 avail
+5 avail
 Floor
 20
 6 avail
@@ -85,10 +85,10 @@ Floor
 5 avail
 Floor
 28
-3 avail
+4 avail
 Floor
 29
-1 avail
+2 avail
 Floor
 30
 2 avail
@@ -131,6 +131,9 @@ Community Fee Guide
 
 Whether you're a current resident or an interested prospect, we want to make it easy to understand what your rent includes and what may constitute additional fees. To help with this, we've created a fee list below so you can quickly see what fees may apply in addition to your base rent.
 
+A place to call home.
+Floorplans
+Book a Tour
 The Bowie
 311 Bowie Street
 Austin, TX 78703
@@ -684,6 +687,20 @@ Starting at $3,067
 Available Dec 19
 View on Map
 Lease Now
+#1513
+Floor 15
+938 sq. ft.
+Starting at $3,213
+Available Dec 26
+View on Map
+Lease Now
+#2912
+Floor 29
+938 sq. ft.
+Starting at $3,176
+Available Feb 14
+View on Map
+Lease Now
 Floorplans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Please see a representative for details.
 A place to call home.
 Floorplans
@@ -808,6 +825,13 @@ Floor 21
 534 sq. ft.
 Starting at $2,206
 Available Dec 19
+View on Map
+Lease Now
+#2810
+Floor 28
+534 sq. ft.
+Starting at $2,191
+Available Dec 27
 View on Map
 Lease Now
 Floorplans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Please see a representative for details.
@@ -1259,7 +1283,7 @@ B4
 2 bed
 2 bath
 1206 sq. ft.
-Starting at $3,893
+Starting at $4,189
 Book a Tour
 Check Availability
 #2709
@@ -1267,13 +1291,6 @@ Floor 27
 1206 sq. ft.
 Starting at $4,189
 Available Now
-View on Map
-Lease Now
-#1510
-Floor 15
-1206 sq. ft.
-Starting at $3,893
-Available Jan 10
 View on Map
 Lease Now
 Floorplans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Please see a representative for details.
@@ -1354,13 +1371,6 @@ Starting at $3,966
 Available Now
 View on Map
 Lease Now
-#1503
-Floor 15
-1148 sq. ft.
-Starting at $3,966
-Available Dec 14
-View on Map
-Lease Now
 #1303
 Floor 13
 1148 sq. ft.
@@ -1373,6 +1383,13 @@ Lease Now
 Floor 14
 1148 sq. ft.
 Starting at $3,783
+Available Dec 26
+View on Map
+Lease Now
+#1503
+Floor 15
+1148 sq. ft.
+Starting at $3,966
 Available Dec 26
 View on Map
 Lease Now
@@ -1465,7 +1482,7 @@ Lease Now
 Floor 28
 842 sq. ft.
 Starting at $3,184
-Available Dec 04
+Available Now
 View on Map
 Lease Now
 #1007
@@ -1508,6 +1525,91 @@ Floor 20
 842 sq. ft.
 Starting at $2,981
 Available Dec 14
+View on Map
+Lease Now
+Floorplans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Please see a representative for details.
+A place to call home.
+Floorplans
+Book a Tour
+The Bowie
+311 Bowie Street
+Austin, TX 78703
+Call us at
+(512) 643-8239
+Pet Policy
+Home
+Amenities
+Floorplans
+Neighborhood
+Gallery
+Residents
+Contact
+© Copyright 2026 The Bowie. All Rights Reserved.
+Privacy Policy
+Disclosures & Licenses
+Site Map
+.st0{fill:#4A4A4A;}
+This site uses cookies to improve your browsing experience. By using our site you agree to our use of cookies.
+I Agree
+How We Use Your Data
+Contact Us
+
+=== PLAN https://liveatbowie.com/floorplans/s1/
+Skip to main content
+×
+Pet Policy
+We welcome all your furry friends at The Bowie. Some pet restrictions apply. Call us for more information!
+Call
+Call us at
+(512) 643-8239
+Tour
+.cls-1{fill:#fff;}
+Home
+Amenities
+Floorplans
+Neighborhood
+Gallery
+Residents
+Contact
+Find Your Home
+Book a Tour
+Home
+Amenities
+Floorplans
+Neighborhood
+Gallery
+Residents
+Contact
+Find Your Home
+311 Bowie Street
+|
+Austin, TX 78703
+Call us at
+(512) 643-8239
+Book a Tour
+Find Your Home
+Studio, 1, 2, & 3-Bedroom Floor Plans in Austin
+« Back
+« Back
+S1
+Studio
+1 bath
+448 sq. ft.
+Starting at $1,896
+Book a Tour
+Check Availability
+#1604
+Floor 16
+448 sq. ft.
+Starting at $1,905
+Available Jan 05
+View on Map
+Lease Now
+#1904
+Floor 19
+448 sq. ft.
+Starting at $1,896
+Available Feb 08
 View on Map
 Lease Now
 Floorplans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Please see a representative for details.
@@ -1619,7 +1721,7 @@ Lease Now
 #2711
 Floor 27
 837 sq. ft.
-Starting at $3,310
+Starting at $3,142
 Available Dec 26
 View on Map
 Lease Now
@@ -1896,7 +1998,7 @@ B5
 2 bed
 2 bath
 1317 sq. ft.
-Starting at $4,234
+Starting at $4,200
 Book a Tour
 Check Availability
 #1514
@@ -1904,6 +2006,13 @@ Floor 15
 1317 sq. ft.
 Starting at $4,234
 Available Dec 12
+View on Map
+Lease Now
+#1314
+Floor 13
+1317 sq. ft.
+Starting at $4,200
+Available Dec 26
 View on Map
 Lease Now
 Floorplans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Please see a representative for details.

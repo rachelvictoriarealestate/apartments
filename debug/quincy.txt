@@ -1,4 +1,6 @@
 === LIST https://quincyatx.com/floorplans/
+Press Alt+1 for screen-reader mode, Alt+0 to cancel
+Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
 Your Privacy Choices
 
 We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy. Please review your choices.
@@ -6,8 +8,6 @@ We and our vendors use technology that collects data about your use of our site 
 Accept All
 Customize Settings
 Reject All
-Press Alt+1 for screen-reader mode, Alt+0 to cancel
-Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
 Skip to main content
 Don’t miss out on our special offer!
 
@@ -90,7 +90,7 @@ Floor
 0 avail
 Floor
 20
-1 avail
+0 avail
 Floor
 21
 1 avail
@@ -111,7 +111,7 @@ Floor
 3 avail
 Floor
 27
-2 avail
+1 avail
 Floor
 28
 0 avail
@@ -238,7 +238,7 @@ Lease Violation Fee
 Non-Sufficient Funds Fee	$30.00	Per Occurrence	Situational
 Transfer Fee 
 	$500.00 - $2,000.00	Per Occurrence	Situational
-Date of Issuance: 12/4/2026
+Date of Issuance: 12/5/2026
 Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
  Download PDF
 The Quincy
@@ -475,8 +475,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -533,6 +531,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -584,8 +584,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back
@@ -843,8 +844,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -901,6 +900,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -952,8 +953,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back
@@ -1219,8 +1221,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -1277,6 +1277,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -1328,8 +1330,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back
@@ -1588,8 +1591,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -1646,6 +1647,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -1697,8 +1700,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back
@@ -1956,8 +1960,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -2014,6 +2016,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -2065,8 +2069,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back
@@ -2332,8 +2337,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -2390,6 +2393,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -2441,8 +2446,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back
@@ -2666,7 +2672,7 @@ Floor 22
 $3,197 /mo*
 16 months
 $3,034 Base Rent
-Available Dec 17
+Available Dec 19
 #2913
 Building 1
 Floor 29
@@ -2716,8 +2722,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -2774,6 +2778,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -2825,8 +2831,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back
@@ -3101,8 +3108,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -3159,6 +3164,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -3210,8 +3217,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back
@@ -3486,8 +3494,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -3544,6 +3550,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -3595,8 +3603,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back
@@ -3862,8 +3871,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -3920,6 +3927,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -3971,8 +3980,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back
@@ -4238,8 +4248,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -4296,6 +4304,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -4347,8 +4357,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back
@@ -4607,8 +4618,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -4665,6 +4674,8 @@ Sat
 2
 Sun
 3
+Mon
+4
 December
 Sun
 Mon
@@ -4716,8 +4727,9 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-2:00 pm
+Monday, December 7, 2026
+10:00 am
+10:30 am
 Next
 Select Your Tour
 Back

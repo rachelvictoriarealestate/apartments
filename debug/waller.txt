@@ -76,19 +76,19 @@ January 11th, 2027
 View details
 , Unit 711
 
-Unit 811
+Unit 1911
 
 1
 
 13 mo
 
-$1,955
+$1,950
 
-$1,750
+$1,745
 
 Now
 View details
-, Unit 811
+, Unit 1911
 
 Unit 1211
 
@@ -291,20 +291,6 @@ January 18th, 2027
 View details
 , Unit 909
 
-Unit 609
-
-1
-
-13 mo
-
-$2,180
-
-$1,975
-
-February 15th, 2027
-View details
-, Unit 609
-
 Unit 809
 
 1
@@ -319,6 +305,20 @@ January 5th, 2027
 View details
 , Unit 809
 
+Unit 609
+
+1
+
+13 mo
+
+$2,180
+
+$1,975
+
+February 15th, 2027
+View details
+, Unit 609
+
 Unit 1309
 
 1
@@ -332,6 +332,86 @@ $2,005
 February 17th, 2027
 View details
 , Unit 1309
+Show 4 available
+
+T-03
+
+1 bed
+·
+1 bath
+·
+559 sq. ft.
+
+Total from
+$2,380
+
+Base rent from $2,175
+
+Unit | Building
+
+Lease
+
+Total
+
+Base Rent
+
+Available
+
+Unit 603
+
+1
+
+13 mo
+
+$2,380
+
+$2,175
+
+January 15th, 2027
+View details
+, Unit 603
+
+Unit 1503
+
+1
+
+13 mo
+
+$2,465
+
+$2,260
+
+Now
+View details
+, Unit 1503
+
+Unit 2403
+
+1
+
+13 mo
+
+$2,555
+
+$2,350
+
+December 7th, 2026
+View details
+, Unit 2403
+
+Unit 3003
+
+1
+
+13 mo
+
+$2,615
+
+$2,410
+
+Now
+View details
+, Unit 3003
 Show 4 available
 
 T-10
@@ -371,20 +451,6 @@ February 15th, 2027
 View details
 , Unit 510
 
-Unit 1010
-
-1
-
-13 mo
-
-$2,430
-
-$2,225
-
-Now
-View details
-, Unit 1010
-
 Unit 710
 
 1
@@ -398,6 +464,20 @@ $2,225
 Now
 View details
 , Unit 710
+
+Unit 1010
+
+1
+
+13 mo
+
+$2,430
+
+$2,225
+
+Now
+View details
+, Unit 1010
 
 Unit 1410
 
@@ -498,71 +578,6 @@ View details
 , Unit 2610
 Show 10 available
 
-T-03
-
-1 bed
-·
-1 bath
-·
-559 sq. ft.
-
-Total from
-$2,465
-
-Base rent from $2,260
-
-Unit | Building
-
-Lease
-
-Total
-
-Base Rent
-
-Available
-
-Unit 1503
-
-1
-
-13 mo
-
-$2,465
-
-$2,260
-
-Now
-View details
-, Unit 1503
-
-Unit 2403
-
-1
-
-13 mo
-
-$2,555
-
-$2,350
-
-December 7th, 2026
-View details
-, Unit 2403
-
-Unit 3003
-
-1
-
-13 mo
-
-$2,615
-
-$2,410
-
-Now
-View details
-, Unit 3003
-
 T-07
 
 1 bed
@@ -627,6 +642,21 @@ $2,400
 Now
 View details
 , Unit 807
+
+Unit 2507
+
+1
+
+13 mo
+
+$2,755
+
+$2,550
+
+Now
+View details
+, Unit 2507
+Show 4 available
 
 T-12
 
@@ -731,20 +761,6 @@ Base Rent
 
 Available
 
-Unit 806
-
-1
-
-13 mo
-
-$2,630
-
-$2,425
-
-January 20th, 2027
-View details
-, Unit 806
-
 Unit 706
 
 1
@@ -758,6 +774,20 @@ $2,425
 January 7th, 2027
 View details
 , Unit 706
+
+Unit 806
+
+1
+
+13 mo
+
+$2,630
+
+$2,425
+
+January 20th, 2027
+View details
+, Unit 806
 
 Unit 2506
 
@@ -992,6 +1022,20 @@ February 15th, 2027
 View details
 , Unit 608
 
+Unit 1908
+
+1
+
+13 mo
+
+$3,545
+
+$3,340
+
+Now
+View details
+, Unit 1908
+
 Unit 2208
 
 1
@@ -1047,7 +1091,7 @@ $3,435
 Now
 View details
 , Unit 3008
-Show 5 available
+Show 6 available
 
 T-15
 
@@ -1123,20 +1167,6 @@ February 15th, 2027
 View details
 , Unit 602A
 
-Unit 702A
-
-1
-
-13 mo
-
-$4,405
-
-$4,200
-
-December 8th, 2026
-View details
-, Unit 702A
-
 Unit 802A
 
 1
@@ -1150,6 +1180,20 @@ $4,200
 Now
 View details
 , Unit 802A
+
+Unit 702A
+
+1
+
+13 mo
+
+$4,405
+
+$4,200
+
+December 8th, 2026
+View details
+, Unit 702A
 
 Unit 1302
 
@@ -1393,7 +1437,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-10:00am - 6:00pm
+10:00am - 5:00pm
 
 Costs and pricing
 
@@ -1523,70 +1567,6 @@ Submit
 
 By clicking "Submit," you consent to receive email communications from Greystar solely in connection with your inquiry and the specific property you have expressed interest in. You confirm that the contact information provided is your own. Your information will be processed in accordance with our Global Privacy Policy. You may unsubscribe from these communications at any time by clicking the unsubscribe link or replying "unsubscribe" to any message.
 
-Similar communities
-
-Similar communities
-
-You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
-
-700 River
-700 River Street, Austin, TX 78701
-
-12 month lease from
-$2,774
-
-Base rent from $2,516
-
-Lux Living
-Ashton Austin
-101 Colorado St., Austin, TX 78701
-
-17 month lease from
-$3,074
-
-Base rent from $2,916
-
-SEVEN Apartments
-615 W 7th St, Austin, TX 78701
-
-12 month lease from
-$2,393
-
-Base rent from $2,331
-
-Railyard Apartments
-201 E. 4th Street, Austin, TX 78701
-
-Contact the community for more information on price and availability
-
-Renovated
-Northshore Apartments
-110 San Antonio Street, Austin, TX 78701
-
-Contact the community for more information on price and availability
-
-5th Street Commons Apartments
-1611 West 5th Street, Austin, TX 78703
-
-Contact the community for more information on price and availability
-
-Location
-Pressler Apartments
-507 Pressler Street, Austin, TX 78703
-
-Contact the community for more information on price and availability
-
-The Banks of Springdale
-5521 Springdale Road, Austin, TX 78723
-
-15 month lease from
-$1,125
-
-Base rent from $1,090
-
-Move In Specials
-1 of 7
-Search Greystar Communities
 Find a rental
 Search for homes
 Homes to rent

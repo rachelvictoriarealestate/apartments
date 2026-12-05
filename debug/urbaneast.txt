@@ -1246,14 +1246,6 @@ $1,361.37 /mo*
 12 months
 $1,244 Base Rent
 Available Now
-#2512
-Building 2
-Floor 5
-698 sq. ft.
-$1,361.37 /mo*
-12 months
-$1,244 Base Rent
-Available Now
 #2112
 Building 2
 Floor 1
@@ -1460,14 +1452,6 @@ $1,396.37 /mo*
 13 months
 $1,279 Base Rent
 Available Jan 28
-#2307
-Building 2
-Floor 3
-758 sq. ft.
-$1,534.37 /mo*
-15 months
-$1,417 Base Rent
-Available Now
 #2311
 Building 2
 Floor 3
@@ -3339,9 +3323,9 @@ Available Now
 Building 1
 Floor 4
 1101 sq. ft.
-$1,581.37 /mo*
+$1,577.37 /mo*
 12 months
-$1,464 Base Rent
+$1,460 Base Rent
 Available Now
 #5117
 Building 1

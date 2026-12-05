@@ -69,7 +69,7 @@ Closed
 Ideally located for commuting or outdoor activities, MAA Western Oaks is a terrific place to live in Austin. Surrounded by nature, residents enjoy being outdoors at the pools, picnic, and dog park, where all breeds are welcome. Apartment homes come standard with smart home technology, vaulted ceilings, modern kitchens, and an in-unit washer and dryer. Catch the latest indie film just steps away at Alamo Drafthouse or unwind over casual bites and drinks at neighborhood favorites like Backspin Texas Sports Bar & Grill, 400 Rabbits, and District Kitchen + Cocktails. For shopping, explore big-name retailers at Sunset Valley Village or browse more fashion-forward options at Barton Creek Square. Nature lovers will appreciate the miles of trails and green spaces at Zilker Park and Dick Nichols Park, or a colorful stroll through the wildflower meadows at the Lady Bird Johnson Wildflower Center. For a dose of art and culture, enjoy live performances at the Mary Moody Northen Theatre or discover outdoor sculptures and peaceful garden paths at the Umlauf Sculpture Garden + Museum. With quick access to MoPac, you’re only minutes from downtown, while still coming home to the laid-back, friendly feel of Western Oaks. Plus, the community is zoned for three excellent schools in the Austin school system, making it a perfect place for families.
 
 Monthly price from
-$1,261 - $3,101
+$1,261 - $3,106
 including fees
 Bedrooms
 1 - 3 bd
@@ -94,13 +94,13 @@ Price Range
 All Filters
 Unit #101024
 Monthly price from
-$1,691
+$1,696
 including fees
 Details
 2 Beds
 2 Baths
 1,045 Sq. Ft.
-Available Dec. 4, 2026
+Available Dec. 5, 2026
 Second Floor
 Amenities
 Redesigned Interior
@@ -116,7 +116,7 @@ Details
 1 Bed
 1 Bath
 800 Sq. Ft.
-Available Dec. 4, 2026
+Available Dec. 5, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -126,13 +126,13 @@ Rent Calc
 Unit #030322
 Special Offer
 Monthly price from
-$1,681
+$1,686
 including fees
 Details
 2 Beds
 2 Baths
 1,045 Sq. Ft.
-Available Dec. 4, 2026
+Available Dec. 5, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -141,13 +141,13 @@ Apply Now
 Rent Calc
 Unit #111133
 Monthly price from
-$1,566
+$1,571
 including fees
 Details
 2 Beds
 2 Baths
 980 Sq. Ft.
-Available Dec. 4, 2026
+Available Dec. 5, 2026
 Third Floor
 Amenities
 Fireplace
@@ -162,7 +162,7 @@ Details
 1 Bed
 1 Bath
 800 Sq. Ft.
-Available Dec. 4, 2026
+Available Dec. 5, 2026
 Second Floor
 Amenities
 Redesigned Interior
@@ -179,7 +179,7 @@ Details
 1 Bed
 1 Bath
 800 Sq. Ft.
-Available Dec. 4, 2026
+Available Dec. 5, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -195,7 +195,7 @@ Details
 1 Bed
 1 Bath
 800 Sq. Ft.
-Available Dec. 4, 2026
+Available Dec. 5, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -204,13 +204,13 @@ Apply Now
 Rent Calc
 Unit #262613
 Monthly price from
-$1,831
+$1,836
 including fees
 Details
 2 Beds
 2 Baths
 980 Sq. Ft.
-Available Dec. 4, 2026
+Available Dec. 5, 2026
 First Floor
 Amenities
 Premium Flooring
@@ -269,7 +269,7 @@ Apply Now
 Rent Calc
 Unit #030312
 Monthly price from
-$1,736
+$1,741
 including fees
 Details
 2 Beds
@@ -302,7 +302,7 @@ Apply Now
 Rent Calc
 Unit #070724
 Monthly price from
-$1,601
+$1,606
 including fees
 Details
 2 Beds
@@ -335,7 +335,7 @@ Apply Now
 Rent Calc
 Unit #090913
 Monthly price from
-$1,716
+$1,721
 including fees
 Details
 2 Beds
@@ -350,7 +350,7 @@ Apply Now
 Rent Calc
 Unit #282827
 Monthly price from
-$1,426
+$1,421
 including fees
 Details
 1 Bed
@@ -367,7 +367,7 @@ Apply Now
 Rent Calc
 Unit #222228
 Monthly price from
-$1,426
+$1,421
 including fees
 Details
 1 Bed
@@ -384,7 +384,7 @@ Apply Now
 Rent Calc
 Unit #030336
 Monthly price from
-$1,386
+$1,381
 including fees
 Details
 1 Bed
@@ -400,7 +400,7 @@ Apply Now
 Rent Calc
 Unit #202012
 Monthly price from
-$1,396
+$1,391
 including fees
 Details
 1 Bed
@@ -430,7 +430,7 @@ Apply Now
 Rent Calc
 Unit #101025
 Monthly price from
-$1,291
+$1,286
 including fees
 Details
 1 Bed
@@ -557,7 +557,7 @@ DOWNTOWN AUSTIN | TRAVIS HEIGHTS | ZILKER PARK
 MAA South Lamar
 
 Monthly price from
-$1,122 - $4,950 including fees
+$1,122 - $4,935 including fees
 Studio–2 bd
 1500 South Lamar Blvd, Austin, TX 78704
 Quick View
@@ -569,7 +569,7 @@ BARTON HILLS | ZILKER PARK | ROLLINGWOOD
 MAA Barton Creek
 
 Monthly price from
-$1,943 - $5,728 including fees
+$1,943 - $5,753 including fees
 1–3 bd
 2001 S. Mopac Expressway, Austin, TX 78746
 Quick View
@@ -581,7 +581,7 @@ BARTON HILLS | ZILKER PARK | ROLLINGWOOD
 MAA Barton Skyway
 
 Monthly price from
-$1,426 - $4,176 including fees
+$1,471 - $4,186 including fees
 1–2 bd
 2901 Barton Skyway, Austin, TX 78746
 Quick View
@@ -593,7 +593,7 @@ UNIVERSITY HILLS
 MAA East Austin
 
 Monthly price from
-$796 - $2,656 including fees
+$791 - $2,656 including fees
 Studio–2 bd
 6600 Ed Bluestein, Austin, TX 78723
 Quick View

@@ -505,7 +505,7 @@ Virtual Tours
 
 C4
 
-4 AVAILABLE UNITS
+3 AVAILABLE UNITS
 
 Bed
 
@@ -601,7 +601,7 @@ Virtual Tours
 
 C6X
 
-1 AVAILABLE UNIT
+0 AVAILABLE UNITS
 
 Bed
 
@@ -615,17 +615,7 @@ SQFT
 
 1265
 
-Available
-
-1/30/2027
-
-Total Monthly Price Starting at
-
-$4,280.50/mo.
-
-(Base Rent $4,278)
-
-Get Pricing
+Contact Office
 
 Square footage & measurements are approximate, and floor plan details may vary.
 

@@ -40,16 +40,16 @@ Floor
 5 avail
 Floor
 13
-4 avail
-Floor
-14
 5 avail
 Floor
+14
+4 avail
+Floor
 15
-6 avail
+7 avail
 Floor
 16
-2 avail
+3 avail
 Floor
 17
 2 avail
@@ -131,9 +131,6 @@ Community Fee Guide
 
 Whether you're a current resident or an interested prospect, we want to make it easy to understand what your rent includes and what may constitute additional fees. To help with this, we've created a fee list below so you can quickly see what fees may apply in addition to your base rent.
 
-A place to call home.
-Floorplans
-Book a Tour
 The Bowie
 311 Bowie Street
 Austin, TX 78703
@@ -289,7 +286,7 @@ Check Availability
 Floor 16
 872 sq. ft.
 Starting at $3,092
-Available Dec 05
+Available Now
 View on Map
 Lease Now
 Floorplans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Please see a representative for details.
@@ -466,7 +463,7 @@ Lease Now
 Floor 22
 1305 sq. ft.
 Starting at $4,351
-Available Dec 05
+Available Now
 View on Map
 Lease Now
 #2413
@@ -655,7 +652,7 @@ Lease Now
 #1613
 Floor 16
 938 sq. ft.
-Starting at $3,298
+Starting at $3,310
 Available Dec 08
 View on Map
 Lease Now
@@ -788,14 +785,14 @@ Lease Now
 Floor 20
 534 sq. ft.
 Starting at $1,976
-Available Dec 05
+Available Now
 View on Map
 Lease Now
 #2610
 Floor 26
 534 sq. ft.
 Starting at $2,026
-Available Dec 05
+Available Now
 View on Map
 Lease Now
 #2510
@@ -1098,7 +1095,7 @@ Lease Now
 #1506
 Floor 15
 872 sq. ft.
-Starting at $2,961
+Starting at $2,981
 Available Dec 09
 View on Map
 Lease Now
@@ -1389,7 +1386,7 @@ Lease Now
 #1503
 Floor 15
 1148 sq. ft.
-Starting at $3,966
+Starting at $3,949
 Available Dec 26
 View on Map
 Lease Now
@@ -1474,7 +1471,7 @@ Check Availability
 #1508
 Floor 15
 842 sq. ft.
-Starting at $2,901
+Starting at $2,920
 Available Now
 View on Map
 Lease Now
@@ -1694,7 +1691,7 @@ Lease Now
 Floor 30
 837 sq. ft.
 Starting at $3,163
-Available Dec 05
+Available Now
 View on Map
 Lease Now
 #1412
@@ -1878,7 +1875,7 @@ A6
 1 bed
 1 bath
 896 sq. ft.
-Starting at $2,940
+Starting at $3,108
 Book a Tour
 Check Availability
 #3302
@@ -1893,13 +1890,6 @@ Floor 32
 896 sq. ft.
 Starting at $3,143
 Available Now
-View on Map
-Lease Now
-#1402
-Floor 14
-896 sq. ft.
-Starting at $2,940
-Available Dec 12
 View on Map
 Lease Now
 #1502
@@ -2090,13 +2080,13 @@ Check Availability
 Floor 19
 1168 sq. ft.
 Starting at $3,966
-Available Dec 05
+Available Now
 View on Map
 Lease Now
 #2115
 1168 sq. ft.
 Starting at $3,956
-Available Dec 05
+Available Now
 View Virtual Tour
 Lease Now
 Floorplans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Please see a representative for details.

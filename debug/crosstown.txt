@@ -265,9 +265,9 @@ A1
 555 sq. ft.
 
 Total from
-$1,458
+$1,368
 
-Base rent from $1,405
+Base rent from $1,315
 
 Unit | Building
 
@@ -278,6 +278,20 @@ Total
 Base Rent
 
 Available
+
+Unit 2101
+
+2
+
+12 mo
+
+$1,368
+
+$1,315
+
+December 12th, 2026
+View details
+, Unit 2101
 
 Unit 1019
 
@@ -329,6 +343,20 @@ $1,420
 Now
 View details
 , Unit 2107
+
+Unit 1211
+
+1
+
+12 mo
+
+$1,498
+
+$1,445
+
+January 19th, 2027
+View details
+, Unit 1211
 
 Unit 2207
 
@@ -385,7 +413,7 @@ $1,500
 January 30th, 2027
 View details
 , Unit 1411
-Show 5 available
+Show 6 available
 
 A3
 
@@ -524,7 +552,7 @@ B2
 ·
 2 bath
 ·
-980 sq. ft.
+977 sq. ft.
 
 Total from
 $1,668
@@ -554,11 +582,25 @@ $1,615
 Now
 View details
 , Unit 1444
+
+Unit 1433
+
+1
+
+12 mo
+
+$1,743
+
+$1,690
+
+February 13th, 2027
+View details
+, Unit 1433
 Apply now
 Contact leasing office
 Office hours
 Today
-10:00am - 5:00pm
+Closed
 
 Costs and pricing
 

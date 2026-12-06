@@ -173,7 +173,7 @@ A2
 
 View unit
 #1409
-Available Dec 06
+Available Now
 
 1 bed
 1 bath
@@ -289,7 +289,7 @@ Utility - Vacant Cost Recovery
 	Usage-Based (Utilities)	Per Occurrence	Per Occurrence	Situational
 Utility - Vacant Processing Fee 
 	$50.00	Per Occurrence	Per Occurrence	Situational
-Date of Issuance: 12/5/2026
+Date of Issuance: 12/6/2026
 All fees paid to property unless indicated by ⮂ symbol. Unless a fee is explicitly identified as refundable, all fees are non-refundable. Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
 Price varies based on floor plan type/size. ↩
 Price varies based on floor plan type/size, Fee does not apply to affordable units. ↩
@@ -519,8 +519,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -579,6 +577,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -630,9 +630,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -946,8 +947,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -1006,6 +1005,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -1057,9 +1058,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -1304,7 +1306,7 @@ Floor 14
 $3,650.52 - $3,775.52 /mo*
 18 months
 $3,393 Base Rent
-Available Dec 06
+Available Now
 #2609
 Floor 26
 767 sq. ft.
@@ -1346,8 +1348,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -1406,6 +1406,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -1457,9 +1459,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -1788,8 +1791,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -1848,6 +1849,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -1899,9 +1902,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -2196,8 +2200,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -2256,6 +2258,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -2307,9 +2311,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -2597,8 +2602,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -2657,6 +2660,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -2708,9 +2713,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -3010,8 +3016,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -3070,6 +3074,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -3121,9 +3127,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -3431,8 +3438,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -3491,6 +3496,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -3542,9 +3549,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -3875,8 +3883,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -3935,6 +3941,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -3986,9 +3994,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -4282,8 +4291,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -4342,6 +4349,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -4393,9 +4402,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -4709,8 +4719,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -4769,6 +4777,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -4820,9 +4830,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -5122,8 +5133,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -5182,6 +5191,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -5233,9 +5244,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -5529,8 +5541,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -5589,6 +5599,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -5640,9 +5652,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -5936,8 +5949,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -5996,6 +6007,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -6047,9 +6060,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -6391,8 +6405,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -6451,6 +6463,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -6502,9 +6516,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -6785,8 +6800,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -6845,6 +6858,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -6896,9 +6911,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -7179,8 +7195,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -7239,6 +7253,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -7290,9 +7306,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -7580,8 +7597,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -7640,6 +7655,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -7691,9 +7708,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -7974,8 +7992,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -8034,6 +8050,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -8085,9 +8103,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back
@@ -8378,8 +8397,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Sun
-6
 Mon
 7
 Tue
@@ -8438,6 +8455,8 @@ Sun
 3
 Mon
 4
+Tue
+5
 December
 Sun
 Mon
@@ -8489,9 +8508,10 @@ Sat
 8
 9
 Choose a Time
-Sunday, December 6, 2026
-1:00 pm
-4:00 pm
+Monday, December 7, 2026
+9:00 am
+10:30 am
+12:00 pm
 Next
 Select Your Tour
 Back

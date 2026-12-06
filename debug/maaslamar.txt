@@ -106,7 +106,7 @@ Details
 2 Beds
 2 Baths
 966 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 2nd Floor
 Amenities
 Washer and Dryer
@@ -123,7 +123,7 @@ Details
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 1st Floor
 Amenities
 Pool View
@@ -141,7 +141,7 @@ Details
 2 Beds
 2 Baths
 1,146 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 1st Floor
 Amenities
 Double Vanity
@@ -159,7 +159,7 @@ Details
 2 Beds
 2 Baths
 986 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 3rd Floor
 Amenities
 Medium Balcony
@@ -177,7 +177,7 @@ Details
 2 Beds
 2 Baths
 1,190 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 2nd Floor
 Amenities
 City View
@@ -195,7 +195,7 @@ Details
 2 Beds
 2 Baths
 1,130 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 Amenities
 Washer and Dryer
 Double Vanity
@@ -212,7 +212,7 @@ Details
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 1st Floor
 Amenities
 Washer and Dryer
@@ -230,7 +230,7 @@ Details
 2 Beds
 2 Baths
 986 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 1st Floor
 Amenities
 Large Balcony
@@ -248,7 +248,7 @@ Details
 2 Beds
 2 Baths
 986 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 4th Floor
 Amenities
 Medium Balcony
@@ -266,7 +266,7 @@ Details
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 1st Floor
 Amenities
 Washer and Dryer
@@ -283,7 +283,7 @@ Details
 1 Bed
 1 Bath
 601 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 4th Floor
 Amenities
 Pool View
@@ -301,7 +301,7 @@ Details
 2 Beds
 2 Baths
 997 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 1st Floor
 Amenities
 Pool View
@@ -319,7 +319,7 @@ Details
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 2nd Floor
 Amenities
 Washer and Dryer
@@ -337,7 +337,7 @@ Details
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 2nd Floor
 Amenities
 Pool View
@@ -354,7 +354,7 @@ Details
 1 Bed
 1 Bath
 593 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 1st Floor
 Amenities
 Smart Home Technology
@@ -371,7 +371,7 @@ Details
 1 Bed
 1 Bath
 713 Sq. Ft.
-Available Dec. 5, 2026
+Available Dec. 6, 2026
 4th Floor
 Amenities
 Large Balcony
@@ -756,7 +756,7 @@ Apply Now
 Rent Calc
 Unit #2007
 Monthly price from
-$1,660
+$1,655
 including fees
 Details
 1 Bed
@@ -772,7 +772,7 @@ Apply Now
 Rent Calc
 Unit #3008
 Monthly price from
-$1,815
+$1,810
 including fees
 Details
 1 Bed
@@ -789,7 +789,7 @@ Apply Now
 Rent Calc
 Unit #3016
 Monthly price from
-$1,650
+$1,645
 including fees
 Details
 1 Bed
@@ -856,7 +856,7 @@ Apply Now
 Rent Calc
 Unit #323
 Monthly price from
-$1,470
+$1,465
 including fees
 Details
 1 Bed
@@ -873,7 +873,7 @@ Apply Now
 Rent Calc
 Unit #516
 Monthly price from
-$1,735
+$1,730
 including fees
 Details
 1 Bed
@@ -890,7 +890,7 @@ Apply Now
 Rent Calc
 Unit #1064
 Monthly price from
-$1,690
+$1,685
 including fees
 Details
 Studio
@@ -902,6 +902,23 @@ Amenities
 Large Balcony
 Built-in Bookshelves
 Built-in Desk
+Show more
+Apply Now
+Rent Calc
+Unit #1053
+Monthly price from
+$2,155
+including fees
+Details
+2 Beds
+2 Baths
+1,146 Sq. Ft.
+Available Mar. 6, 2027
+1st Floor
+Amenities
+Double Vanity
+Extra Large Balcony
+Built-in Bookshelves
 Show more
 Apply Now
 Rent Calc

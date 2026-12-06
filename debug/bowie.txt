@@ -79,7 +79,7 @@ Floor
 2 avail
 Floor
 26
-4 avail
+3 avail
 Floor
 27
 5 avail
@@ -97,10 +97,10 @@ Floor
 0 avail
 Floor
 32
-1 avail
+0 avail
 Floor
 33
-1 avail
+0 avail
 Floor
 34
 1 avail
@@ -448,14 +448,14 @@ Check Availability
 #3013
 Floor 30
 1305 sq. ft.
-Starting at $4,346
+Starting at $4,366
 Available Now
 View on Map
 Lease Now
 #2813
 Floor 28
 1305 sq. ft.
-Starting at $4,331
+Starting at $4,351
 Available Now
 View on Map
 Lease Now
@@ -560,7 +560,7 @@ Book a Tour
 Check Availability
 #1714
 1353 sq. ft.
-Starting at $4,241
+Starting at $4,260
 Available Now
 View Virtual Tour
 Lease Now
@@ -645,7 +645,7 @@ Check Availability
 #2013
 Floor 20
 938 sq. ft.
-Starting at $3,161
+Starting at $3,168
 Available Now
 View on Map
 Lease Now
@@ -725,6 +725,84 @@ I Agree
 How We Use Your Data
 Contact Us
 
+=== PLAN https://liveatbowie.com/floorplans/a4/
+Skip to main content
+×
+Pet Policy
+We welcome all your furry friends at The Bowie. Some pet restrictions apply. Call us for more information!
+Call
+Call us at
+(512) 643-8239
+Tour
+.cls-1{fill:#fff;}
+Home
+Amenities
+Floorplans
+Neighborhood
+Gallery
+Residents
+Contact
+Find Your Home
+Book a Tour
+Home
+Amenities
+Floorplans
+Neighborhood
+Gallery
+Residents
+Contact
+Find Your Home
+311 Bowie Street
+|
+Austin, TX 78703
+Call us at
+(512) 643-8239
+Book a Tour
+Find Your Home
+Studio, 1, 2, & 3-Bedroom Floor Plans in Austin
+« Back
+« Back
+A4
+1 bed
+1 bath
+842 sq. ft.
+Starting at $3,177
+Book a Tour
+Check Availability
+#2107
+Floor 21
+842 sq. ft.
+Starting at $3,177
+Available Dec 24
+View on Map
+Lease Now
+Floorplans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Please see a representative for details.
+A place to call home.
+Floorplans
+Book a Tour
+The Bowie
+311 Bowie Street
+Austin, TX 78703
+Call us at
+(512) 643-8239
+Pet Policy
+Home
+Amenities
+Floorplans
+Neighborhood
+Gallery
+Residents
+Contact
+© Copyright 2026 The Bowie. All Rights Reserved.
+Privacy Policy
+Disclosures & Licenses
+Site Map
+.st0{fill:#4A4A4A;}
+This site uses cookies to improve your browsing experience. By using our site you agree to our use of cookies.
+I Agree
+How We Use Your Data
+Contact Us
+
 === PLAN https://liveatbowie.com/floorplans/s2/
 Skip to main content
 ×
@@ -771,7 +849,7 @@ Book a Tour
 Check Availability
 #1311
 534 sq. ft.
-Starting at $2,040
+Starting at $2,026
 Available Now
 Lease Now
 #2410
@@ -1082,16 +1160,9 @@ A5
 1 bed
 1 bath
 872 sq. ft.
-Starting at $2,795
+Starting at $2,814
 Book a Tour
 Check Availability
-#2605
-Floor 26
-872 sq. ft.
-Starting at $3,092
-Available Now
-View on Map
-Lease Now
 #1506
 Floor 15
 872 sq. ft.
@@ -1109,7 +1180,7 @@ Lease Now
 #1106
 Floor 11
 872 sq. ft.
-Starting at $2,795
+Starting at $2,814
 Available Dec 19
 View on Map
 Lease Now
@@ -1878,20 +1949,6 @@ A6
 Starting at $3,108
 Book a Tour
 Check Availability
-#3302
-Floor 33
-896 sq. ft.
-Starting at $3,310
-Available Now
-View on Map
-Lease Now
-#3202
-Floor 32
-896 sq. ft.
-Starting at $3,143
-Available Now
-View on Map
-Lease Now
 #1502
 Floor 15
 896 sq. ft.

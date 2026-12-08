@@ -59,7 +59,7 @@ Clear
 
 Total Monthly Leasing Price includes base rent, and both mandatory and optional customer-selected charges, but excludes variable, usage-based, annual and one-time charges. Final amounts depend on the completed application, lease term, and move-in date.
 
-18 Homes
+20 Homes
 28 Plans
 Sort by
 Available Date (Soonest)
@@ -70,9 +70,9 @@ A4
 1 Bath
 726 ft2
 Avail. Now
-$2,200.89
+$2,189.89
 /mo
-$2,013 Base Rent
+$2,002 Base Rent
 15 Mo.
 Special
 267
@@ -81,9 +81,9 @@ A2
 1 Bath
 702 ft2
 Avail. Now
-$2,095.89
+$2,084.89
 /mo
-$1,908 Base Rent
+$1,897 Base Rent
 15 Mo.
 Special
 415
@@ -92,9 +92,9 @@ A4
 1 Bath
 726 ft2
 Avail. Now
-$2,210.89
+$2,199.89
 /mo
-$2,023 Base Rent
+$2,012 Base Rent
 15 Mo.
 238
 B10
@@ -102,9 +102,9 @@ B10
 2 Bath
 1,513 ft2
 Avail. Now
-$3,412.89
+$3,376.89
 /mo
-$3,225 Base Rent
+$3,189 Base Rent
 15 Mo.
 Special
 567
@@ -113,9 +113,9 @@ A2
 1 Bath
 702 ft2
 Avail. Now
-$2,175.89
+$2,164.89
 /mo
-$1,988 Base Rent
+$1,977 Base Rent
 15 Mo.
 Special
 381
@@ -124,9 +124,9 @@ A4
 1 Bath
 726 ft2
 Avail. Now
-$2,125.89
+$2,114.89
 /mo
-$1,938 Base Rent
+$1,927 Base Rent
 15 Mo.
 Special
 454
@@ -135,9 +135,9 @@ B3
 2 Bath
 1,105 ft2
 Avail. Now
-$2,787.89
+$2,751.89
 /mo
-$2,600 Base Rent
+$2,564 Base Rent
 15 Mo.
 Special
 365
@@ -146,9 +146,9 @@ B2
 2 Bath
 1,080 ft2
 Avail. Now
-$2,762.89
+$2,726.89
 /mo
-$2,575 Base Rent
+$2,539 Base Rent
 15 Mo.
 1
 2
@@ -583,7 +583,6 @@ CONNECT
 Contact Us
 LOG IN
 Resident
-Employee
 LEGAL
 PRIVACY POLICY
 YOUR PRIVACY CHOICES

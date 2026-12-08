@@ -293,6 +293,20 @@ December 12th, 2026
 View details
 , Unit 2101
 
+Unit 1109
+
+1
+
+12 mo
+
+$1,428
+
+$1,375
+
+February 13th, 2027
+View details
+, Unit 1109
+
 Unit 1019
 
 1
@@ -715,31 +729,6 @@ Similar communities
 
 You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
 
-Alexan Riverside
-1400 Royal Crest Drive, Austin, TX 78741
-
-12 month lease from
-$1,532
-
-Base rent from $1,411
-
-Move In Specials
-Zoey
-5700 E Riverside Dr., Austin, TX 78741
-
-12 month lease from
-$1,181
-
-Base rent from $1,076
-
-Waterloo Flats
-1300 S. Pleasant Valley Rd., Austin, TX 78741
-
-12 month lease from
-$864
-
-Base rent from $850
-
 Alexan Rivercrest
 1301 Parker Lane, Austin, TX 78741
 
@@ -749,6 +738,39 @@ $1,556
 Base rent from $1,390
 
 Brand New
+Oltera in So East
+4404 E Oltorf St, Austin, TX 78741
+
+12 month lease from
+$967
+
+Base rent from $819
+
+Waterloo Flats
+1300 S. Pleasant Valley Rd., Austin, TX 78741
+
+12 month lease from
+$864
+
+Base rent from $850
+
+Zoey
+5700 E Riverside Dr., Austin, TX 78741
+
+12 month lease from
+$1,181
+
+Base rent from $1,076
+
+Lakeshore Pearl
+2223 Waterloo City Ln, Austin, TX 78741
+
+12 month lease from
+$1,262
+
+Base rent from $1,200
+
+Lux Living
 Urban East
 6400 E Riverside Dr., Austin, TX 78741
 
@@ -766,23 +788,15 @@ $1,123
 
 Base rent from $1,075
 
-Lakeshore Pearl
-2223 Waterloo City Ln, Austin, TX 78741
+Alexan Riverside
+1400 Royal Crest Drive, Austin, TX 78741
 
 12 month lease from
-$1,262
+$1,532
 
-Base rent from $1,200
+Base rent from $1,411
 
-Lux Living
-Oltera in So East
-4404 E Oltorf St, Austin, TX 78741
-
-12 month lease from
-$967
-
-Base rent from $819
-
+Move In Specials
 1 of 7
 Search Greystar Communities
 Find a rental

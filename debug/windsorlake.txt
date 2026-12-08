@@ -58,15 +58,26 @@ Total Monthly Leasing Price includes base rent, and both mandatory and optional 
 Sort by
 Available Date (Soonest)
 Special
+1203
+A1A
+1 Bed
+1 Bath
+667 ft2
+Avail. Now
+$2,566.14
+/mo
+$2,435 Base Rent
+9 Mo.
+Special
 2602
 B5
 2 Bed
 2 Bath
 1,588 ft2
 Avail. Now
-$4,706.14
+$4,710.14
 /mo
-$4,575 Base Rent
+$4,579 Base Rent
 15 Mo.
 Special
 2202
@@ -75,9 +86,9 @@ B5
 2 Bath
 1,588 ft2
 Avail. Now
-$4,491.14
+$4,495.14
 /mo
-$4,360 Base Rent
+$4,364 Base Rent
 15 Mo.
 Special
 2903
@@ -86,9 +97,9 @@ PH1
 2 Bath
 1,460 ft2
 Avail. Now
-$4,826.14
+$4,830.14
 /mo
-$4,695 Base Rent
+$4,699 Base Rent
 15 Mo.
 Special
 2605
@@ -97,9 +108,9 @@ B4
 2 Bath
 1,527 ft2
 Avail. Now
-$4,531.14
+$4,535.14
 /mo
-$4,400 Base Rent
+$4,404 Base Rent
 15 Mo.
 Special
 1410
@@ -130,20 +141,9 @@ A9
 1 Bath
 1,051 ft2
 Avail. Dec 30
-$3,218.14
+$3,209.14
 /mo
-$3,087 Base Rent
-15 Mo.
-Special
-2506
-A7
-1 Bed
-1 Bath
-819 ft2
-Avail. Jan 12
-$3,173.14
-/mo
-$3,042 Base Rent
+$3,078 Base Rent
 15 Mo.
 1
 2
@@ -521,7 +521,6 @@ CONNECT
 Contact Us
 LOG IN
 Resident
-Employee
 LEGAL
 PRIVACY POLICY
 YOUR PRIVACY CHOICES

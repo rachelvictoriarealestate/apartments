@@ -48,9 +48,9 @@ Studio
 373 sq. ft.
 
 Total from
-$1,860
+$1,810
 
-Base rent from $1,655
+Base rent from $1,605
 
 Unit | Building
 
@@ -61,6 +61,20 @@ Total
 Base Rent
 
 Available
+
+Unit 511
+
+1
+
+13 mo
+
+$1,810
+
+$1,605
+
+March 8th, 2027
+View details
+, Unit 511
 
 Unit 711
 
@@ -75,6 +89,20 @@ $1,655
 January 11th, 2027
 View details
 , Unit 711
+
+Unit 611A
+
+1
+
+13 mo
+
+$1,860
+
+$1,655
+
+March 8th, 2027
+View details
+, Unit 611A
 
 Unit 1911
 
@@ -128,7 +156,7 @@ $1,995
 
 $1,790
 
-December 9th, 2026
+Now
 View details
 , Unit 1411
 
@@ -142,7 +170,7 @@ $2,015
 
 $1,810
 
-December 9th, 2026
+Now
 View details
 , Unit 1611
 
@@ -201,7 +229,7 @@ $1,890
 Now
 View details
 , Unit 911
-Show 10 available
+Show 12 available
 
 T-05
 
@@ -212,9 +240,9 @@ Studio
 369 sq. ft.
 
 Total from
-$2,000
+$1,860
 
-Base rent from $1,795
+Base rent from $1,655
 
 Unit | Building
 
@@ -225,6 +253,20 @@ Total
 Base Rent
 
 Available
+
+Unit 605
+
+1
+
+13 mo
+
+$1,860
+
+$1,655
+
+March 8th, 2027
+View details
+, Unit 605
 
 Unit 1905
 
@@ -395,7 +437,7 @@ $2,555
 
 $2,350
 
-Now
+December 9th, 2026
 View details
 , Unit 2403
 
@@ -478,6 +520,20 @@ $2,225
 Now
 View details
 , Unit 1010
+
+Unit 610
+
+1
+
+13 mo
+
+$2,430
+
+$2,225
+
+March 8th, 2027
+View details
+, Unit 610
 
 Unit 1410
 
@@ -576,7 +632,72 @@ $2,385
 Now
 View details
 , Unit 2610
-Show 10 available
+Show 11 available
+
+T-13
+
+1 bed
+·
+1 bath
+·
+691 sq. ft.
+
+Total from
+$2,580
+
+Base rent from $2,375
+
+Unit | Building
+
+Lease
+
+Total
+
+Base Rent
+
+Available
+
+Unit 515
+
+1
+
+13 mo
+
+$2,580
+
+$2,375
+
+March 8th, 2027
+View details
+, Unit 515
+
+Unit 613
+
+1
+
+13 mo
+
+$2,630
+
+$2,425
+
+January 15th, 2027
+View details
+, Unit 613
+
+Unit 813
+
+1
+
+13 mo
+
+$2,630
+
+$2,425
+
+February 15th, 2027
+View details
+, Unit 813
 
 T-07
 
@@ -694,20 +815,6 @@ February 22nd, 2027
 View details
 , Unit 812
 
-Unit 2012
-
-1
-
-13 mo
-
-$2,805
-
-$2,600
-
-Now
-View details
-, Unit 2012
-
 Unit 2312
 
 1
@@ -721,7 +828,6 @@ $2,630
 December 11th, 2026
 View details
 , Unit 2312
-Show 4 available
 
 T-06
 
@@ -774,6 +880,20 @@ January 20th, 2027
 View details
 , Unit 806
 
+Unit 606
+
+1
+
+13 mo
+
+$2,630
+
+$2,425
+
+March 8th, 2027
+View details
+, Unit 606
+
 Unit 2906
 
 1
@@ -787,57 +907,7 @@ $2,615
 January 24th, 2027
 View details
 , Unit 2906
-
-T-13
-
-1 bed
-·
-1 bath
-·
-691 sq. ft.
-
-Total from
-$2,630
-
-Base rent from $2,425
-
-Unit | Building
-
-Lease
-
-Total
-
-Base Rent
-
-Available
-
-Unit 613
-
-1
-
-13 mo
-
-$2,630
-
-$2,425
-
-January 15th, 2027
-View details
-, Unit 613
-
-Unit 813
-
-1
-
-13 mo
-
-$2,630
-
-$2,425
-
-February 15th, 2027
-View details
-, Unit 813
+Show 4 available
 
 T-04
 
@@ -1006,34 +1076,6 @@ Now
 View details
 , Unit 1908
 
-Unit 2208
-
-1
-
-13 mo
-
-$3,575
-
-$3,370
-
-Now
-View details
-, Unit 2208
-
-Unit 2408
-
-1
-
-13 mo
-
-$3,580
-
-$3,375
-
-Now
-View details
-, Unit 2408
-
 Unit 2308
 
 1
@@ -1061,7 +1103,7 @@ $3,435
 Now
 View details
 , Unit 3008
-Show 6 available
+Show 4 available
 
 T-15
 
@@ -1424,10 +1466,6 @@ Map
 Experience a culture hub, world-class dining, and unparalleled nightlife in Austin's Downtown/Warehouse District. Find your next apartment in Texas's capital city.
 Explore Downtown Austin
 GS
-Keyboard shortcuts
-Map data ©2026 Google
-Terms
-Report a map error
 Pricing and costs
 What is Total Monthly Leasing Price (TMLP)?
 
@@ -1543,18 +1581,10 @@ Similar communities
 
 You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
 
-SEVEN Apartments
-615 W 7th St, Austin, TX 78701
-
-12 month lease from
-$2,393
-
-Base rent from $2,331
-
 Ashton Austin
 101 Colorado St., Austin, TX 78701
 
-17 month lease from
+15 month lease from
 $3,074
 
 Base rent from $2,916
@@ -1568,12 +1598,14 @@ $2,774
 Base rent from $2,516
 
 Lux Living
-Railyard Apartments
-201 E. 4th Street, Austin, TX 78701
+SEVEN Apartments
+615 W 7th St, Austin, TX 78701
 
-Contact the community for more information on price and availability
+12 month lease from
+$2,393
 
-Renovated
+Base rent from $2,331
+
 5th Street Commons Apartments
 1611 West 5th Street, Austin, TX 78703
 
@@ -1590,14 +1622,21 @@ Northshore Apartments
 
 Contact the community for more information on price and availability
 
-Muse at SoCo
-1007 S Congress Avenue, Austin, TX 78704
+Railyard Apartments
+201 E. 4th Street, Austin, TX 78701
+
+Contact the community for more information on price and availability
+
+Renovated
+Avana SoCo
+401 Little Texas Lane, Austin, TX 78745
 
 12 month lease from
-$2,212
+$1,202
 
-Base rent from $2,133
+Base rent from $1,091
 
+Virtual Visit
 1 of 7
 Search Greystar Communities
 Find a rental

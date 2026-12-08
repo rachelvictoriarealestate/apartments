@@ -42,9 +42,9 @@ Call
 
 Total Monthly Price Starting at
 
-$2,780.49
+$2,785.49
 
-(Base Rent $2,718)
+(Base Rent $2,723)
 
 Schedule a Tour
 Floor Plans & Pricing
@@ -62,7 +62,7 @@ Virtual Tours
 
 Benson
 
-4 AVAILABLE UNITS
+3 AVAILABLE UNITS
 
 Bed
 
@@ -78,13 +78,13 @@ SQFT
 
 Available
 
-12/8/2026
+Now
 
 Total Monthly Price Starting at
 
-$2,780.49/mo.
+$2,785.49/mo.
 
-(Base Rent $2,718)
+(Base Rent $2,723)
 
 Get Pricing
 
@@ -110,7 +110,7 @@ SQFT
 
 Available
 
-12/8/2026
+Now
 
 Total Monthly Price Starting at
 
@@ -142,7 +142,7 @@ SQFT
 
 Available
 
-12/8/2026
+Now
 
 Total Monthly Price Starting at
 
@@ -178,9 +178,9 @@ Available
 
 Total Monthly Price Starting at
 
-$3,936.49/mo.
+$3,942.49/mo.
 
-(Base Rent $3,874)
+(Base Rent $3,880)
 
 Get Pricing
 
@@ -236,9 +236,9 @@ Available
 
 Total Monthly Price Starting at
 
-$4,250.49/mo.
+$4,241.49/mo.
 
-(Base Rent $4,188)
+(Base Rent $4,179)
 
 Get Pricing
 
@@ -264,13 +264,13 @@ SQFT
 
 Available
 
-12/8/2026
+Now
 
 Total Monthly Price Starting at
 
-$5,070.49/mo.
+$5,087.49/mo.
 
-(Base Rent $5,008)
+(Base Rent $5,025)
 
 Get Pricing
 
@@ -339,7 +339,7 @@ Accessibility
 Website Terms & Conditions
 Leasing Promotion Terms & Conditions
 Privacy Policy
-Cookie Settings
+Do Not Sell or Share My Personal Information
 
 AMLI’s Upfront Standard
 

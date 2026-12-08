@@ -77,11 +77,11 @@ A1
 1 bath
 661 - 737 sq. ft.
 
-$1,449.37 /mo*
+$1,424.37 /mo*
 
 Only 1 Left!
 
-15 months$1,332 Base Rent
+15 months$1,307 Base Rent
 * Total Monthly Leasing Price
 
 Income Restrictions Apply
@@ -113,8 +113,8 @@ A2
 1 bath
 710 sq. ft.
 
-$1,484.37 - $1,549.37 /mo*
-15 months$1,367 - $1,432 Base Rent
+$1,459.37 - $1,524.37 /mo*
+15 months$1,342 - $1,407 Base Rent
 * Total Monthly Leasing Price
 
 Income Restrictions Apply
@@ -143,8 +143,8 @@ A3
 1 bath
 735 - 760 sq. ft.
 
-$1,374.37 - $1,649.37 /mo*
-15 months$1,257 - $1,532 Base Rent
+$1,349.37 - $1,624.37 /mo*
+15 months$1,232 - $1,507 Base Rent
 * Total Monthly Leasing Price
 
 Income Restrictions Apply
@@ -173,8 +173,8 @@ A4
 1 bath
 753 - 796 sq. ft.
 
-$1,339.37 - $1,649.37 /mo*
-15 months$1,222 - $1,532 Base Rent
+$1,314.37 - $1,624.37 /mo*
+15 months$1,197 - $1,507 Base Rent
 * Total Monthly Leasing Price
 
 Income Restrictions Apply
@@ -200,11 +200,11 @@ A5
 1 bath
 753 - 857 sq. ft.
 
-$1,466.37 /mo*
+$1,441.37 /mo*
 
 Only 1 Left!
 
-13 months$1,349 Base Rent
+13 months$1,324 Base Rent
 * Total Monthly Leasing Price
 
 Income Restrictions Apply
@@ -269,8 +269,8 @@ B2 Affordable
 
 Find out if you qualify
 
-$1,479.37 - $1,860.37 /mo*
-12 months$1,362 - $1,743 Base Rent
+$1,530.37 - $1,810.37 /mo*
+12 months$1,413 - $1,693 Base Rent
 * Total Monthly Leasing Price
 
 Income Restrictions Apply
@@ -296,11 +296,11 @@ B4
 2 bath
 1069 - 1193 sq. ft.
 
-$2,079.37 /mo*
+$2,096.37 /mo*
 
 Only 1 Left!
 
-15 months$1,962 Base Rent
+15 months$1,979 Base Rent
 * Total Monthly Leasing Price
 
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
@@ -576,9 +576,9 @@ A1
 1 bath
 661 - 737 sq. ft.
 Only 1 Left!
-$1,449.37 /mo*
+$1,424.37 /mo*
 15 months
-$1,332 Base Rent
+$1,307 Base Rent
 New Homes Available
 Book a Tour
 Check Availability
@@ -586,9 +586,9 @@ Check Availability
 Building 2
 Floor 1
 683 sq. ft.
-$1,449.37 /mo*
+$1,424.37 /mo*
 15 months
-$1,332 Base Rent
+$1,307 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -943,9 +943,9 @@ A2
 1 bed
 1 bath
 710 sq. ft.
-$1,484.37 - $1,549.37 /mo*
+$1,459.37 - $1,524.37 /mo*
 15 months
-$1,367 - $1,432 Base Rent
+$1,342 - $1,407 Base Rent
 New Homes Available
 Book a Tour
 Check Availability
@@ -953,73 +953,73 @@ Check Availability
 Building 2
 Floor 3
 698 sq. ft.
-$1,484.37 /mo*
+$1,459.37 /mo*
 15 months
-$1,367 Base Rent
+$1,342 Base Rent
 Available Now
 #2414
 Building 2
 Floor 4
 698 sq. ft.
-$1,494.37 /mo*
+$1,469.37 /mo*
 15 months
-$1,377 Base Rent
+$1,352 Base Rent
 Available Now
 #2440
 Building 2
 Floor 4
 698 sq. ft.
-$1,494.37 /mo*
+$1,469.37 /mo*
 15 months
-$1,377 Base Rent
+$1,352 Base Rent
 Available Now
 #2119
 Building 2
 Floor 1
 698 sq. ft.
-$1,499.37 /mo*
+$1,474.37 /mo*
 15 months
-$1,382 Base Rent
+$1,357 Base Rent
 Available Now
 #2133
 Building 2
 Floor 1
 698 sq. ft.
-$1,499.37 /mo*
+$1,474.37 /mo*
 15 months
-$1,382 Base Rent
+$1,357 Base Rent
 Available Now
 #2514
 Building 2
 Floor 5
 698 sq. ft.
-$1,499.37 /mo*
+$1,474.37 /mo*
 15 months
-$1,382 Base Rent
+$1,357 Base Rent
 Available Now
 #2540
 Building 2
 Floor 5
 698 sq. ft.
-$1,499.37 /mo*
+$1,474.37 /mo*
 15 months
-$1,382 Base Rent
+$1,357 Base Rent
 Available Now
 #2114
 Building 2
 Floor 1
 698 sq. ft.
-$1,549.37 /mo*
+$1,524.37 /mo*
 15 months
-$1,432 Base Rent
+$1,407 Base Rent
 Available Now
 #2140
 Building 2
 Floor 1
 698 sq. ft.
-$1,549.37 /mo*
+$1,524.37 /mo*
 15 months
-$1,432 Base Rent
+$1,407 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -1429,9 +1429,9 @@ A3
 1 bed
 1 bath
 735 - 760 sq. ft.
-$1,374.37 - $1,649.37 /mo*
+$1,349.37 - $1,624.37 /mo*
 15 months
-$1,257 - $1,532 Base Rent
+$1,232 - $1,507 Base Rent
 Virtual Tour
 New Homes Available
 Book a Tour
@@ -1440,105 +1440,105 @@ Check Availability
 Building 3
 Floor 4
 735 sq. ft.
-$1,374.37 /mo*
+$1,349.37 /mo*
 12 months
-$1,257 Base Rent
+$1,232 Base Rent
 Available Feb 09
 #1413
 Building 3
 Floor 4
 760 sq. ft.
-$1,396.37 /mo*
+$1,371.37 /mo*
 13 months
-$1,279 Base Rent
+$1,254 Base Rent
 Available Jan 28
 #2311
 Building 2
 Floor 3
 758 sq. ft.
-$1,534.37 /mo*
+$1,509.37 /mo*
 15 months
-$1,417 Base Rent
+$1,392 Base Rent
 Available Now
 #2405
 Building 2
 Floor 4
 758 sq. ft.
-$1,544.37 /mo*
+$1,519.37 /mo*
 15 months
-$1,427 Base Rent
+$1,402 Base Rent
 Available Now
 #2409
 Building 2
 Floor 4
 758 sq. ft.
-$1,544.37 /mo*
+$1,519.37 /mo*
 15 months
-$1,427 Base Rent
+$1,402 Base Rent
 Available Now
 #2507
 Building 2
 Floor 5
 758 sq. ft.
-$1,549.37 /mo*
+$1,524.37 /mo*
 15 months
-$1,432 Base Rent
+$1,407 Base Rent
 Available Now
 #2236
 Building 2
 Floor 2
 758 sq. ft.
-$1,574.37 /mo*
+$1,549.37 /mo*
 15 months
-$1,457 Base Rent
+$1,432 Base Rent
 Available Now
 #2336
 Building 2
 Floor 3
 758 sq. ft.
-$1,584.37 /mo*
+$1,559.37 /mo*
 15 months
-$1,467 Base Rent
+$1,442 Base Rent
 Available Now
 #2436
 Building 2
 Floor 4
 758 sq. ft.
-$1,594.37 /mo*
+$1,569.37 /mo*
 15 months
-$1,477 Base Rent
+$1,452 Base Rent
 Available Now
 #2105
 Building 2
 Floor 1
 758 sq. ft.
-$1,599.37 /mo*
+$1,574.37 /mo*
 15 months
-$1,482 Base Rent
+$1,457 Base Rent
 Available Now
 #2109
 Building 2
 Floor 1
 758 sq. ft.
-$1,599.37 /mo*
+$1,574.37 /mo*
 15 months
-$1,482 Base Rent
+$1,457 Base Rent
 Available Now
 #2536
 Building 2
 Floor 5
 758 sq. ft.
-$1,599.37 /mo*
+$1,574.37 /mo*
 15 months
-$1,482 Base Rent
+$1,457 Base Rent
 Available Now
 #2116
 Building 2
 Floor 1
 758 sq. ft.
-$1,649.37 /mo*
+$1,624.37 /mo*
 15 months
-$1,532 Base Rent
+$1,507 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -2004,9 +2004,9 @@ A4
 1 bed
 1 bath
 753 - 796 sq. ft.
-$1,339.37 - $1,649.37 /mo*
+$1,314.37 - $1,624.37 /mo*
 15 months
-$1,222 - $1,532 Base Rent
+$1,197 - $1,507 Base Rent
 New Homes Available
 Book a Tour
 Check Availability
@@ -2014,97 +2014,97 @@ Check Availability
 Building 1
 Floor 3
 753 sq. ft.
-$1,339.37 /mo*
+$1,314.37 /mo*
 15 months
-$1,222 Base Rent
+$1,197 Base Rent
 Available Dec 12
 #2215
 Building 2
 Floor 2
 745 sq. ft.
-$1,574.37 /mo*
+$1,549.37 /mo*
 15 months
-$1,457 Base Rent
+$1,432 Base Rent
 Available Now
 #2227
 Building 2
 Floor 2
 745 sq. ft.
-$1,574.37 /mo*
+$1,549.37 /mo*
 15 months
-$1,457 Base Rent
+$1,432 Base Rent
 Available Now
 #2313
 Building 2
 Floor 3
 745 sq. ft.
-$1,584.37 /mo*
+$1,559.37 /mo*
 15 months
-$1,467 Base Rent
+$1,442 Base Rent
 Available Now
 #2325
 Building 2
 Floor 3
 745 sq. ft.
-$1,584.37 /mo*
+$1,559.37 /mo*
 15 months
-$1,467 Base Rent
+$1,442 Base Rent
 Available Now
 #2329
 Building 2
 Floor 3
 745 sq. ft.
-$1,584.37 /mo*
+$1,559.37 /mo*
 15 months
-$1,467 Base Rent
+$1,442 Base Rent
 Available Now
 #2415
 Building 2
 Floor 4
 745 sq. ft.
-$1,594.37 /mo*
+$1,569.37 /mo*
 15 months
-$1,477 Base Rent
+$1,452 Base Rent
 Available Now
 #2513
 Building 2
 Floor 5
 745 sq. ft.
-$1,599.37 /mo*
+$1,574.37 /mo*
 15 months
-$1,482 Base Rent
+$1,457 Base Rent
 Available Now
 #2525
 Building 2
 Floor 5
 745 sq. ft.
-$1,599.37 /mo*
+$1,574.37 /mo*
 15 months
-$1,482 Base Rent
+$1,457 Base Rent
 Available Now
 #2529
 Building 2
 Floor 5
 745 sq. ft.
-$1,599.37 /mo*
+$1,574.37 /mo*
 15 months
-$1,482 Base Rent
+$1,457 Base Rent
 Available Now
 #2115
 Building 2
 Floor 1
 745 sq. ft.
-$1,649.37 /mo*
+$1,624.37 /mo*
 15 months
-$1,532 Base Rent
+$1,507 Base Rent
 Available Now
 #2129
 Building 2
 Floor 1
 745 sq. ft.
-$1,649.37 /mo*
+$1,624.37 /mo*
 15 months
-$1,532 Base Rent
+$1,507 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -2563,18 +2563,18 @@ A5
 1 bath
 753 - 857 sq. ft.
 Only 1 Left!
-$1,466.37 /mo*
+$1,441.37 /mo*
 13 months
-$1,349 Base Rent
+$1,324 Base Rent
 Book a Tour
 Check Availability
 #5425
 Building 1
 Floor 4
 801 sq. ft.
-$1,466.37 /mo*
+$1,441.37 /mo*
 13 months
-$1,349 Base Rent
+$1,324 Base Rent
 Available Feb 04
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -3294,38 +3294,22 @@ B2 Affordable
 2 bath
 1041 - 1113 sq. ft.
 Find out if you qualify
-$1,479.37 - $1,860.37 /mo*
+$1,530.37 - $1,810.37 /mo*
 12 months
-$1,362 - $1,743 Base Rent
+$1,413 - $1,693 Base Rent
 Do You Qualify?
 Income Restrictions Apply
 Our community is part of the Affordable Rental Program. We offer income-based apartments in Austin as part of the program designed to reduce the barrier to affordable quality housing for the working force community in Austin.
 Find Out If You Qualify
 Book a Tour
 Check Availability
-#5128
-Building 1
-Floor 1
-1041 sq. ft.
-$1,479.37 /mo*
-12 months
-$1,362 Base Rent
-Available Now
 #5526
 Building 1
 Floor 5
 1041 sq. ft.
-$1,534.37 /mo*
+$1,530.37 /mo*
 12 months
-$1,417 Base Rent
-Available Now
-#5421
-Building 1
-Floor 4
-1101 sq. ft.
-$1,573.37 /mo*
-12 months
-$1,456 Base Rent
+$1,413 Base Rent
 Available Now
 #5117
 Building 1
@@ -3339,17 +3323,17 @@ Available Now
 Building 2
 Floor 4
 1133 sq. ft.
-$1,805.37 /mo*
+$1,792.37 /mo*
 12 months
-$1,688 Base Rent
+$1,675 Base Rent
 Available Feb 12
 #2101
 Building 2
 Floor 1
 1133 sq. ft.
-$1,860.37 /mo*
+$1,810.37 /mo*
 12 months
-$1,743 Base Rent
+$1,693 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -3548,41 +3532,41 @@ Available Jan 08
 Building 2
 Floor 2
 1076 sq. ft.
-$1,885.37 /mo*
+$1,835.37 /mo*
 12 months
-$1,768 Base Rent
+$1,718 Base Rent
 Available Now
 #2320
 Building 2
 Floor 3
 1076 sq. ft.
-$1,895.37 /mo*
+$1,845.37 /mo*
 12 months
-$1,778 Base Rent
+$1,728 Base Rent
 Available Now
 #2420
 Building 2
 Floor 4
 1076 sq. ft.
-$1,905.37 /mo*
+$1,855.37 /mo*
 12 months
-$1,788 Base Rent
+$1,738 Base Rent
 Available Now
 #2520
 Building 2
 Floor 5
 1076 sq. ft.
-$1,910.37 /mo*
+$1,860.37 /mo*
 12 months
-$1,793 Base Rent
+$1,743 Base Rent
 Available Now
 #2132
 Building 2
 Floor 1
 1076 sq. ft.
-$1,960.37 /mo*
+$1,910.37 /mo*
 12 months
-$1,843 Base Rent
+$1,793 Base Rent
 Available Now
 #2232
 Building 2
@@ -3760,18 +3744,18 @@ B4
 2 bath
 1069 - 1193 sq. ft.
 Only 1 Left!
-$2,079.37 /mo*
+$2,096.37 /mo*
 15 months
-$1,962 Base Rent
+$1,979 Base Rent
 Book a Tour
 Check Availability
 #1325
 Building 3
 Floor 3
 1193 sq. ft.
-$2,079.37 /mo*
+$2,096.37 /mo*
 15 months
-$1,962 Base Rent
+$1,979 Base Rent
 Available Jan 08
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.

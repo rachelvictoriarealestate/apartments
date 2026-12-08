@@ -61,7 +61,7 @@ Virtual Tours
 
 E2
 
-2 AVAILABLE UNITS
+3 AVAILABLE UNITS
 
 Bed
 
@@ -161,7 +161,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 
@@ -177,7 +177,7 @@ Virtual Tours
 
 A3a
 
-4 AVAILABLE UNITS
+5 AVAILABLE UNITS
 
 Bed
 
@@ -193,7 +193,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 
@@ -225,7 +225,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 
@@ -257,7 +257,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 
@@ -289,7 +289,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 
@@ -321,7 +321,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 
@@ -521,7 +521,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 
@@ -553,7 +553,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 
@@ -585,7 +585,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 

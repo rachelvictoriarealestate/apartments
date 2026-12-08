@@ -42,9 +42,9 @@ Call
 
 Total Monthly Price Starting at
 
-$2,733.50
+$2,752.50
 
-(Base Rent $2,731)
+(Base Rent $2,750)
 
 Schedule a Tour
 Floor Plans & Pricing
@@ -60,43 +60,9 @@ Live your best life in our downtown Austin 1-bedroom apartments, complete with m
 
 Virtual Tours
 
-Neches
-
-1 AVAILABLE UNIT
-
-Bed
-
-1
-
-Bath
-
-1
-
-SQFT
-
-835
-
-913
-
-Available
-
-Now
-
-Total Monthly Price Starting at
-
-$2,733.50/mo.
-
-(Base Rent $2,731)
-
-Get Pricing
-
-Square footage & measurements are approximate, and floor plan details may vary.
-
-Virtual Tours
-
 White River
 
-3 AVAILABLE UNITS
+2 AVAILABLE UNITS
 
 Bed
 
@@ -114,7 +80,7 @@ SQFT
 
 Available
 
-Now
+1/5/2027
 
 Total Monthly Price Starting at
 
@@ -162,72 +128,6 @@ Square footage & measurements are approximate, and floor plan details may vary.
 
 Virtual Tours
 
-San Antonio
-
-1 AVAILABLE UNIT
-
-Bed
-
-1
-
-Bath
-
-1
-
-SQFT
-
-920
-
-949
-
-Available
-
-Now
-
-Total Monthly Price Starting at
-
-$2,816.50/mo.
-
-(Base Rent $2,814)
-
-Get Pricing
-
-Square footage & measurements are approximate, and floor plan details may vary.
-
-Virtual Tours
-
-Red River
-
-1 AVAILABLE UNIT
-
-Bed
-
-1
-
-Bath
-
-1
-
-SQFT
-
-1053
-
-Available
-
-Now
-
-Total Monthly Price Starting at
-
-$3,412.50/mo.
-
-(Base Rent $3,410)
-
-Get Pricing
-
-Square footage & measurements are approximate, and floor plan details may vary.
-
-Virtual Tours
-
 Sabine
 
 0 AVAILABLE UNITS
@@ -245,6 +145,54 @@ SQFT
 691
 
 705
+
+Contact Office
+
+Square footage & measurements are approximate, and floor plan details may vary.
+
+Virtual Tours
+
+San Antonio
+
+0 AVAILABLE UNITS
+
+Bed
+
+1
+
+Bath
+
+1
+
+SQFT
+
+920
+
+949
+
+Contact Office
+
+Square footage & measurements are approximate, and floor plan details may vary.
+
+Virtual Tours
+
+Neches
+
+0 AVAILABLE UNITS
+
+Bed
+
+1
+
+Bath
+
+1
+
+SQFT
+
+835
+
+913
 
 Contact Office
 
@@ -335,6 +283,28 @@ SQFT
 967
 
 1005
+
+Contact Office
+
+Square footage & measurements are approximate, and floor plan details may vary.
+
+Virtual Tours
+
+Red River
+
+0 AVAILABLE UNITS
+
+Bed
+
+1
+
+Bath
+
+1
+
+SQFT
+
+1053
 
 Contact Office
 

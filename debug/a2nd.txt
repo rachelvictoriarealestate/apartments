@@ -62,7 +62,7 @@ Virtual Tours
 
 Benson
 
-5 AVAILABLE UNITS
+4 AVAILABLE UNITS
 
 Bed
 
@@ -78,7 +78,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 
@@ -94,7 +94,7 @@ Virtual Tours
 
 Holly
 
-3 AVAILABLE UNITS
+2 AVAILABLE UNITS
 
 Bed
 
@@ -110,7 +110,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 
@@ -142,7 +142,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 
@@ -174,13 +174,13 @@ SQFT
 
 Available
 
-12/12/2026
+2/27/2027
 
 Total Monthly Price Starting at
 
-$4,111.49/mo.
+$3,936.49/mo.
 
-(Base Rent $4,049)
+(Base Rent $3,874)
 
 Get Pricing
 
@@ -216,7 +216,7 @@ Virtual Tours
 
 Nelson
 
-3 AVAILABLE UNITS
+4 AVAILABLE UNITS
 
 Bed
 
@@ -236,9 +236,9 @@ Available
 
 Total Monthly Price Starting at
 
-$4,370.49/mo.
+$4,250.49/mo.
 
-(Base Rent $4,308)
+(Base Rent $4,188)
 
 Get Pricing
 
@@ -264,7 +264,7 @@ SQFT
 
 Available
 
-Now
+12/8/2026
 
 Total Monthly Price Starting at
 

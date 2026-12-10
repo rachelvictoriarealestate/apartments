@@ -86,7 +86,7 @@ Carousel with 8 slides. Use left and right arrow keys to navigate.
 740 SqFt
 Available
 
-Tomorrow
+12/11/2026
 
 Starting Price
 
@@ -143,7 +143,7 @@ See More
 1,011 SqFt
 Available
 
-Tomorrow
+12/11/2026
 
 Starting Price
 
@@ -157,7 +157,7 @@ See More
 1,068 SqFt
 Available
 
-Tomorrow
+12/11/2026
 
 Starting Price
 
@@ -171,11 +171,11 @@ See More
 1,190 SqFt
 Last 1 Available!
 
-Tomorrow
+12/11/2026
 
 Starting Price
 
-$2,089
+$2,129
 
 See Inside
 See More
@@ -189,7 +189,7 @@ Last 1 Available!
 
 Starting Price
 
-$2,209
+$2,249
 
 See Inside
 See More
@@ -243,16 +243,12 @@ Location
 4424 Gaines Ranch Loop Austin, TX 78735
 
 Map Us
-Call or Text Us
+Call Us
 Live Agent Available
 
 (512) 859-5395
 
 Office Hours
-
-Open
-
-Until 6:00PM
 
 Connect with us!
 Have questions?

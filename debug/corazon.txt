@@ -1,4 +1,4 @@
-=== LIST https://www.corazonatxapartments.com/apartments/tx/austin/floor-plans?xdtid=530888e7-2302-4b80-bcca-7c688e9cf778#/
+=== LIST https://www.corazonatxapartments.com/apartments/tx/austin/floor-plans?xdtid=64648393-5c8a-4165-acbc-08f89e73eaa1#/
 ___
 MENU
 RESIDENT PORTAL
@@ -42,24 +42,6 @@ Max Price
 More Filters
 add
 
-E1
-
-Studio
-1 Bath
-523 Sq.Ft
-
-Total Rent + Mandatory Fees
-$1,548
-
-Base Rent
-$1,374
-
-All prices are based on 12 month lease term
-
-Estimated price does not include non-optional fees.
-
-VIEW 3 APARTMENTS
-
 E1 Affordable
 
 Studio
@@ -67,16 +49,34 @@ Studio
 523 Sq.Ft
 
 Total Rent + Mandatory Fees
-$1,531
+$1,521
 
 Base Rent
-$1,405
+$1,395
 
 All prices are based on 12 month lease term
 
 Estimated price does not include non-optional fees.
 
 VIEW 1 APARTMENT
+
+E1
+
+Studio
+1 Bath
+523 Sq.Ft
+
+Total Rent + Mandatory Fees
+$1,590
+
+Base Rent
+$1,416
+
+All prices are based on 12 month lease term
+
+Estimated price does not include non-optional fees.
+
+VIEW 3 APARTMENTS
 
 B3
 
@@ -85,10 +85,10 @@ B3
 667 Sq.Ft
 
 Total Rent + Mandatory Fees
-$4,489
+$4,359
 
 Base Rent
-$4,315
+$4,185
 
 All prices are based on 12 month lease term
 
@@ -121,10 +121,10 @@ A4
 765 Sq.Ft
 
 Total Rent + Mandatory Fees
-$3,075
+$3,119
 
 Base Rent
-$2,901
+$2,945
 
 All prices are based on 12 month lease term
 
@@ -139,10 +139,10 @@ A3
 845 Sq.Ft
 
 Total Rent + Mandatory Fees
-$2,270
+$2,300
 
 Base Rent
-$2,096
+$2,126
 
 All prices are based on 12 month lease term
 

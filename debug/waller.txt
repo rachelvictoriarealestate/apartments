@@ -437,7 +437,7 @@ $2,555
 
 $2,350
 
-December 9th, 2026
+Now
 View details
 , Unit 2403
 
@@ -1076,19 +1076,19 @@ Now
 View details
 , Unit 1908
 
-Unit 2308
+Unit 2408
 
 1
 
 13 mo
 
-$3,585
+$3,580
 
-$3,380
+$3,375
 
 Now
 View details
-, Unit 2308
+, Unit 2408
 
 Unit 3008
 
@@ -1141,6 +1141,20 @@ $3,425
 February 15th, 2027
 View details
 , Unit 615
+
+Unit 2915
+
+1
+
+13 mo
+
+$3,820
+
+$3,615
+
+February 13th, 2027
+View details
+, Unit 2915
 
 T-02
 
@@ -1466,6 +1480,10 @@ Map
 Experience a culture hub, world-class dining, and unparalleled nightlife in Austin's Downtown/Warehouse District. Find your next apartment in Texas's capital city.
 Explore Downtown Austin
 GS
+Keyboard shortcuts
+Map data ©2026 Google
+Terms
+Report a map error
 Pricing and costs
 What is Total Monthly Leasing Price (TMLP)?
 
@@ -1589,6 +1607,14 @@ $3,074
 
 Base rent from $2,916
 
+SEVEN Apartments
+615 W 7th St, Austin, TX 78701
+
+14 month lease from
+$2,430
+
+Base rent from $2,368
+
 700 River
 700 River Street, Austin, TX 78701
 
@@ -1598,20 +1624,6 @@ $2,774
 Base rent from $2,516
 
 Lux Living
-SEVEN Apartments
-615 W 7th St, Austin, TX 78701
-
-12 month lease from
-$2,393
-
-Base rent from $2,331
-
-5th Street Commons Apartments
-1611 West 5th Street, Austin, TX 78703
-
-Contact the community for more information on price and availability
-
-Location
 Pressler Apartments
 507 Pressler Street, Austin, TX 78703
 
@@ -1622,21 +1634,27 @@ Northshore Apartments
 
 Contact the community for more information on price and availability
 
+5th Street Commons Apartments
+1611 West 5th Street, Austin, TX 78703
+
+Contact the community for more information on price and availability
+
+Location
 Railyard Apartments
 201 E. 4th Street, Austin, TX 78701
 
 Contact the community for more information on price and availability
 
 Renovated
-Avana SoCo
-401 Little Texas Lane, Austin, TX 78745
+Residences at Rubi
+1418 Frontier Valley, Austin, TX 78741
 
 12 month lease from
-$1,202
+$761
 
-Base rent from $1,091
+Base rent from $662
 
-Virtual Visit
+New Listing
 1 of 7
 Search Greystar Communities
 Find a rental

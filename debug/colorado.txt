@@ -182,7 +182,7 @@ Studio
 551 Sq. Ft.
 Move-in Dec 14, 2026
 STARTING FROM
-$2,455
+$2,525
 /month
 1 unit
 View Floor Plan
@@ -285,14 +285,14 @@ Apartment Map
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
 
 STARTING FROM
-$2,455
+$2,525
 /month
 Apply Now
 Schedule A Tour
 2711
 Move-in Dec 14, 2026
 STARTING FROM
-$2,455
+$2,525
 /month
 View Unit
 1 Unit Available
@@ -311,7 +311,7 @@ Available: Soonest
 UNIT
 2711
 STARTING FROM
-$2,455
+$2,525
 /month
 AVAILABILITY
 Dec 14, 2026
@@ -484,9 +484,9 @@ A4
 1 Bed
 1 Bath
 990 Sq. Ft.
-Move-in Jan 9, 2027
+Move-in Jan 16, 2027
 STARTING FROM
-$3,994
+$4,104
 /month
 2 units
 View Floor Plan
@@ -494,9 +494,9 @@ A5
 1 Bed
 1 Bath
 994 Sq. Ft.
-Move-in Jan 19, 2027
+Move-in Jan 30, 2027
 STARTING FROM
-$4,339
+$4,279
 /month
 1 unit
 View Floor Plan
@@ -583,33 +583,33 @@ A4
 ·
 990 Sq. Ft.
 ·
-Move-in Jan 9, 2027
+Move-in Jan 16, 2027
 Enlarge Floor Plan
 Apartment Map
 
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
 
 STARTING FROM
-$3,994
+$4,104
 /month
 Apply Now
 Schedule A Tour
 2022
 Best Price
-Move-in Jan 9, 2027
+Move-in Jan 16, 2027
 STARTING FROM
-$3,994
+$4,104
 /month
 View Unit
 2422
 Move-in Feb 12, 2027
 STARTING FROM
-$4,024
+$4,134
 /month
 View Unit
 2 Units Available
 1–2 of 2
-2 Available from Jan 9, 2027
+2 Available from Jan 16, 2027
 Units
 MOVE-IN DATE
 SORT BY
@@ -619,14 +619,14 @@ Price: Low To High
 Price: High To Low
 Available: Soonest
 2 Units Available
-2 Available from Jan 9, 2027
+2 Available from Jan 16, 2027
 UNIT
 2022
 STARTING FROM
-$3,994
+$4,104
 /month
 AVAILABILITY
-Jan 9, 2027
+Jan 16, 2027
 BEDS
 1
 BATHS
@@ -643,7 +643,7 @@ VIEW UNIT TOUR
 UNIT
 2422
 STARTING FROM
-$4,024
+$4,134
 /month
 AVAILABILITY
 Feb 12, 2027
@@ -664,9 +664,9 @@ A5
 1 Bed
 1 Bath
 994 Sq. Ft.
-Move-in Jan 19, 2027
+Move-in Jan 30, 2027
 STARTING FROM
-$4,339
+$4,279
 /month
 1 unit
 View Floor Plan
@@ -762,26 +762,26 @@ A5
 ·
 994 Sq. Ft.
 ·
-Move-in Jan 19, 2027
+Move-in Jan 30, 2027
 Enlarge Floor Plan
 Apartment Map
 
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
 
 STARTING FROM
-$4,339
+$4,279
 /month
 Apply Now
 Schedule A Tour
-2610
-Move-in Jan 19, 2027
+2010
+Move-in Jan 30, 2027
 STARTING FROM
-$4,339
+$4,279
 /month
 View Unit
 1 Unit Available
 1 of 1
-1 Available from Jan 19, 2027
+1 Available from Jan 30, 2027
 Units
 MOVE-IN DATE
 SORT BY
@@ -791,14 +791,14 @@ Price: Low To High
 Price: High To Low
 Available: Soonest
 1 Unit Available
-1 Available from Jan 19, 2027
+1 Available from Jan 30, 2027
 UNIT
-2610
+2010
 STARTING FROM
-$4,339
+$4,279
 /month
 AVAILABILITY
-Jan 19, 2027
+Jan 30, 2027
 BEDS
 1
 BATHS
@@ -816,9 +816,9 @@ A4
 1 Bed
 1 Bath
 990 Sq. Ft.
-Move-in Jan 9, 2027
+Move-in Jan 16, 2027
 STARTING FROM
-$3,994
+$4,104
 /month
 2 units
 View Floor Plan
@@ -932,21 +932,15 @@ STARTING FROM
 $5,145
 /month
 View Unit
-2521
-Move-in Jan 29, 2027
-STARTING FROM
-$5,200
-/month
-View Unit
 2921
 Move-in Jan 26, 2027
 STARTING FROM
 $5,425
 /month
 View Unit
-3 Units Available
-1–2 of 3
-3 Available from Dec 26, 2026
+2 Units Available
+1–2 of 2
+2 Available from Dec 26, 2026
 Units
 MOVE-IN DATE
 SORT BY
@@ -955,8 +949,8 @@ Default Order
 Price: Low To High
 Price: High To Low
 Available: Soonest
-3 Units Available
-3 Available from Dec 26, 2026
+2 Units Available
+2 Available from Dec 26, 2026
 UNIT
 2121
 STARTING FROM
@@ -964,26 +958,6 @@ $5,145
 /month
 AVAILABILITY
 Dec 26, 2026
-BEDS
-2
-BATHS
-2
-SIZE
-1,255 Sq. Ft.
-Open Floor Plan Unit Special
-Open Property Apartment Map
-Open Floor Plan Unit Video
-Open Floor Plan Unit Virtual Tour
-Schedule A Tour
-Apply Now
-VIEW UNIT TOUR
-UNIT
-2521
-STARTING FROM
-$5,200
-/month
-AVAILABILITY
-Jan 29, 2027
 BEDS
 2
 BATHS
@@ -1041,9 +1015,9 @@ B5
 1,503 Sq. Ft.
 Available now
 STARTING FROM
-$7,575
+$7,439
 /month
-Only 2 units left
+Only 1 unit left
 View Floor Plan
 More Floor Plans
 
@@ -1126,26 +1100,19 @@ Apartment Map
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
 
 STARTING FROM
-$7,575
+$7,439
 /month
 Apply Now
 Schedule A Tour
 4414
-Best Price
 Available now
 STARTING FROM
-$7,575
+$7,439
 /month
 View Unit
-4514
-Available now
-STARTING FROM
-$7,645
-/month
-View Unit
-2 Units Available
-1–2 of 2
-2 Available now
+1 Unit Available
+1 of 1
+1 Available now
 Units
 MOVE-IN DATE
 SORT BY
@@ -1154,12 +1121,12 @@ Default Order
 Price: Low To High
 Price: High To Low
 Available: Soonest
-2 Units Available
-2 Available now
+1 Unit Available
+1 Available now
 UNIT
 4414
 STARTING FROM
-$7,575
+$7,439
 /month
 AVAILABILITY
 Available now
@@ -1176,25 +1143,6 @@ Open Floor Plan Unit Virtual Tour
 Schedule A Tour
 Apply Now
 VIEW UNIT TOUR
-UNIT
-4514
-STARTING FROM
-$7,645
-/month
-AVAILABILITY
-Available now
-BEDS
-2
-BATHS
-2
-SIZE
-1,503 Sq. Ft.
-Open Floor Plan Unit Special
-Open Property Apartment Map
-Open Floor Plan Unit Video
-Open Floor Plan Unit Virtual Tour
-Schedule A Tour
-Apply Now
 PH1
 2 Beds
 2 Baths
@@ -1221,7 +1169,7 @@ Available now
 STARTING FROM
 $6,435
 /month
-Only 2 units left
+Only 1 unit left
 View Floor Plan
 More Floor Plans
 
@@ -1321,15 +1269,9 @@ STARTING FROM
 $6,495
 /month
 View Unit
-4118
-Available now
-STARTING FROM
-$6,555
-/month
-View Unit
-3 Units Available
-1–2 of 3
-2 Available now
+2 Units Available
+1–2 of 2
+1 Available now
 1 Available from Jan 19, 2027
 Units
 MOVE-IN DATE
@@ -1339,8 +1281,8 @@ Default Order
 Price: Low To High
 Price: High To Low
 Available: Soonest
-3 Units Available
-2 Available now
+2 Units Available
+1 Available now
 1 Available from Jan 19, 2027
 UNIT
 3518
@@ -1382,25 +1324,6 @@ Open Floor Plan Unit Virtual Tour
 Schedule A Tour
 Apply Now
 VIEW UNIT TOUR
-UNIT
-4118
-STARTING FROM
-$6,555
-/month
-AVAILABILITY
-Available now
-BEDS
-2
-BATHS
-2.5
-SIZE
-1,515 Sq. Ft.
-Open Floor Plan Unit Special
-Open Property Apartment Map
-Open Floor Plan Unit Video
-Open Floor Plan Unit Virtual Tour
-Schedule A Tour
-Apply Now
 PH1
 2 Beds
 2 Baths
@@ -1419,13 +1342,13 @@ STARTING FROM
 $15,815
 /month
 Join Waitlist
-B7
+B5
 2 Beds
 2 Baths
-1,607 Sq. Ft.
+1,503 Sq. Ft.
 Available now
 STARTING FROM
-$7,900
+$7,439
 /month
 Only 1 unit left
 View Floor Plan
@@ -1510,14 +1433,14 @@ Apartment Map
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
 
 STARTING FROM
-$7,900
+$7,788
 /month
 Apply Now
 Schedule A Tour
 4412
 Available now
 STARTING FROM
-$7,900
+$7,788
 /month
 View Unit
 1 Unit Available
@@ -1536,7 +1459,7 @@ Available: Soonest
 UNIT
 4412
 STARTING FROM
-$7,900
+$7,788
 /month
 AVAILABILITY
 Available now
@@ -1577,9 +1500,9 @@ B5
 1,503 Sq. Ft.
 Available now
 STARTING FROM
-$7,575
+$7,439
 /month
-Only 2 units left
+Only 1 unit left
 View Floor Plan
 More Floor Plans
 

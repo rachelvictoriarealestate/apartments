@@ -45,9 +45,9 @@ Studio
 418 sq. ft.
 
 Total from
-$1,003
+$1,008
 
-Base rent from $950
+Base rent from $955
 
 Unit | Building
 
@@ -58,20 +58,6 @@ Total
 Base Rent
 
 Available
-
-Unit 2111
-
-2
-
-12 mo
-
-$1,003
-
-$950
-
-Now
-View details
-, Unit 2111
 
 Unit 2206
 
@@ -254,7 +240,7 @@ $1,280
 January 12th, 2027
 View details
 , Unit 1429
-Show 14 available
+Show 13 available
 
 A1
 
@@ -368,7 +354,7 @@ $1,498
 
 $1,445
 
-January 19th, 2027
+February 9th, 2027
 View details
 , Unit 1211
 
@@ -544,7 +530,21 @@ $1,780
 January 8th, 2027
 View details
 , Unit 1323
-Show 4 available
+
+Unit 2230
+
+2
+
+12 mo
+
+$1,848
+
+$1,795
+
+January 22nd, 2027
+View details
+, Unit 2230
+Show 5 available
 
 B2
 
@@ -729,38 +729,13 @@ Similar communities
 
 You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
 
-Alexan Rivercrest
-1301 Parker Lane, Austin, TX 78741
+Azul Lakeshore Apartments
+1201 Lady Bird Lane, Austin, TX 78741
 
 12 month lease from
-$1,556
+$1,123
 
-Base rent from $1,390
-
-Brand New
-Oltera in So East
-4404 E Oltorf St, Austin, TX 78741
-
-12 month lease from
-$967
-
-Base rent from $819
-
-Waterloo Flats
-1300 S. Pleasant Valley Rd., Austin, TX 78741
-
-12 month lease from
-$864
-
-Base rent from $850
-
-Zoey
-5700 E Riverside Dr., Austin, TX 78741
-
-12 month lease from
-$1,181
-
-Base rent from $1,076
+Base rent from $1,075
 
 Lakeshore Pearl
 2223 Waterloo City Ln, Austin, TX 78741
@@ -771,22 +746,22 @@ $1,262
 Base rent from $1,200
 
 Lux Living
-Urban East
-6400 E Riverside Dr., Austin, TX 78741
+Alexan Rivercrest
+1301 Parker Lane, Austin, TX 78741
 
 12 month lease from
-$1,139
+$1,556
 
-Base rent from $1,021
+Base rent from $1,390
 
-Move In Specials
-Azul Lakeshore Apartments
-1201 Lady Bird Lane, Austin, TX 78741
+Brand New
+Waterloo Flats
+1300 S. Pleasant Valley Rd., Austin, TX 78741
 
 12 month lease from
-$1,123
+$864
 
-Base rent from $1,075
+Base rent from $850
 
 Alexan Riverside
 1400 Royal Crest Drive, Austin, TX 78741
@@ -795,6 +770,28 @@ Alexan Riverside
 $1,532
 
 Base rent from $1,411
+
+Move In Specials
+Oltera in So East
+4404 E Oltorf St, Austin, TX 78741
+
+12 month lease from
+$967
+
+Base rent from $819
+
+Zoey
+5700 E Riverside Dr., Austin, TX 78741
+
+12 month lease from
+$1,181
+
+Base rent from $1,076
+
+Urban East
+6400 E Riverside Dr., Austin, TX 78741
+
+Contact the community for more information on price and availability
 
 Move In Specials
 1 of 7

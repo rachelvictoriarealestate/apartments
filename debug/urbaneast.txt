@@ -1,10 +1,10 @@
 === LIST https://urbaneastatx.com/floorplans/
 ___
 Skip to main content
-Brand New Apartments & Amenities!
-— Up to 12 Weeks Free, $1,000 GC & More!
+Brand new apartments & amenitites!
 
-Lease Today for Additional Move-in Specials! Ask for Details!
+Up to 10 weeks free, $1,000 GC, and more!
+Phase 1 receives 6 weeks free, and Phase 2 receives 10 weeks free
 
 * Base Rent Only. Restrictions Apply. Other Costs & Fees Excluded.
 View Floorplans
@@ -114,8 +114,8 @@ A2
 1 bath
 710 sq. ft.
 
-$1,459.37 - $1,524.37 /mo*
-15 months$1,342 - $1,407 Base Rent
+$1,469.37 - $1,524.37 /mo*
+15 months$1,352 - $1,407 Base Rent
 * Total Monthly Leasing Price
 
 Income Restrictions Apply
@@ -130,8 +130,8 @@ A2 Affordable
 
 Find out if you qualify
 
-$1,306.37 - $1,411.37 /mo*
-12 months$1,189 - $1,294 Base Rent
+$1,346.37 - $1,411.37 /mo*
+12 months$1,229 - $1,294 Base Rent
 * Total Monthly Leasing Price
 
 New Homes Available
@@ -270,8 +270,11 @@ B2 Affordable
 
 Find out if you qualify
 
-$1,538.37 - $1,810.37 /mo*
-12 months$1,421 - $1,693 Base Rent
+$1,644.37 - $1,810.37 /mo*
+
+Only 3 Left!
+
+12 months$1,527 - $1,693 Base Rent
 * Total Monthly Leasing Price
 
 Income Restrictions Apply
@@ -450,6 +453,30 @@ Renters' Rights & Resources
 Customize Cookie Settings
 Site Map
 Furnish your home with CORT
+×
+Need furniture
+for your apartment?
+Rent or Buy from CORT,
+our preferred furniture provider.
+Here's how it works:
+Connect with a CORT Representative
+Rent or Purchase from CORT
+Have it delivered and setup on your schedule by CORT
+Call CORT Now
+855-409-0445
+OR
+Fill out to be contacted by CORT:
+Processing...
+First Name:
+Last Name:
+Phone:
+Email:
+Comments or Questions regarding renting your furniture from CORT
+Submit
+Please note: This form and phone number connect you with CORT,
+not
+your apartment leasing office.
+Privacy Policy
 Cookie Management Center
 When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect. The information does not usually directly identify you, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies.
 Click on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.
@@ -492,30 +519,6 @@ checkbox label
 label
 Opt-Out of Non-Essential Cookies
 Confirm My Choices
-×
-Need furniture
-for your apartment?
-Rent or Buy from CORT,
-our preferred furniture provider.
-Here's how it works:
-Connect with a CORT Representative
-Rent or Purchase from CORT
-Have it delivered and setup on your schedule by CORT
-Call CORT Now
-855-409-0445
-OR
-Fill out to be contacted by CORT:
-Processing...
-First Name:
-Last Name:
-Phone:
-Email:
-Comments or Questions regarding renting your furniture from CORT
-Submit
-Please note: This form and phone number connect you with CORT,
-not
-your apartment leasing office.
-Privacy Policy
 
 === PLAN https://urbaneastatx.com/floorplans/a1/
 ___
@@ -824,6 +827,30 @@ Renters' Rights & Resources
 Customize Cookie Settings
 Site Map
 Furnish your home with CORT
+×
+Need furniture
+for your apartment?
+Rent or Buy from CORT,
+our preferred furniture provider.
+Here's how it works:
+Connect with a CORT Representative
+Rent or Purchase from CORT
+Have it delivered and setup on your schedule by CORT
+Call CORT Now
+855-409-0445
+OR
+Fill out to be contacted by CORT:
+Processing...
+First Name:
+Last Name:
+Phone:
+Email:
+Comments or Questions regarding renting your furniture from CORT
+Submit
+Please note: This form and phone number connect you with CORT,
+not
+your apartment leasing office.
+Privacy Policy
 Cookie Management Center
 When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect. The information does not usually directly identify you, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies.
 Click on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.
@@ -866,30 +893,6 @@ checkbox label
 label
 Opt-Out of Non-Essential Cookies
 Confirm My Choices
-×
-Need furniture
-for your apartment?
-Rent or Buy from CORT,
-our preferred furniture provider.
-Here's how it works:
-Connect with a CORT Representative
-Rent or Purchase from CORT
-Have it delivered and setup on your schedule by CORT
-Call CORT Now
-855-409-0445
-OR
-Fill out to be contacted by CORT:
-Processing...
-First Name:
-Last Name:
-Phone:
-Email:
-Comments or Questions regarding renting your furniture from CORT
-Submit
-Please note: This form and phone number connect you with CORT,
-not
-your apartment leasing office.
-Privacy Policy
 
 === PLAN https://urbaneastatx.com/floorplans/a2/
 ___
@@ -955,20 +958,12 @@ A2
 1 bed
 1 bath
 710 sq. ft.
-$1,459.37 - $1,524.37 /mo*
+$1,469.37 - $1,524.37 /mo*
 15 months
-$1,342 - $1,407 Base Rent
+$1,352 - $1,407 Base Rent
 New Homes Available
 Book a Tour
 Check Availability
-#2314
-Building 2
-Floor 3
-698 sq. ft.
-$1,459.37 /mo*
-15 months
-$1,342 Base Rent
-Available Now
 #2414
 Building 2
 Floor 4
@@ -1204,23 +1199,15 @@ A2 Affordable
 1 bath
 710 sq. ft.
 Find out if you qualify
-$1,306.37 - $1,411.37 /mo*
+$1,346.37 - $1,411.37 /mo*
 12 months
-$1,189 - $1,294 Base Rent
+$1,229 - $1,294 Base Rent
 Do You Qualify?
 Income Restrictions Apply
 Our community is part of the Affordable Rental Program. We offer income-based apartments in Austin as part of the program designed to reduce the barrier to affordable quality housing for the working force community in Austin.
 Find Out If You Qualify
 Book a Tour
 Check Availability
-#2417
-Building 2
-Floor 4
-698 sq. ft.
-$1,306.37 /mo*
-12 months
-$1,189 Base Rent
-Available Now
 #2312
 Building 2
 Floor 3
@@ -1509,14 +1496,6 @@ Floor 2
 $1,549.37 /mo*
 15 months
 $1,432 Base Rent
-Available Now
-#2336
-Building 2
-Floor 3
-758 sq. ft.
-$1,559.37 /mo*
-15 months
-$1,442 Base Rent
 Available Now
 #2436
 Building 2
@@ -3328,23 +3307,16 @@ B2 Affordable
 2 bath
 1041 - 1113 sq. ft.
 Find out if you qualify
-$1,538.37 - $1,810.37 /mo*
+Only 3 Left!
+$1,644.37 - $1,810.37 /mo*
 12 months
-$1,421 - $1,693 Base Rent
+$1,527 - $1,693 Base Rent
 Do You Qualify?
 Income Restrictions Apply
 Our community is part of the Affordable Rental Program. We offer income-based apartments in Austin as part of the program designed to reduce the barrier to affordable quality housing for the working force community in Austin.
 Find Out If You Qualify
 Book a Tour
 Check Availability
-#5526
-Building 1
-Floor 5
-1041 sq. ft.
-$1,538.37 /mo*
-12 months
-$1,421 Base Rent
-Available Now
 #5117
 Building 1
 Floor 1
@@ -3652,6 +3624,30 @@ Renters' Rights & Resources
 Customize Cookie Settings
 Site Map
 Furnish your home with CORT
+×
+Need furniture
+for your apartment?
+Rent or Buy from CORT,
+our preferred furniture provider.
+Here's how it works:
+Connect with a CORT Representative
+Rent or Purchase from CORT
+Have it delivered and setup on your schedule by CORT
+Call CORT Now
+855-409-0445
+OR
+Fill out to be contacted by CORT:
+Processing...
+First Name:
+Last Name:
+Phone:
+Email:
+Comments or Questions regarding renting your furniture from CORT
+Submit
+Please note: This form and phone number connect you with CORT,
+not
+your apartment leasing office.
+Privacy Policy
 Cookie Management Center
 When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect. The information does not usually directly identify you, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies.
 Click on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.
@@ -3694,30 +3690,6 @@ checkbox label
 label
 Opt-Out of Non-Essential Cookies
 Confirm My Choices
-×
-Need furniture
-for your apartment?
-Rent or Buy from CORT,
-our preferred furniture provider.
-Here's how it works:
-Connect with a CORT Representative
-Rent or Purchase from CORT
-Have it delivered and setup on your schedule by CORT
-Call CORT Now
-855-409-0445
-OR
-Fill out to be contacted by CORT:
-Processing...
-First Name:
-Last Name:
-Phone:
-Email:
-Comments or Questions regarding renting your furniture from CORT
-Submit
-Please note: This form and phone number connect you with CORT,
-not
-your apartment leasing office.
-Privacy Policy
 
 === PLAN https://urbaneastatx.com/floorplans/b4/
 ___

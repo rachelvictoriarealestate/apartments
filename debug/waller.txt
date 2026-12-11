@@ -282,20 +282,6 @@ February 1st, 2027
 View details
 , Unit 1905
 
-Unit 2705
-
-1
-
-13 mo
-
-$2,065
-
-$1,860
-
-Now
-View details
-, Unit 2705
-
 T-09
 
 1 bed
@@ -374,7 +360,21 @@ $2,005
 February 17th, 2027
 View details
 , Unit 1309
-Show 4 available
+
+Unit 2409
+
+1
+
+13 mo
+
+$2,305
+
+$2,100
+
+Now
+View details
+, Unit 2409
+Show 5 available
 
 T-03
 
@@ -427,20 +427,6 @@ Now
 View details
 , Unit 1503
 
-Unit 2403
-
-1
-
-13 mo
-
-$2,555
-
-$2,350
-
-Now
-View details
-, Unit 2403
-
 Unit 3003
 
 1
@@ -454,7 +440,6 @@ $2,410
 Now
 View details
 , Unit 3003
-Show 4 available
 
 T-10
 
@@ -825,7 +810,7 @@ $2,835
 
 $2,630
 
-December 11th, 2026
+Now
 View details
 , Unit 2312
 
@@ -894,6 +879,20 @@ March 8th, 2027
 View details
 , Unit 606
 
+Unit 2006
+
+1
+
+13 mo
+
+$2,730
+
+$2,525
+
+December 14th, 2026
+View details
+, Unit 2006
+
 Unit 2906
 
 1
@@ -907,7 +906,7 @@ $2,615
 January 24th, 2027
 View details
 , Unit 2906
-Show 4 available
+Show 5 available
 
 T-04
 
@@ -960,6 +959,20 @@ January 15th, 2027
 View details
 , Unit 604
 
+Unit 1004
+
+1
+
+13 mo
+
+$2,655
+
+$2,450
+
+December 14th, 2026
+View details
+, Unit 1004
+
 Unit 2004
 
 1
@@ -973,6 +986,7 @@ $2,550
 February 22nd, 2027
 View details
 , Unit 2004
+Show 4 available
 
 T-01
 
@@ -1089,21 +1103,6 @@ $3,375
 Now
 View details
 , Unit 2408
-
-Unit 3008
-
-1
-
-13 mo
-
-$3,640
-
-$3,435
-
-Now
-View details
-, Unit 3008
-Show 4 available
 
 T-15
 
@@ -1259,7 +1258,7 @@ $4,500
 
 $4,295
 
-December 22nd, 2026
+February 25th, 2027
 View details
 , Unit 2102
 
@@ -1607,14 +1606,6 @@ $3,074
 
 Base rent from $2,916
 
-SEVEN Apartments
-615 W 7th St, Austin, TX 78701
-
-14 month lease from
-$2,430
-
-Base rent from $2,368
-
 700 River
 700 River Street, Austin, TX 78701
 
@@ -1624,37 +1615,44 @@ $2,774
 Base rent from $2,516
 
 Lux Living
-Pressler Apartments
-507 Pressler Street, Austin, TX 78703
+SEVEN Apartments
+615 W 7th St, Austin, TX 78701
 
-Contact the community for more information on price and availability
+12 month lease from
+$2,408
+
+Base rent from $2,346
 
 Northshore Apartments
 110 San Antonio Street, Austin, TX 78701
 
 Contact the community for more information on price and availability
 
-5th Street Commons Apartments
-1611 West 5th Street, Austin, TX 78703
-
-Contact the community for more information on price and availability
-
-Location
 Railyard Apartments
 201 E. 4th Street, Austin, TX 78701
 
 Contact the community for more information on price and availability
 
 Renovated
-Residences at Rubi
-1418 Frontier Valley, Austin, TX 78741
+5th Street Commons Apartments
+1611 West 5th Street, Austin, TX 78703
 
-12 month lease from
-$761
+Contact the community for more information on price and availability
 
-Base rent from $662
+Location
+Pressler Apartments
+507 Pressler Street, Austin, TX 78703
 
-New Listing
+Contact the community for more information on price and availability
+
+422 at the Lake
+422 W. Riverside Dr., Austin, TX 78704
+
+13 month lease from
+$1,921
+
+Base rent from $1,801
+
 1 of 7
 Search Greystar Communities
 Find a rental

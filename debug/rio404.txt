@@ -151,8 +151,7 @@ Utility - Recovery Fee
 	$50.00	Per Occurrence	Situational
 Violation of Animal Policies
 	$100 initial charge + $10/per day	Per Occurrence	Situational
-Date of Issuance: 12/9/2026
-[Header Disclaimer Goes Here - Or Null]
+Date of Issuance: 12/10/2026
  Download PDF
 
 The lifestyle you've been waiting for.
@@ -329,7 +328,7 @@ Floor 4
 $2,671 /mo*
 15 months
 $2,545 Base Rent
-Available Dec 19
+Available Dec 12
 #305
 Building 1
 Floor 3

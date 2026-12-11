@@ -27,7 +27,7 @@ Move-in
 Features
 Floors
 
-2 of 7 units
+1 of 5 units
 
 1Total Monthly Price reflects pricing for the lowest monthly rent offered of an available unit over the next 60 days at the community regardless of the number of bedrooms PLUS all required mandatory monthly fees. Excludes variable or usage-based fees and required charges due at or prior to move-in or at move-out as well as any user-selected optional fees or programs.
 
@@ -36,11 +36,11 @@ FLOOR
 UNITS
 LL
 Lower Level
-2 UNITS
+1 UNIT
 1
 1 UNIT
 2
-2 UNITS
+1 UNIT
 3
 2 UNITS
 4
@@ -64,29 +64,7 @@ $1,994
 .50
 /mo
 $1,992 Base rent
-Available 12/10/2026
-Virtual Tour
-Get Pricing
-2 Bedrooms
-#006
-C4A
-2
-Bed
-2
-Bath
-1207
-ft2
-LL
-Lower Level
-
-Balcony, Larger primary bedroom, Garden tub in secondary bath, Garden tub in primary bath, Southern exposure
-
-Total monthly price 1
-$2,607
-.50
-/mo
-$2,605 Base rent
-Available 12/10/2026
+Available 12/11/2026
 Virtual Tour
 Get Pricing
 

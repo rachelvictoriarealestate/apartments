@@ -100,10 +100,10 @@ Floor
 3 avail
 Floor
 22
-1 avail
+0 avail
 Floor
 23
-1 avail
+0 avail
 Floor
 24
 2 avail
@@ -115,7 +115,7 @@ Floor
 4 avail
 Floor
 27
-3 avail
+2 avail
 Floor
 28
 2 avail
@@ -304,7 +304,7 @@ Utility - Vacant Cost Recovery
 	Usage-Based (Utilities)	Per Occurrence	Per Occurrence	Situational
 Utility - Vacant Processing Fee 
 	$50.00	Per Occurrence	Per Occurrence	Situational
-Date of Issuance: 12/9/2026
+Date of Issuance: 12/10/2026
 All fees paid to property unless indicated by ⮂ symbol. Unless a fee is explicitly identified as refundable, all fees are non-refundable. Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
 Price varies based on floor plan type/size. ↩
 Price varies based on floor plan type/size, Fee does not apply to affordable units. ↩
@@ -535,8 +535,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -595,6 +593,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -646,10 +646,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -930,8 +930,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -990,6 +988,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -1041,10 +1041,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -1352,8 +1352,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -1412,6 +1410,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -1463,10 +1463,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -1747,8 +1747,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -1807,6 +1805,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -1858,10 +1858,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -2191,8 +2191,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -2251,6 +2249,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -2302,10 +2302,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -2443,10 +2443,10 @@ A4
 1 bed
 1 bath
 914 sq. ft.
-Only 3 left!
-$4,153.52 - $4,868.52 /mo*
+Only 2 left!
+$4,157.52 - $4,872.52 /mo*
 18 months
-$3,896 - $4,486 Base Rent
+$3,900 - $4,490 Base Rent
 2D
 3D
 Virtual Tour
@@ -2549,23 +2549,16 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #3812
 Floor 38
 914 sq. ft.
-$4,743.52 - $4,868.52 /mo*
+$4,747.52 - $4,872.52 /mo*
 18 months
-$4,486 Base Rent
-Available Now
-#2312
-Floor 23
-914 sq. ft.
-$4,243.52 - $4,368.52 /mo*
-18 months
-$3,986 Base Rent
+$4,490 Base Rent
 Available Now
 #1712
 Floor 17
 914 sq. ft.
-$4,153.52 - $4,278.52 /mo*
+$4,157.52 - $4,282.52 /mo*
 18 months
-$3,896 Base Rent
+$3,900 Base Rent
 Available Jan 16
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -2601,8 +2594,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -2661,6 +2652,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -2712,10 +2705,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -2854,9 +2847,9 @@ A5
 1 bath
 885 sq. ft.
 Only 2 left!
-$4,728.52 - $4,903.52 /mo*
+$4,732.52 - $4,907.52 /mo*
 18 months
-$4,471 - $4,521 Base Rent
+$4,475 - $4,525 Base Rent
 2D
 3D
 Virtual Tour
@@ -2959,16 +2952,16 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #3906
 Floor 39
 885 sq. ft.
-$4,778.52 - $4,903.52 /mo*
+$4,782.52 - $4,907.52 /mo*
 18 months
-$4,521 Base Rent
+$4,525 Base Rent
 Available Now
 #3706
 Floor 37
 885 sq. ft.
-$4,728.52 - $4,853.52 /mo*
+$4,732.52 - $4,857.52 /mo*
 18 months
-$4,471 Base Rent
+$4,475 Base Rent
 Available Jan 03
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -3004,8 +2997,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -3064,6 +3055,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -3115,10 +3108,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -3256,9 +3249,9 @@ A6
 1 bed
 1 bath
 892 sq. ft.
-$4,068.52 - $4,763.52 /mo*
+$4,072.52 - $4,767.52 /mo*
 18 months
-$3,811 - $4,381 Base Rent
+$3,815 - $4,385 Base Rent
 2D
 3D
 Book a Tour
@@ -3360,30 +3353,30 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #1914
 Floor 19
 892 sq. ft.
-$4,068.52 - $4,193.52 /mo*
+$4,072.52 - $4,197.52 /mo*
 18 months
-$3,811 Base Rent
+$3,815 Base Rent
 Available Now
 #3514
 Floor 35
 892 sq. ft.
-$4,638.52 - $4,763.52 /mo*
+$4,642.52 - $4,767.52 /mo*
 18 months
-$4,381 Base Rent
+$4,385 Base Rent
 Available Now
 #3614
 Floor 36
 892 sq. ft.
-$4,588.52 - $4,713.52 /mo*
+$4,592.52 - $4,717.52 /mo*
 18 months
-$4,331 Base Rent
+$4,335 Base Rent
 Available Now
 #2114
 Floor 21
 892 sq. ft.
-$4,088.52 - $4,213.52 /mo*
+$4,092.52 - $4,217.52 /mo*
 18 months
-$3,831 Base Rent
+$3,835 Base Rent
 Available Feb 04
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -3419,8 +3412,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -3479,6 +3470,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -3530,10 +3523,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -3671,9 +3664,9 @@ A9
 1 bed
 1 bath
 929 sq. ft.
-$5,013.52 - $5,413.52 /mo*
+$5,017.52 - $5,417.52 /mo*
 18 months
-$4,756 - $5,031 Base Rent
+$4,760 - $5,035 Base Rent
 2D
 3D
 Virtual Tour
@@ -3776,44 +3769,44 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #2101
 Floor 21
 929 sq. ft.
-$5,138.52 - $5,263.52 /mo*
+$5,142.52 - $5,267.52 /mo*
 18 months
-$4,881 Base Rent
+$4,885 Base Rent
 Available Now
 #2701
 Floor 27
 929 sq. ft.
-$5,288.52 - $5,413.52 /mo*
+$5,292.52 - $5,417.52 /mo*
 18 months
-$5,031 Base Rent
+$5,035 Base Rent
 Available Now
 #1601
 Floor 16
 929 sq. ft.
-$5,013.52 - $5,138.52 /mo*
+$5,017.52 - $5,142.52 /mo*
 18 months
-$4,756 Base Rent
+$4,760 Base Rent
 Available Now
 #1801
 Floor 18
 929 sq. ft.
-$5,033.52 - $5,158.52 /mo*
+$5,037.52 - $5,162.52 /mo*
 18 months
-$4,776 Base Rent
+$4,780 Base Rent
 Available Now
 #2801
 Floor 28
 929 sq. ft.
-$5,238.52 - $5,363.52 /mo*
+$5,242.52 - $5,367.52 /mo*
 18 months
-$4,981 Base Rent
+$4,985 Base Rent
 Available Dec 17
 #2601
 Floor 26
 929 sq. ft.
-$5,188.52 - $5,313.52 /mo*
+$5,192.52 - $5,317.52 /mo*
 18 months
-$4,931 Base Rent
+$4,935 Base Rent
 Available Feb 11
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -3849,8 +3842,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -3909,6 +3900,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -3960,10 +3953,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -4101,9 +4094,9 @@ A11
 1 bed
 1 bath
 1095 sq. ft.
-$4,923.52 - $5,708.52 /mo*
+$4,927.52 - $5,562.52 /mo*
 18 months
-$4,666 - $5,326 Base Rent
+$4,670 - $5,180 Base Rent
 2D
 3D
 Virtual Tours
@@ -4208,65 +4201,65 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #1910
 Floor 19
 1095 sq. ft.
-$5,313.52 - $5,438.52 /mo*
+$5,117.52 - $5,242.52 /mo*
 18 months
-$5,056 Base Rent
+$4,860 Base Rent
 Available Now
 #3110
 Floor 31
 1095 sq. ft.
-$5,583.52 - $5,708.52 /mo*
+$5,387.52 - $5,512.52 /mo*
 18 months
-$5,326 Base Rent
+$5,130 Base Rent
 Available Now
 #2510
 Floor 25
 1095 sq. ft.
-$5,433.52 - $5,558.52 /mo*
+$5,437.52 - $5,562.52 /mo*
 18 months
-$5,176 Base Rent
+$5,180 Base Rent
 Available Now
 #2110
 Floor 21
 1095 sq. ft.
-$5,333.52 - $5,458.52 /mo*
+$5,137.52 - $5,262.52 /mo*
 18 months
-$5,076 Base Rent
+$4,880 Base Rent
 Available Now
 #2410
 Floor 24
 1095 sq. ft.
-$5,333.52 - $5,458.52 /mo*
+$5,337.52 - $5,462.52 /mo*
 18 months
-$5,076 Base Rent
+$5,080 Base Rent
 Available Now
 #1510
 Floor 15
 1095 sq. ft.
-$4,923.52 - $5,048.52 /mo*
+$4,927.52 - $5,052.52 /mo*
 18 months
-$4,666 Base Rent
+$4,670 Base Rent
 Available Now
 #2010
 Floor 20
 1095 sq. ft.
-$5,248.52 - $5,373.52 /mo*
+$5,252.52 - $5,377.52 /mo*
 18 months
-$4,991 Base Rent
+$4,995 Base Rent
 Available Jan 05
 #1810
 Floor 18
 1095 sq. ft.
-$5,028.52 - $5,153.52 /mo*
+$5,032.52 - $5,157.52 /mo*
 18 months
-$4,771 Base Rent
+$4,775 Base Rent
 Available Feb 05
 #1610
 Floor 16
 1095 sq. ft.
-$5,108.52 - $5,233.52 /mo*
+$5,112.52 - $5,237.52 /mo*
 18 months
-$4,851 Base Rent
+$4,855 Base Rent
 Available Feb 09
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -4302,8 +4295,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -4362,6 +4353,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -4413,10 +4406,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -4711,8 +4704,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -4771,6 +4762,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -4822,10 +4815,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -5085,13 +5078,6 @@ $5,017.52 - $5,142.52 /mo*
 18 months
 $4,760 Base Rent
 Available Now
-#2208
-Floor 22
-1049 sq. ft.
-$5,052.52 - $5,177.52 /mo*
-18 months
-$4,795 Base Rent
-Available Now
 #1908
 Floor 19
 1049 sq. ft.
@@ -5140,8 +5126,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -5200,6 +5184,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -5251,10 +5237,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -5555,8 +5541,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -5615,6 +5599,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -5666,10 +5652,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -5964,8 +5950,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -6024,6 +6008,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -6075,10 +6061,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -6373,8 +6359,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -6433,6 +6417,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -6484,10 +6470,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -6625,9 +6611,9 @@ C1
 3 bed
 3 bath
 1724 sq. ft.
-$8,176.52 - $9,136.52 /mo*
+$8,411.52 - $9,136.52 /mo*
 18 months
-$7,919 - $8,754 Base Rent
+$8,154 - $8,754 Base Rent
 2D
 3D
 Book a Tour
@@ -6761,13 +6747,6 @@ $8,411.52 - $8,536.52 /mo*
 18 months
 $8,154 Base Rent
 Available Now
-#2715
-Floor 27
-1724 sq. ft.
-$8,176.52 - $8,301.52 /mo*
-18 months
-$7,919 Base Rent
-Available Now
 #3615
 Floor 36
 1724 sq. ft.
@@ -6830,8 +6809,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -6890,6 +6867,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -6941,10 +6920,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -7226,8 +7205,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -7286,6 +7263,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -7337,10 +7316,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -7622,8 +7601,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -7682,6 +7659,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -7733,10 +7712,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -8025,8 +8004,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -8085,6 +8062,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -8136,10 +8115,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -8421,8 +8400,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -8481,6 +8458,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -8532,10 +8511,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back
@@ -8827,8 +8806,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 December 2026
-Thu
-10
 Fri
 11
 Sat
@@ -8887,6 +8864,8 @@ Thu
 7
 Fri
 8
+Sat
+9
 December
 Sun
 Mon
@@ -8938,10 +8917,10 @@ Sat
 8
 9
 Choose a Time
-Thursday, December 10, 2026
-1:00 pm
-2:30 pm
-4:00 pm
+Friday, December 11, 2026
+9:00 am
+10:30 am
+3:00 pm
 Next
 Select Your Tour
 Back

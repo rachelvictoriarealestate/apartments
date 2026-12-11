@@ -46,20 +46,10 @@ Clear
 
 Total Monthly Leasing Price includes base rent, and both mandatory and optional customer-selected charges, but excludes variable, usage-based, annual and one-time charges. Final amounts depend on the completed application, lease term, and move-in date.
 
-21 Homes
+20 Homes
 17 Plans
 Sort by
 Available Date (Soonest)
-911
-B2F
-2 Bed
-2 Bath
-1,400 ft2
-Avail. Now
-$3,983.14
-/mo
-$3,645 Base Rent
-14 Mo.
 1403
 B1R
 2 Bed
@@ -76,9 +66,9 @@ A1D
 1 Bath
 888 ft2
 Avail. Now
-$3,255.14
+$3,234.14
 /mo
-$2,917 Base Rent
+$2,896 Base Rent
 15 Mo.
 1404
 B1R
@@ -105,7 +95,7 @@ B1R
 2 Bed
 2 Bath
 1,374 ft2
-Avail. Dec 09
+Avail. Now
 $3,993.14
 /mo
 $3,655 Base Rent
@@ -126,10 +116,20 @@ A1D
 1 Bath
 888 ft2
 Avail. Dec 14
-$3,125.14
+$3,104.14
 /mo
-$2,787 Base Rent
+$2,766 Base Rent
 15 Mo.
+2308
+B1R
+2 Bed
+2 Bath
+1,374 ft2
+Avail. Dec 21
+$4,223.14
+/mo
+$3,885 Base Rent
+14 Mo.
 1
 2
 3
@@ -496,7 +496,7 @@ Required
 No
 Costs overview footnotes
 
-Date: December 10, 2026
+Date: December 11, 2026
 
 All pricing set forth above is current, but is subject to change at any time prior to submitting your application. You may be required to pay a security deposit and/or a credit risk premium, the amount of which may vary based on your credit and lease/mortgage history (and other criteria), but will not exceed any legal maximum. Some charges may not apply to affordable housing units. Contact us with any questions and/or request a copy of the lease and any applicable addenda before submitting your application.
 

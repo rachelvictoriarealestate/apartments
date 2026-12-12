@@ -199,6 +199,20 @@ January 2nd, 2027
 View details
 , Unit 1106
 
+Unit 2006
+
+2
+
+12 mo
+
+$1,303
+
+$1,250
+
+December 18th, 2026
+View details
+, Unit 2006
+
 Unit 1331
 
 1
@@ -226,7 +240,7 @@ $1,280
 January 12th, 2027
 View details
 , Unit 1429
-Show 12 available
+Show 13 available
 
 A1
 
@@ -237,9 +251,9 @@ A1
 555 sq. ft.
 
 Total from
-$1,368
+$1,428
 
-Base rent from $1,315
+Base rent from $1,375
 
 Unit | Building
 
@@ -250,20 +264,6 @@ Total
 Base Rent
 
 Available
-
-Unit 2101
-
-2
-
-12 mo
-
-$1,368
-
-$1,315
-
-December 12th, 2026
-View details
-, Unit 2101
 
 Unit 1109
 
@@ -302,9 +302,9 @@ A2
 648 sq. ft.
 
 Total from
-$1,473
+$1,498
 
-Base rent from $1,420
+Base rent from $1,445
 
 Unit | Building
 
@@ -315,20 +315,6 @@ Total
 Base Rent
 
 Available
-
-Unit 2107
-
-2
-
-12 mo
-
-$1,473
-
-$1,420
-
-Now
-View details
-, Unit 2107
 
 Unit 1211
 
@@ -399,6 +385,20 @@ $1,500
 January 30th, 2027
 View details
 , Unit 1411
+
+Unit 1304
+
+1
+
+12 mo
+
+$1,760
+
+$1,707
+
+February 16th, 2027
+View details
+, Unit 1304
 Show 6 available
 
 A3
@@ -541,9 +541,9 @@ B2
 977 sq. ft.
 
 Total from
-$1,668
+$1,743
 
-Base rent from $1,615
+Base rent from $1,690
 
 Unit | Building
 
@@ -554,20 +554,6 @@ Total
 Base Rent
 
 Available
-
-Unit 1444
-
-1
-
-12 mo
-
-$1,668
-
-$1,615
-
-Now
-View details
-, Unit 1444
 
 Unit 1433
 
@@ -715,6 +701,15 @@ Similar communities
 
 You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
 
+Lakeshore Pearl
+2223 Waterloo City Ln, Austin, TX 78741
+
+12 month lease from
+$1,262
+
+Base rent from $1,200
+
+Lux Living
 Alexan Rivercrest
 1301 Parker Lane, Austin, TX 78741
 
@@ -724,13 +719,29 @@ $1,556
 Base rent from $1,390
 
 Brand New
-Azul Lakeshore Apartments
-1201 Lady Bird Lane, Austin, TX 78741
+Zoey
+5700 E Riverside Dr., Austin, TX 78741
 
 12 month lease from
-$1,123
+$1,181
 
-Base rent from $1,075
+Base rent from $1,076
+
+Waterloo Flats
+1300 S. Pleasant Valley Rd., Austin, TX 78741
+
+12 month lease from
+$864
+
+Base rent from $850
+
+Oltera in So East
+4404 E Oltorf St, Austin, TX 78741
+
+12 month lease from
+$967
+
+Base rent from $819
 
 Alexan Riverside
 1400 Royal Crest Drive, Austin, TX 78741
@@ -741,38 +752,13 @@ $1,532
 Base rent from $1,411
 
 Move In Specials
-Waterloo Flats
-1300 S. Pleasant Valley Rd., Austin, TX 78741
+Azul Lakeshore Apartments
+1201 Lady Bird Lane, Austin, TX 78741
 
 12 month lease from
-$864
+$1,123
 
-Base rent from $850
-
-Zoey
-5700 E Riverside Dr., Austin, TX 78741
-
-12 month lease from
-$1,181
-
-Base rent from $1,076
-
-Lakeshore Pearl
-2223 Waterloo City Ln, Austin, TX 78741
-
-12 month lease from
-$1,262
-
-Base rent from $1,200
-
-Lux Living
-Oltera in So East
-4404 E Oltorf St, Austin, TX 78741
-
-12 month lease from
-$967
-
-Base rent from $819
+Base rent from $1,075
 
 Urban East
 6400 E Riverside Dr., Austin, TX 78741

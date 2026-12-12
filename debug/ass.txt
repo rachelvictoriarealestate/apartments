@@ -60,10 +60,10 @@ ft2
 Fenced Yard, Ground Floor, Large entry closet
 
 Total monthly price 1
-$2,322
+$2,326
 .50
 /mo
-$2,320 Base rent
+$2,324 Base rent
 Available 03/05/2027
 Virtual Tour
 Get Pricing
@@ -80,10 +80,10 @@ ft2
 Fenced Yard, Ground Floor, Large entry closet
 
 Total monthly price 1
-$2,322
+$2,326
 .50
 /mo
-$2,320 Base rent
+$2,324 Base rent
 Available 01/23/2027
 Virtual Tour
 Get Pricing
@@ -101,10 +101,10 @@ ft2
 Fenced Yard, Ground Floor
 
 Total monthly price 1
-$2,897
+$2,913
 .50
 /mo
-$2,895 Base rent
+$2,911 Base rent
 Available 02/20/2027
 Virtual Tour
 Get Pricing

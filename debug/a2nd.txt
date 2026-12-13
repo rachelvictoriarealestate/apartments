@@ -26,7 +26,7 @@ Pricing
 Move-in
 Floors
 
-1 of 15 units
+1 of 14 units
 
 1Total Monthly Price reflects pricing for the lowest monthly rent offered of an available unit over the next 60 days at the community regardless of the number of bedrooms PLUS all required mandatory monthly fees. Excludes variable or usage-based fees and required charges due at or prior to move-in or at move-out as well as any user-selected optional fees or programs.
 
@@ -48,7 +48,7 @@ UNITS
 7
 0 UNITS
 8
-1 UNIT
+0 UNITS
 9
 2 UNITS
 10
@@ -87,7 +87,7 @@ $2,948
 .49
 /mo
 $2,886 Base rent
-Available 12/12/2026
+Available 12/13/2026
 Virtual Tour
 Get Pricing
 

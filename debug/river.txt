@@ -76,7 +76,7 @@ Floor
 --
 Floor
 14
-2 avail
+1 avail
 Floor
 15
 1 avail
@@ -115,7 +115,7 @@ Floor
 4 avail
 Floor
 27
-2 avail
+3 avail
 Floor
 28
 2 avail
@@ -168,21 +168,6 @@ Floor
 44
 --
 * Total monthly leasing prices include base rent, all mandatory monthly fees and any user-selected optional fees. Excludes variable or usage-based fees and required charges due at or prior to move-in or at move-out.
-
-A2
-
-View unit
-#1409
-Available Now
-
-1 bed
-1 bath
-767 sq. ft.
-
-Floorplan layout: A2
-
-$3,541.52 - $3,666.52 /mo*
-18 months$3,284 Base Rent
 
 S3
 
@@ -304,7 +289,7 @@ Utility - Vacant Cost Recovery
 	Usage-Based (Utilities)	Per Occurrence	Per Occurrence	Situational
 Utility - Vacant Processing Fee 
 	$50.00	Per Occurrence	Per Occurrence	Situational
-Date of Issuance: 12/12/2026
+Date of Issuance: 12/13/2026
 All fees paid to property unless indicated by ⮂ symbol. Unless a fee is explicitly identified as refundable, all fees are non-refundable. Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
 Price varies based on floor plan type/size. ↩
 Price varies based on floor plan type/size, Fee does not apply to affordable units. ↩
@@ -593,6 +578,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -988,6 +975,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -1403,6 +1392,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -1798,6 +1789,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -2242,6 +2235,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -2645,6 +2640,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -3048,6 +3045,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -3463,6 +3462,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -3893,6 +3894,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -4346,6 +4349,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -4755,6 +4760,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -5177,6 +5184,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -5371,10 +5380,10 @@ B1
 2 bed
 2 bath
 1169 sq. ft.
-Only 1 left!
-$5,440.52 - $5,565.52 /mo*
+Only 2 left!
+$5,340.52 - $5,565.52 /mo*
 18 months
-$5,183 Base Rent
+$5,083 - $5,183 Base Rent
 2D
 3D
 Book a Tour
@@ -5480,6 +5489,13 @@ $5,440.52 - $5,565.52 /mo*
 18 months
 $5,183 Base Rent
 Available Now
+#2702
+Floor 27
+1169 sq. ft.
+$5,340.52 - $5,465.52 /mo*
+18 months
+$5,083 Base Rent
+Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
 Write your
@@ -5572,6 +5588,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -5967,6 +5985,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -6382,6 +6402,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -6791,6 +6813,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -7200,6 +7224,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -7650,6 +7676,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -8046,6 +8074,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -8442,6 +8472,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -8845,6 +8877,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -9241,6 +9275,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon
@@ -9647,6 +9683,8 @@ Sun
 10
 Mon
 11
+Tue
+12
 December
 Sun
 Mon

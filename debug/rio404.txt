@@ -29,7 +29,7 @@ Floor
 2 avail
 Floor
 4
-2 avail
+1 avail
 *Total Monthly Price includes base rent, all mandatory monthly fees and any user-selected optional fees. Excludes variable or usage-based fees and required charges due at or prior to move-in or at move-out.
 
 Magnolia
@@ -151,7 +151,7 @@ Utility - Recovery Fee
 	$50.00	Per Occurrence	Situational
 Violation of Animal Policies
 	$100 initial charge + $10/per day	Per Occurrence	Situational
-Date of Issuance: 12/13/2026
+Date of Issuance: 12/14/2026
  Download PDF
 
 The lifestyle you've been waiting for.
@@ -230,22 +230,14 @@ Austin
 1 bed
 1 bath
 824 sq. ft.
-Only 2 left!
-$2,671 - $2,721 /mo*
-15 months
-$2,545 - $2,595 Base Rent
+Only 1 left!
+$2,721 /mo*
+14 months
+$2,595 Base Rent
 2D
 3D
 Book a Tour
 Check Availability
-#405
-Building 1
-Floor 4
-824 sq. ft.
-$2,671 /mo*
-15 months
-$2,545 Base Rent
-Available Now
 #305
 Building 1
 Floor 3

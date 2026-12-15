@@ -106,7 +106,7 @@ Details
 2 Beds
 2 Baths
 966 Sq. Ft.
-Available Dec. 13, 2026
+Available Dec. 15, 2026
 2nd Floor
 Amenities
 Washer and Dryer
@@ -123,7 +123,7 @@ Details
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 13, 2026
+Available Dec. 15, 2026
 2nd Floor
 Amenities
 Washer and Dryer
@@ -140,7 +140,7 @@ Details
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 13, 2026
+Available Dec. 15, 2026
 1st Floor
 Amenities
 Pool View
@@ -149,26 +149,7 @@ Phase 2 1B
 Show more
 Apply Now
 Rent Calc
-Unit #1067
-Special Offer
-Monthly price from
-$2,335
-including fees
-Details
-2 Beds
-2 Baths
-1,146 Sq. Ft.
-Available Dec. 13, 2026
-1st Floor
-Amenities
-Double Vanity
-Extra Large Balcony
-Built-in Bookshelves
-Show more
-Apply Now
-Rent Calc
 Unit #3048
-Special Offer
 Monthly price from
 $1,950
 including fees
@@ -176,12 +157,29 @@ Details
 2 Beds
 2 Baths
 986 Sq. Ft.
-Available Dec. 13, 2026
+Available Dec. 15, 2026
 3rd Floor
 Amenities
 Medium Balcony
 Built-in Bookshelves
 Courtyard View
+Show more
+Apply Now
+Rent Calc
+Unit #1067
+Monthly price from
+$2,335
+including fees
+Details
+2 Beds
+2 Baths
+1,146 Sq. Ft.
+Available Dec. 15, 2026
+1st Floor
+Amenities
+Double Vanity
+Extra Large Balcony
+Built-in Bookshelves
 Show more
 Apply Now
 Rent Calc
@@ -193,7 +191,7 @@ Details
 2 Beds
 2 Baths
 1,190 Sq. Ft.
-Available Dec. 13, 2026
+Available Dec. 15, 2026
 2nd Floor
 Amenities
 City View
@@ -211,30 +209,12 @@ Details
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 13, 2026
+Available Dec. 15, 2026
 1st Floor
 Amenities
 Washer and Dryer
 Medium Balcony
 Walk-in Level
-Show more
-Apply Now
-Rent Calc
-Unit #1055
-Special Offer
-Monthly price from
-$1,990
-including fees
-Details
-2 Beds
-2 Baths
-986 Sq. Ft.
-Available Dec. 13, 2026
-1st Floor
-Amenities
-Large Balcony
-Built-in Bookshelves
-Concrete Flooring
 Show more
 Apply Now
 Rent Calc
@@ -247,7 +227,7 @@ Details
 2 Beds
 2 Baths
 986 Sq. Ft.
-Available Dec. 13, 2026
+Available Dec. 15, 2026
 4th Floor
 Amenities
 Medium Balcony
@@ -265,7 +245,7 @@ Details
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 13, 2026
+Available Dec. 15, 2026
 1st Floor
 Amenities
 Washer and Dryer
@@ -274,25 +254,7 @@ Smart Home Technology
 Show more
 Apply Now
 Rent Calc
-Unit #560
-Monthly price from
-$1,520
-including fees
-Details
-1 Bed
-1 Bath
-601 Sq. Ft.
-Available Dec. 13, 2026
-4th Floor
-Amenities
-Pool View
-Washer and Dryer
-Phase 2 1B
-Show more
-Apply Now
-Rent Calc
 Unit #373
-Special Offer
 Monthly price from
 $1,560
 including fees
@@ -300,7 +262,7 @@ Details
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 13, 2026
+Available Dec. 15, 2026
 2nd Floor
 Amenities
 Pool View
@@ -317,7 +279,7 @@ Details
 1 Bed
 1 Bath
 593 Sq. Ft.
-Available Dec. 13, 2026
+Available Dec. 15, 2026
 1st Floor
 Amenities
 Smart Home Technology
@@ -327,6 +289,7 @@ Show more
 Apply Now
 Rent Calc
 Unit #4016
+Special Offer
 Monthly price from
 $1,630
 including fees
@@ -334,7 +297,7 @@ Details
 1 Bed
 1 Bath
 713 Sq. Ft.
-Available Dec. 13, 2026
+Available Dec. 15, 2026
 4th Floor
 Amenities
 Large Balcony
@@ -360,21 +323,20 @@ Phase 2 1B
 Show more
 Apply Now
 Rent Calc
-Unit #229
-Special Offer
+Unit #1055
 Monthly price from
-$2,080
+$1,990
 including fees
 Details
 2 Beds
 2 Baths
-997 Sq. Ft.
+986 Sq. Ft.
 Available Dec. 21, 2026
 1st Floor
 Amenities
-Pool View
-Washer and Dryer
 Large Balcony
+Built-in Bookshelves
+Concrete Flooring
 Show more
 Apply Now
 Rent Calc
@@ -395,9 +357,26 @@ Phase 2 1B
 Show more
 Apply Now
 Rent Calc
+Unit #229
+Monthly price from
+$2,080
+including fees
+Details
+2 Beds
+2 Baths
+997 Sq. Ft.
+Available Dec. 21, 2026
+1st Floor
+Amenities
+Pool View
+Washer and Dryer
+Large Balcony
+Show more
+Apply Now
+Rent Calc
 Unit #306
 Monthly price from
-$1,680
+$1,690
 including fees
 Details
 1 Bed
@@ -409,23 +388,6 @@ Amenities
 Washer and Dryer
 Medium Balcony
 Phase 2 1B
-Show more
-Apply Now
-Rent Calc
-Unit #458
-Monthly price from
-$1,655
-including fees
-Details
-1 Bed
-1 Bath
-701 Sq. Ft.
-Available Dec. 22, 2026
-3rd Floor
-Amenities
-Courtyard View
-Washer and Dryer
-Medium Balcony
 Show more
 Apply Now
 Rent Calc
@@ -448,7 +410,7 @@ Apply Now
 Rent Calc
 Unit #321
 Monthly price from
-$1,540
+$1,550
 including fees
 Details
 1 Bed
@@ -483,7 +445,7 @@ Apply Now
 Rent Calc
 Unit #359
 Monthly price from
-$1,515
+$1,525
 including fees
 Details
 1 Bed
@@ -568,7 +530,7 @@ Apply Now
 Rent Calc
 Unit #532
 Monthly price from
-$1,600
+$1,610
 including fees
 Details
 1 Bed
@@ -583,26 +545,9 @@ Phase 2 1B
 Show more
 Apply Now
 Rent Calc
-Unit #315
-Monthly price from
-$1,750
-including fees
-Details
-1 Bed
-1 Bath
-711 Sq. Ft.
-Available Jan. 16, 2027
-2nd Floor
-Amenities
-Washer and Dryer
-Medium Balcony
-Phase 2 1B
-Show more
-Apply Now
-Rent Calc
 Unit #260
 Monthly price from
-$1,485
+$1,495
 including fees
 Details
 1 Bed
@@ -613,6 +558,23 @@ Available Jan. 19, 2027
 Amenities
 Washer and Dryer
 Phase 2 1B
+Smart Home Technology
+Show more
+Apply Now
+Rent Calc
+Unit #465
+Monthly price from
+$2,275
+including fees
+Details
+2 Beds
+2 Baths
+1,094 Sq. Ft.
+Available Jan. 20, 2027
+3rd Floor
+Amenities
+Washer and Dryer
+Phase 2 2B
 Smart Home Technology
 Show more
 Apply Now
@@ -631,23 +593,6 @@ Amenities
 Double Vanity
 Large Balcony
 Built-in Bookshelves
-Show more
-Apply Now
-Rent Calc
-Unit #465
-Monthly price from
-$2,275
-including fees
-Details
-2 Beds
-2 Baths
-1,094 Sq. Ft.
-Available Jan. 20, 2027
-3rd Floor
-Amenities
-Washer and Dryer
-Phase 2 2B
-Smart Home Technology
 Show more
 Apply Now
 Rent Calc
@@ -670,7 +615,7 @@ Apply Now
 Rent Calc
 Unit #3010
 Monthly price from
-$1,645
+$1,650
 including fees
 Details
 1 Bed
@@ -687,7 +632,7 @@ Apply Now
 Rent Calc
 Unit #1056
 Monthly price from
-$1,430
+$1,435
 including fees
 Details
 1 Bed
@@ -699,6 +644,22 @@ Amenities
 Large Balcony
 Concrete Flooring
 Smart Home Technology
+Apply Now
+Rent Calc
+Unit #2007
+Monthly price from
+$1,640
+including fees
+Details
+1 Bed
+1 Bath
+713 Sq. Ft.
+Available Feb. 7, 2027
+Amenities
+Large Balcony
+Pool View
+RENW Washer and Dryer
+Show more
 Apply Now
 Rent Calc
 Unit #1046
@@ -718,25 +679,9 @@ Built-in Bookshelves
 Show more
 Apply Now
 Rent Calc
-Unit #2007
-Monthly price from
-$1,635
-including fees
-Details
-1 Bed
-1 Bath
-713 Sq. Ft.
-Available Feb. 7, 2027
-Amenities
-Large Balcony
-Pool View
-RENW Washer and Dryer
-Show more
-Apply Now
-Rent Calc
 Unit #3008
 Monthly price from
-$1,790
+$1,795
 including fees
 Details
 1 Bed
@@ -753,7 +698,7 @@ Apply Now
 Rent Calc
 Unit #3016
 Monthly price from
-$1,625
+$1,630
 including fees
 Details
 1 Bed
@@ -765,6 +710,40 @@ Amenities
 Large Balcony
 RENW Washer and Dryer
 Smart Home Technology
+Apply Now
+Rent Calc
+Unit #519
+Monthly price from
+$1,790
+including fees
+Details
+1 Bed
+1 Bath
+711 Sq. Ft.
+Available Feb. 15, 2027
+4th Floor
+Amenities
+City View
+Washer and Dryer
+Medium Balcony
+Show more
+Apply Now
+Rent Calc
+Unit #503
+Monthly price from
+$1,685
+including fees
+Details
+1 Bed
+1 Bath
+667 Sq. Ft.
+Available Feb. 17, 2027
+4th Floor
+Amenities
+Washer and Dryer
+Medium Balcony
+Phase 2 1B
+Show more
 Apply Now
 Rent Calc
 Unit #2067
@@ -786,7 +765,7 @@ Apply Now
 Rent Calc
 Unit #430
 Monthly price from
-$1,590
+$1,595
 including fees
 Details
 1 Bed
@@ -803,7 +782,7 @@ Apply Now
 Rent Calc
 Unit #211
 Monthly price from
-$1,760
+$1,765
 including fees
 Details
 1 Bed
@@ -820,7 +799,7 @@ Apply Now
 Rent Calc
 Unit #1070
 Monthly price from
-$1,690
+$1,695
 including fees
 Details
 1 Bed
@@ -854,7 +833,7 @@ Apply Now
 Rent Calc
 Unit #323
 Monthly price from
-$1,445
+$1,450
 including fees
 Details
 1 Bed
@@ -871,7 +850,7 @@ Apply Now
 Rent Calc
 Unit #1064
 Monthly price from
-$1,665
+$1,670
 including fees
 Details
 Studio
@@ -974,7 +953,7 @@ BARTON HILLS | ZILKER PARK | ROLLINGWOOD
 MAA Barton Creek
 
 Monthly price from
-$1,903 - $5,853 including fees
+$1,928 - $5,853 including fees
 1–3 bd
 2001 S. Mopac Expressway, Austin, TX 78746
 Quick View
@@ -998,7 +977,7 @@ UNIVERSITY HILLS
 MAA East Austin
 
 Monthly price from
-$841 - $2,671 including fees
+$846 - $2,671 including fees
 Studio–2 bd
 6600 Ed Bluestein, Austin, TX 78723
 Quick View

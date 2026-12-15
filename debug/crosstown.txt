@@ -157,20 +157,6 @@ Now
 View details
 , Unit 2309
 
-Unit 2105
-
-2
-
-12 mo
-
-$1,203
-
-$1,150
-
-Now
-View details
-, Unit 2105
-
 Unit 1138
 
 1
@@ -184,34 +170,6 @@ $1,195
 January 7th, 2027
 View details
 , Unit 1138
-
-Unit 1106
-
-1
-
-12 mo
-
-$1,303
-
-$1,250
-
-January 2nd, 2027
-View details
-, Unit 1106
-
-Unit 2006
-
-2
-
-12 mo
-
-$1,303
-
-$1,250
-
-December 18th, 2026
-View details
-, Unit 2006
 
 Unit 1331
 
@@ -240,7 +198,7 @@ $1,280
 January 12th, 2027
 View details
 , Unit 1429
-Show 13 available
+Show 10 available
 
 A1
 
@@ -447,9 +405,9 @@ B1
 768 sq. ft.
 
 Total from
-$1,593
+$1,563
 
-Base rent from $1,540
+Base rent from $1,510
 
 Unit | Building
 
@@ -460,6 +418,20 @@ Total
 Base Rent
 
 Available
+
+Unit 1237
+
+1
+
+12 mo
+
+$1,563
+
+$1,510
+
+Now
+View details
+, Unit 1237
 
 Unit 1337
 
@@ -474,20 +446,6 @@ $1,540
 Now
 View details
 , Unit 1337
-
-Unit 2002
-
-2
-
-12 mo
-
-$1,743
-
-$1,690
-
-December 18th, 2026
-View details
-, Unit 2002
 
 Unit 1113
 
@@ -572,7 +530,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-Closed
+9:00am - 6:00pm
 
 Costs and pricing
 
@@ -695,79 +653,6 @@ Submit
 
 By clicking "Submit," you consent to receive email communications from Greystar solely in connection with your inquiry and the specific property you have expressed interest in. You confirm that the contact information provided is your own. Your information will be processed in accordance with our Global Privacy Policy. You may unsubscribe from these communications at any time by clicking the unsubscribe link or replying "unsubscribe" to any message.
 
-Similar communities
-
-Similar communities
-
-You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
-
-Waterloo Flats
-1300 S. Pleasant Valley Rd., Austin, TX 78741
-
-12 month lease from
-$864
-
-Base rent from $850
-
-Alexan Rivercrest
-1301 Parker Lane, Austin, TX 78741
-
-12 month lease from
-$1,556
-
-Base rent from $1,390
-
-Brand New
-Alexan Riverside
-1400 Royal Crest Drive, Austin, TX 78741
-
-12 month lease from
-$1,532
-
-Base rent from $1,411
-
-Move In Specials
-Oltera in So East
-4404 E Oltorf St, Austin, TX 78741
-
-12 month lease from
-$967
-
-Base rent from $819
-
-Lakeshore Pearl
-2223 Waterloo City Ln, Austin, TX 78741
-
-12 month lease from
-$1,262
-
-Base rent from $1,200
-
-Lux Living
-Azul Lakeshore Apartments
-1201 Lady Bird Lane, Austin, TX 78741
-
-12 month lease from
-$1,123
-
-Base rent from $1,075
-
-Zoey
-5700 E Riverside Dr., Austin, TX 78741
-
-12 month lease from
-$1,181
-
-Base rent from $1,076
-
-Urban East
-6400 E Riverside Dr., Austin, TX 78741
-
-Contact the community for more information on price and availability
-
-Move In Specials
-1 of 7
-Search Greystar Communities
 Find a rental
 Search for homes
 Homes to rent

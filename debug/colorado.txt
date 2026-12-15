@@ -184,7 +184,7 @@ Available now
 STARTING FROM
 $2,525
 /month
-1 unit
+Only 1 unit left
 View Floor Plan
 A1
 1 Bed
@@ -813,6 +813,16 @@ Open Floor Plan Unit Virtual Tour
 Schedule A Tour
 Apply Now
 VIEW UNIT TOUR
+A7
+1 Bed
+1 Bath
+1,009 Sq. Ft.
+Move-in Feb 3, 2027
+STARTING FROM
+$4,775
+/month
+1 unit
+View Floor Plan
 A4
 1 Bed
 1 Bath
@@ -832,16 +842,6 @@ STARTING FROM
 $4,130
 /month
 Join Waitlist
-A7
-1 Bed
-1 Bath
-1,009 Sq. Ft.
-Move-in Feb 3, 2027
-STARTING FROM
-$4,775
-/month
-1 unit
-View Floor Plan
 More Floor Plans
 
 A NEW STANDARD OF ELEGANCE
@@ -1086,15 +1086,21 @@ STARTING FROM
 $5,145
 /month
 View Unit
+2721
+Move-in Feb 26, 2027
+STARTING FROM
+$5,395
+/month
+View Unit
 2921
 Move-in Jan 26, 2027
 STARTING FROM
 $5,425
 /month
 View Unit
-2 Units Available
-1–2 of 2
-2 Available from Dec 26, 2026
+3 Units Available
+1–2 of 3
+3 Available from Dec 26, 2026
 Units
 MOVE-IN DATE
 SORT BY
@@ -1103,8 +1109,8 @@ Default Order
 Price: Low To High
 Price: High To Low
 Available: Soonest
-2 Units Available
-2 Available from Dec 26, 2026
+3 Units Available
+3 Available from Dec 26, 2026
 UNIT
 2121
 STARTING FROM
@@ -1112,6 +1118,26 @@ $5,145
 /month
 AVAILABILITY
 Dec 26, 2026
+BEDS
+2
+BATHS
+2
+SIZE
+1,255 Sq. Ft.
+Open Floor Plan Unit Special
+Open Property Apartment Map
+Open Floor Plan Unit Video
+Open Floor Plan Unit Virtual Tour
+Schedule A Tour
+Apply Now
+VIEW UNIT TOUR
+UNIT
+2721
+STARTING FROM
+$5,395
+/month
+AVAILABILITY
+Feb 26, 2027
 BEDS
 2
 BATHS
@@ -1315,13 +1341,13 @@ STARTING FROM
 $15,815
 /month
 Join Waitlist
-B6
+B7
 2 Beds
-2.5 Baths
-1,515 Sq. Ft.
+2 Baths
+1,607 Sq. Ft.
 Available now
 STARTING FROM
-$6,435
+$7,830
 /month
 Only 1 unit left
 View Floor Plan

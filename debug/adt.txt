@@ -26,7 +26,7 @@ Pricing
 Move-in
 Floors
 
-2 of 4 units
+2 of 5 units
 
 1Total Monthly Price reflects pricing for the lowest monthly rent offered of an available unit over the next 60 days at the community regardless of the number of bedrooms PLUS all required mandatory monthly fees. Excludes variable or usage-based fees and required charges due at or prior to move-in or at move-out as well as any user-selected optional fees or programs.
 
@@ -46,7 +46,7 @@ P1
 4
 0 UNITS
 5
-0 UNITS
+1 UNIT
 6
 1 UNIT
 7
@@ -65,10 +65,10 @@ ft2
 District view, Front load full-size washer/dryer incl, Large balcony
 
 Total monthly price 1
-$2,748
+$2,764
 .50
 /mo
-$2,746 Base rent
+$2,762 Base rent
 Available 12/24/2026
 Virtual Tour
 Get Pricing
@@ -85,10 +85,10 @@ ft2
 Extra large patio, Front load full-size washer/dryer incl, Northern exposure, Skyline view, Larger living area
 
 Total monthly price 1
-$2,823
+$2,839
 .50
 /mo
-$2,821 Base rent
+$2,837 Base rent
 Available 01/06/2027
 Virtual Tour
 Get Pricing
@@ -133,6 +133,8 @@ Water/Sewer Average 
 
 Prices may vary by unit and are subject to change. 2 pet maximum per household.
 
+Deposit shown is the standard amount. An additional deposit may be required based on screening results, subject to applicable legal limits.
+
 Monthly utility billing methodology will be outlined in lease agreement. Any additional questions regarding billing please contact our onsite leasing team.
 
 Renter's Insurance is required for all leaseholders and must have a minimum liability coverage of $300,000.
@@ -162,7 +164,7 @@ Accessibility
 Website Terms & Conditions
 Leasing Promotion Terms & Conditions
 Privacy Policy
-Do Not Sell or Share My Personal Information
+Cookie Settings
 
 1 & 2 Bedroom Floor Plans in Downtown Austin, TX | AMLI Downtown
 

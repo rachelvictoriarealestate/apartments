@@ -14,7 +14,7 @@ FILTER APARTMENTS
  
 Bedrooms
 1 BEDROOM (STARTING AT $1,595) 
-2 BEDROOMS (STARTING AT $1,677) 
+2 BEDROOMS (STARTING AT $1,679) 
 Move-in Date
 Monthly Rent
 Bathrooms
@@ -25,7 +25,7 @@ Virtual Community Tour
  
 8 AVAILABLE FLOOR PLANS
 
-Pricing updated: 12/15/2026 9:30 PM CT
+Pricing updated: 12/16/2026 1:31 PM CT
 
 LIST VIEW
 Sort By: 
@@ -35,7 +35,7 @@ Square Footage
 Most Viewed
 Capital
 2 Bed  |   2 Bath  |   1048 Sq. Ft.
-47 recent views
+54 recent views
  
 DETAILS
 Rent starting at: $1,866
@@ -43,7 +43,7 @@ Available Date: Now
 VIEW AVAILABLE APARTMENTS (2)
 Mesquite
 1 Bed  |   1 Bath  |   738 Sq. Ft.
-42 recent views
+39 recent views
  
 DETAILS
 Rent starting at: $1,595
@@ -51,7 +51,7 @@ Available Date: 12/25/2026
 VIEW AVAILABLE APARTMENTS (2)
 Greenbelt
 2 Bed  |   2 Bath  |   1036 Sq. Ft.
-26 recent views
+29 recent views
  
 DETAILS
 Rent starting at: $1,959
@@ -59,15 +59,15 @@ Available Date: 12/30/2026
 VIEW AVAILABLE APARTMENTS (2)
 Senator
 2 Bed  |   2 Bath  |   953 Sq. Ft.
-30 recent views
+31 recent views
  
 DETAILS
-Rent starting at: $1,677
+Rent starting at: $1,679
 Available Date: 1/16/2027
 VIEW AVAILABLE APARTMENTS (2)
 Governor
 1 Bed  |   1.5 Bath  |   800 Sq. Ft.
-24 recent views
+25 recent views
  
 DETAILS
 Rent starting at: $1,718

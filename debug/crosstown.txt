@@ -45,9 +45,9 @@ Studio
 418 sq. ft.
 
 Total from
-$1,008
+$948
 
-Base rent from $955
+Base rent from $895
 
 Unit | Building
 
@@ -58,6 +58,20 @@ Total
 Base Rent
 
 Available
+
+Unit 1138
+
+1
+
+12 mo
+
+$948
+
+$895
+
+January 7th, 2027
+View details
+, Unit 1138
 
 Unit 2206
 
@@ -86,6 +100,20 @@ $995
 Now
 View details
 , Unit 1127
+
+Unit 1442
+
+1
+
+12 mo
+
+$1,048
+
+$995
+
+Now
+View details
+, Unit 1442
 
 Unit 1230
 
@@ -129,20 +157,6 @@ Now
 View details
 , Unit 2209
 
-Unit 1442
-
-1
-
-12 mo
-
-$1,108
-
-$1,055
-
-Now
-View details
-, Unit 1442
-
 Unit 2309
 
 2
@@ -157,29 +171,15 @@ Now
 View details
 , Unit 2309
 
-Unit 1138
-
-1
-
-12 mo
-
-$1,248
-
-$1,195
-
-January 7th, 2027
-View details
-, Unit 1138
-
 Unit 1331
 
 1
 
 12 mo
 
-$1,333
+$1,178
 
-$1,280
+$1,125
 
 Now
 View details
@@ -191,9 +191,9 @@ Unit 1429
 
 12 mo
 
-$1,333
+$1,178
 
-$1,280
+$1,125
 
 January 12th, 2027
 View details
@@ -209,9 +209,9 @@ A1
 555 sq. ft.
 
 Total from
-$1,428
+$1,278
 
-Base rent from $1,375
+Base rent from $1,225
 
 Unit | Building
 
@@ -222,6 +222,34 @@ Total
 Base Rent
 
 Available
+
+Unit 1019
+
+1
+
+12 mo
+
+$1,278
+
+$1,225
+
+January 23rd, 2027
+View details
+, Unit 1019
+
+Unit 1235
+
+1
+
+12 mo
+
+$1,308
+
+$1,255
+
+Now
+View details
+, Unit 1235
 
 Unit 1109
 
@@ -237,20 +265,6 @@ February 13th, 2027
 View details
 , Unit 1109
 
-Unit 1019
-
-1
-
-12 mo
-
-$1,458
-
-$1,405
-
-January 23rd, 2027
-View details
-, Unit 1019
-
 A2
 
 1 bed
@@ -260,9 +274,9 @@ A2
 648 sq. ft.
 
 Total from
-$1,498
+$1,398
 
-Base rent from $1,445
+Base rent from $1,345
 
 Unit | Building
 
@@ -280,27 +294,13 @@ Unit 1211
 
 12 mo
 
-$1,498
+$1,398
 
-$1,445
+$1,345
 
 February 9th, 2027
 View details
 , Unit 1211
-
-Unit 2207
-
-2
-
-12 mo
-
-$1,523
-
-$1,470
-
-December 26th, 2026
-View details
-, Unit 2207
 
 Unit 1215
 
@@ -308,9 +308,9 @@ Unit 1215
 
 12 mo
 
-$1,528
+$1,428
 
-$1,475
+$1,375
 
 January 16th, 2027
 View details
@@ -322,9 +322,9 @@ Unit 1015
 
 12 mo
 
-$1,528
+$1,428
 
-$1,475
+$1,375
 
 January 26th, 2027
 View details
@@ -336,9 +336,9 @@ Unit 1411
 
 12 mo
 
-$1,553
+$1,453
 
-$1,500
+$1,400
 
 January 30th, 2027
 View details
@@ -357,7 +357,7 @@ $1,707
 February 16th, 2027
 View details
 , Unit 1304
-Show 6 available
+Show 5 available
 
 A3
 
@@ -368,9 +368,9 @@ A3
 665 sq. ft.
 
 Total from
-$1,553
+$1,423
 
-Base rent from $1,500
+Base rent from $1,370
 
 Unit | Building
 
@@ -388,9 +388,9 @@ Unit 1101
 
 12 mo
 
-$1,553
+$1,423
 
-$1,500
+$1,370
 
 January 9th, 2027
 View details
@@ -405,9 +405,9 @@ B1
 768 sq. ft.
 
 Total from
-$1,563
+$1,548
 
-Base rent from $1,510
+Base rent from $1,495
 
 Unit | Building
 
@@ -419,29 +419,15 @@ Base Rent
 
 Available
 
-Unit 1237
-
-1
-
-12 mo
-
-$1,563
-
-$1,510
-
-Now
-View details
-, Unit 1237
-
 Unit 1337
 
 1
 
 12 mo
 
-$1,593
+$1,548
 
-$1,540
+$1,495
 
 Now
 View details
@@ -453,9 +439,9 @@ Unit 1113
 
 12 mo
 
-$1,793
+$1,593
 
-$1,740
+$1,540
 
 Now
 View details
@@ -467,13 +453,41 @@ Unit 1323
 
 12 mo
 
-$1,833
+$1,648
 
-$1,780
+$1,595
 
 January 8th, 2027
 View details
 , Unit 1323
+
+Unit 1219
+
+1
+
+12 mo
+
+$1,773
+
+$1,720
+
+February 2nd, 2027
+View details
+, Unit 1219
+
+Unit 2202
+
+2
+
+12 mo
+
+$1,828
+
+$1,775
+
+January 8th, 2027
+View details
+, Unit 2202
 
 Unit 2230
 
@@ -488,7 +502,7 @@ $1,795
 January 22nd, 2027
 View details
 , Unit 2230
-Show 5 available
+Show 6 available
 
 B2
 
@@ -653,6 +667,79 @@ Submit
 
 By clicking "Submit," you consent to receive email communications from Greystar solely in connection with your inquiry and the specific property you have expressed interest in. You confirm that the contact information provided is your own. Your information will be processed in accordance with our Global Privacy Policy. You may unsubscribe from these communications at any time by clicking the unsubscribe link or replying "unsubscribe" to any message.
 
+Similar communities
+
+Similar communities
+
+You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
+
+Alexan Rivercrest
+1301 Parker Lane, Austin, TX 78741
+
+12 month lease from
+$1,556
+
+Base rent from $1,390
+
+Brand New
+Alexan Riverside
+1400 Royal Crest Drive, Austin, TX 78741
+
+12 month lease from
+$1,532
+
+Base rent from $1,411
+
+Move In Specials
+Lakeshore Pearl
+2223 Waterloo City Ln, Austin, TX 78741
+
+12 month lease from
+$1,262
+
+Base rent from $1,200
+
+Lux Living
+Azul Lakeshore Apartments
+1201 Lady Bird Lane, Austin, TX 78741
+
+12 month lease from
+$1,073
+
+Base rent from $1,025
+
+Oltera in So East
+4404 E Oltorf St, Austin, TX 78741
+
+12 month lease from
+$992
+
+Base rent from $844
+
+Zoey
+5700 E Riverside Dr., Austin, TX 78741
+
+12 month lease from
+$1,181
+
+Base rent from $1,076
+
+Waterloo Flats
+1300 S. Pleasant Valley Rd., Austin, TX 78741
+
+12 month lease from
+$864
+
+Base rent from $850
+
+Urban East
+6400 E Riverside Dr., Austin, TX 78741
+
+Contact the community for more information on price and availability
+
+Move In Specials
+1 of 7
+Search Greystar Communities
 Find a rental
 Search for homes
 Homes to rent

@@ -1,4 +1,4 @@
-=== LIST https://www.corazonatxapartments.com/apartments/tx/austin/floor-plans?xdtid=edccf65f-416f-4a3a-96b8-cb746e476d7f#/
+=== LIST https://www.corazonatxapartments.com/apartments/tx/austin/floor-plans?xdtid=c85dbc61-df1e-4d58-8d0b-8185aaa4d7da#/
 ___
 MENU
 RESIDENT PORTAL
@@ -49,16 +49,16 @@ Studio
 523 Sq.Ft
 
 Total Rent + Mandatory Fees
-$1,521
+$1,466
 
 Base Rent
-$1,395
+$1,315
 
 All prices are based on 12 month lease term
 
 Estimated price does not include non-optional fees.
 
-VIEW 1 APARTMENT
+VIEW 2 APARTMENTS
 
 E1
 
@@ -121,10 +121,10 @@ A4
 765 Sq.Ft
 
 Total Rent + Mandatory Fees
-$2,955
+$2,866
 
 Base Rent
-$2,781
+$2,692
 
 All prices are based on 12 month lease term
 
@@ -139,10 +139,10 @@ A3
 845 Sq.Ft
 
 Total Rent + Mandatory Fees
-$2,300
+$2,235
 
 Base Rent
-$2,126
+$2,061
 
 All prices are based on 12 month lease term
 
@@ -157,10 +157,10 @@ A6
 879 Sq.Ft
 
 Total Rent + Mandatory Fees
-$3,318
+$3,229
 
 Base Rent
-$3,144
+$3,055
 
 All prices are based on 12 month lease term
 
@@ -176,7 +176,7 @@ A1 Affordable
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 E2 Affordable
 
@@ -186,7 +186,7 @@ Studio
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 E2
 
@@ -196,7 +196,7 @@ Studio
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 E3 Affordable
 
@@ -206,7 +206,7 @@ Studio
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 E3
 
@@ -216,7 +216,7 @@ Studio
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 A1
 
@@ -226,7 +226,7 @@ A1
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 B3 Affordable
 
@@ -236,7 +236,7 @@ B3 Affordable
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 A2 Affordable
 
@@ -246,7 +246,7 @@ A2 Affordable
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 A4 Affordable
 
@@ -256,7 +256,7 @@ A4 Affordable
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 A5 Affordable
 
@@ -266,7 +266,7 @@ A5 Affordable
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 A6 Affordable
 
@@ -276,7 +276,7 @@ A6 Affordable
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 B1 Affordable
 
@@ -286,7 +286,7 @@ B1 Affordable
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 B1
 
@@ -296,7 +296,7 @@ B1
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 A7
 
@@ -306,7 +306,7 @@ A7
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 B4 Affordable
 
@@ -316,7 +316,7 @@ B4 Affordable
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 B4
 
@@ -326,7 +326,7 @@ B4
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 B2 Affordable
 
@@ -336,7 +336,7 @@ B2 Affordable
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 B2
 
@@ -346,7 +346,7 @@ B2
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 B5 Affordable
 
@@ -356,7 +356,7 @@ B5 Affordable
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 B5
 
@@ -366,7 +366,7 @@ B5
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 B6 Affordable
 
@@ -376,7 +376,7 @@ B6 Affordable
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 
 B6
 
@@ -386,7 +386,7 @@ B6
 
 All prices are based on varying lease terms
 
-Please Call 737-394-5918
+Please Call 737-406-2425
 Collapse Floor Plans
 
 Floorplans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Base rent is based on monthly frequency. Additional fees may apply, such as but not limited to package delivery, trash, water, amenities, etc. Deposits vary. Please see a representative for details.
@@ -415,7 +415,7 @@ CORAZON
 
 1000 East 5th Street Austin, TX 78702
 
-737-394-5918
+737-406-2425
 
 Email Us
 

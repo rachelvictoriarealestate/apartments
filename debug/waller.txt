@@ -563,7 +563,7 @@ $2,620
 
 $2,415
 
-Now
+December 21st, 2026
 View details
 , Unit 2910
 Show 12 available
@@ -764,20 +764,6 @@ February 22nd, 2027
 View details
 , Unit 812
 
-Unit 2012
-
-1
-
-13 mo
-
-$2,805
-
-$2,600
-
-Now
-View details
-, Unit 2012
-
 Unit 2312
 
 1
@@ -791,7 +777,6 @@ $2,630
 Now
 View details
 , Unit 2312
-Show 4 available
 
 T-07
 
@@ -844,6 +829,20 @@ January 15th, 2027
 View details
 , Unit 607
 
+Unit 1807
+
+1
+
+13 mo
+
+$2,670
+
+$2,465
+
+February 15th, 2027
+View details
+, Unit 1807
+
 Unit 2507
 
 1
@@ -857,6 +856,7 @@ $2,550
 Now
 View details
 , Unit 2507
+Show 4 available
 
 T-06
 
@@ -923,19 +923,33 @@ January 7th, 2027
 View details
 , Unit 706
 
-Unit 2006
+Unit 2206
 
 1
 
 13 mo
 
-$2,730
+$2,750
 
-$2,525
+$2,545
 
-Now
+February 8th, 2027
 View details
-, Unit 2006
+, Unit 2206
+
+Unit 2306
+
+1
+
+13 mo
+
+$2,760
+
+$2,555
+
+February 15th, 2027
+View details
+, Unit 2306
 
 Unit 2906
 
@@ -950,7 +964,7 @@ $2,615
 January 24th, 2027
 View details
 , Unit 2906
-Show 5 available
+Show 6 available
 
 T-04
 
@@ -989,20 +1003,6 @@ January 27th, 2027
 View details
 , Unit 904
 
-Unit 1004
-
-1
-
-13 mo
-
-$2,655
-
-$2,450
-
-Now
-View details
-, Unit 1004
-
 Unit 604
 
 1
@@ -1030,7 +1030,6 @@ $2,550
 February 22nd, 2027
 View details
 , Unit 2004
-Show 4 available
 
 T-01
 
@@ -1664,6 +1663,70 @@ Submit
 
 By clicking "Submit," you consent to receive email communications from Greystar solely in connection with your inquiry and the specific property you have expressed interest in. You confirm that the contact information provided is your own. Your information will be processed in accordance with our Global Privacy Policy. You may unsubscribe from these communications at any time by clicking the unsubscribe link or replying "unsubscribe" to any message.
 
+Similar communities
+
+Similar communities
+
+You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
+
+700 River
+700 River Street, Austin, TX 78701
+
+12 month lease from
+$2,774
+
+Base rent from $2,516
+
+Lux Living
+SEVEN Apartments
+615 W 7th St, Austin, TX 78701
+
+14 month lease from
+$2,430
+
+Base rent from $2,368
+
+Ashton Austin
+101 Colorado St., Austin, TX 78701
+
+13 month lease from
+$3,074
+
+Base rent from $2,916
+
+Railyard Apartments
+201 E. 4th Street, Austin, TX 78701
+
+Contact the community for more information on price and availability
+
+Renovated
+Northshore Apartments
+110 San Antonio Street, Austin, TX 78701
+
+Contact the community for more information on price and availability
+
+Pressler Apartments
+507 Pressler Street, Austin, TX 78703
+
+Contact the community for more information on price and availability
+
+5th Street Commons Apartments
+1611 West 5th Street, Austin, TX 78703
+
+Contact the community for more information on price and availability
+
+Location
+Spectra Parks
+5301 Decker Ln, Austin, TX 78724
+
+12 month lease from
+$1,285
+
+Base rent from $1,213
+
+New Listing
+1 of 7
+Search Greystar Communities
 Find a rental
 Search for homes
 Homes to rent

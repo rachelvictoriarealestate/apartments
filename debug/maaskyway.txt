@@ -102,11 +102,12 @@ Monthly price from
 $1,581
 including fees
 Details
+Base Rent: $1,478
 2 Beds
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 16, 2026
+Available Dec. 17, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -119,11 +120,12 @@ Monthly price from
 $1,426
 including fees
 Details
+Base Rent: $1,323
 1 Bed
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 16, 2026
+Available Dec. 17, 2026
 Amenities
 Select K/B upgrades
 Smart Home Technology
@@ -135,11 +137,12 @@ Monthly price from
 $1,581
 including fees
 Details
+Base Rent: $1,478
 2 Beds
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 16, 2026
+Available Dec. 17, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -152,11 +155,12 @@ Monthly price from
 $1,426
 including fees
 Details
+Base Rent: $1,323
 1 Bed
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 16, 2026
+Available Dec. 17, 2026
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -167,11 +171,12 @@ Monthly price from
 $1,551
 including fees
 Details
+Base Rent: $1,448
 2 Beds
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 16, 2026
+Available Dec. 17, 2026
 Amenities
 Smart Home Technology
 Redesigned Interior
@@ -182,11 +187,12 @@ Monthly price from
 $1,426
 including fees
 Details
+Base Rent: $1,323
 1 Bed
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 16, 2026
+Available Dec. 17, 2026
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -197,11 +203,12 @@ Monthly price from
 $1,456
 including fees
 Details
+Base Rent: $1,353
 1 Bed
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 16, 2026
+Available Dec. 17, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -214,6 +221,7 @@ Monthly price from
 $1,581
 including fees
 Details
+Base Rent: $1,478
 2 Beds
 1 Bath
 790 Sq. Ft.
@@ -231,6 +239,7 @@ Monthly price from
 $1,551
 including fees
 Details
+Base Rent: $1,448
 2 Beds
 1 Bath
 790 Sq. Ft.
@@ -246,6 +255,7 @@ Monthly price from
 $1,426
 including fees
 Details
+Base Rent: $1,323
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -262,6 +272,7 @@ Monthly price from
 $1,426
 including fees
 Details
+Base Rent: $1,323
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -277,6 +288,7 @@ Monthly price from
 $1,626
 including fees
 Details
+Base Rent: $1,523
 2 Beds
 1 Bath
 790 Sq. Ft.
@@ -293,6 +305,7 @@ Monthly price from
 $1,426
 including fees
 Details
+Base Rent: $1,323
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -308,6 +321,7 @@ Monthly price from
 $1,456
 including fees
 Details
+Base Rent: $1,353
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -321,9 +335,10 @@ Apply Now
 Rent Calc
 Unit #212101
 Monthly price from
-$2,001
+$1,981
 including fees
 Details
+Base Rent: $1,878
 2 Beds
 2 Baths
 905 Sq. Ft.
@@ -339,6 +354,7 @@ Monthly price from
 $1,466
 including fees
 Details
+Base Rent: $1,363
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -352,9 +368,10 @@ Apply Now
 Rent Calc
 Unit #181803
 Monthly price from
-$2,016
+$1,996
 including fees
 Details
+Base Rent: $1,893
 2 Beds
 2 Baths
 905 Sq. Ft.
@@ -367,9 +384,10 @@ Apply Now
 Rent Calc
 Unit #131304
 Monthly price from
-$2,096
+$2,076
 including fees
 Details
+Base Rent: $1,973
 2 Beds
 2 Baths
 1,030 Sq. Ft.
@@ -387,6 +405,7 @@ Monthly price from
 $1,596
 including fees
 Details
+Base Rent: $1,493
 2 Beds
 1 Bath
 790 Sq. Ft.
@@ -402,6 +421,7 @@ Monthly price from
 $1,426
 including fees
 Details
+Base Rent: $1,323
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -417,6 +437,7 @@ Monthly price from
 $1,426
 including fees
 Details
+Base Rent: $1,323
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -432,6 +453,7 @@ Monthly price from
 $1,426
 including fees
 Details
+Base Rent: $1,323
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -447,6 +469,7 @@ Monthly price from
 $1,426
 including fees
 Details
+Base Rent: $1,323
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -460,9 +483,10 @@ Apply Now
 Rent Calc
 Unit #313108
 Monthly price from
-$2,006
+$1,991
 including fees
 Details
+Base Rent: $1,888
 2 Beds
 2 Baths
 905 Sq. Ft.
@@ -475,9 +499,10 @@ Apply Now
 Rent Calc
 Unit #191905
 Monthly price from
-$2,011
+$1,991
 including fees
 Details
+Base Rent: $1,888
 2 Beds
 2 Baths
 1,030 Sq. Ft.
@@ -493,6 +518,7 @@ Monthly price from
 $1,616
 including fees
 Details
+Base Rent: $1,513
 2 Beds
 1 Bath
 790 Sq. Ft.
@@ -509,6 +535,7 @@ Monthly price from
 $1,426
 including fees
 Details
+Base Rent: $1,323
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -567,12 +594,6 @@ ARTS & ENTERTAINMENT
 EAT & DRINK
 GROCERY
 SHOPPING
-Map
-Satellite
-Keyboard shortcuts
-Map data ©2026 Google
-Terms
-Report a map error
 Why Choose MAA?
 
 We are committed to a rich tradition of exceptional service and value service for our residents and local communities. We respect the privilege of providing value to those whose lives we touch and are committed to open communication, embracing opportunities and doing the right thing at the right time for the right reason.
@@ -594,7 +615,7 @@ DOWNTOWN AUSTIN | TRAVIS HEIGHTS | ZILKER PARK
 MAA South Lamar
 
 Monthly price from
-$1,122 - $4,850 including fees
+$1,122 - $4,915 including fees
 Studio–2 bd
 1500 South Lamar Blvd, Austin, TX 78704
 Quick View
@@ -606,7 +627,7 @@ UNIVERSITY HILLS
 MAA East Austin
 
 Monthly price from
-$836 - $2,641 including fees
+$836 - $2,636 including fees
 Studio–2 bd
 6600 Ed Bluestein, Austin, TX 78723
 Quick View
@@ -654,3 +675,9 @@ MAA Barton Skyway
 ZILKER PARK | BARTON HILLS | ROLLINGWOOD
 MAA Barton Creek
 View Comparison
+
+Trusted Price. Trusted Owner.
+
+The price you see includes all mandatory, fixed monthly fees, so you know what to expect each month. Full transparency. This is part of the MAA difference.
+
+Got it

@@ -24,7 +24,7 @@ Camden Gaines Ranch
 
 1 - 2 Baths
 
-Starting at $1,449
+Starting at $1,459
 
 Newly renovated apartment homes available!
 
@@ -90,21 +90,7 @@ Tomorrow
 
 Starting Price
 
-$1,449
-
-See Inside
-See More
-1C
-1 Bed
-1 Bath
-861 SqFt
-Only 2 Available!
-
-12/26/2026
-
-Starting Price
-
-$1,529
+$1,459
 
 See Inside
 See More
@@ -118,7 +104,21 @@ Available
 
 Starting Price
 
-$1,539
+$1,549
+
+See Inside
+See More
+1C
+1 Bed
+1 Bath
+861 SqFt
+Last 1 Available!
+
+12/26/2026
+
+Starting Price
+
+$1,649
 
 See Inside
 See More
@@ -133,7 +133,7 @@ Only 2 Available!
 
 Starting Price
 
-$1,589
+$1,709
 
 See Inside
 See More
@@ -175,7 +175,7 @@ Tomorrow
 
 Starting Price
 
-$2,209
+$2,219
 
 See Inside
 See More
@@ -189,7 +189,7 @@ Tomorrow
 
 Starting Price
 
-$2,339
+$2,349
 
 See Inside
 See More
@@ -320,6 +320,7 @@ Apply for a Position
 Investors
 Accessibility Statement
 Privacy Policy
+SMS Terms
 Do Not Sell or Share
 Terms of Use
 Contact

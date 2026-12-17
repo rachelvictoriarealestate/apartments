@@ -1,5 +1,2 @@
-ERROR: page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "https://www.404riogrande.com/floorplans/", waiting until "domcontentloaded"
-
-
+=== LIST https://www.404riogrande.com/floorplans/
+Please wait while your request is being verified...

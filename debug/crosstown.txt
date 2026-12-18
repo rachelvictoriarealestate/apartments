@@ -330,6 +330,20 @@ January 26th, 2027
 View details
 , Unit 1015
 
+Unit 2207
+
+2
+
+12 mo
+
+$1,428
+
+$1,375
+
+December 26th, 2026
+View details
+, Unit 2207
+
 Unit 1411
 
 1
@@ -357,7 +371,7 @@ $1,707
 February 16th, 2027
 View details
 , Unit 1304
-Show 5 available
+Show 6 available
 
 A3
 
@@ -447,6 +461,20 @@ January 8th, 2027
 View details
 , Unit 1323
 
+Unit 1018
+
+1
+
+12 mo
+
+$1,698
+
+$1,645
+
+March 4th, 2027
+View details
+, Unit 1018
+
 Unit 1219
 
 1
@@ -460,20 +488,6 @@ $1,720
 February 2nd, 2027
 View details
 , Unit 1219
-
-Unit 2202
-
-2
-
-12 mo
-
-$1,828
-
-$1,775
-
-January 8th, 2027
-View details
-, Unit 2202
 
 Unit 2230
 

@@ -77,20 +77,6 @@ Now
 View details
 , Unit 3526
 
-Unit 3912
-
-39
-
-12 mo
-
-$1,265
-
-$1,204
-
-Now
-View details
-, Unit 3912
-
 Unit 1626
 
 16
@@ -133,20 +119,6 @@ Now
 View details
 , Unit 2112
 
-Unit 3913
-
-39
-
-15 mo
-
-$1,301
-
-$1,240
-
-February 9th, 2027
-View details
-, Unit 3913
-
 Unit 3512
 
 35
@@ -160,6 +132,20 @@ $1,250
 Now
 View details
 , Unit 3512
+
+Unit 3913
+
+39
+
+15 mo
+
+$1,316
+
+$1,255
+
+February 10th, 2027
+View details
+, Unit 3913
 
 Unit 3513
 
@@ -181,9 +167,9 @@ Unit 1616
 
 13 mo
 
-$1,338
+$1,334
 
-$1,277
+$1,273
 
 Now
 View details
@@ -199,7 +185,7 @@ $1,346
 
 $1,285
 
-December 18th, 2026
+Now
 View details
 , Unit 1617
 
@@ -230,7 +216,7 @@ $1,385
 January 31st, 2027
 View details
 , Unit 1917
-Show 12 available
+Show 11 available
 
 A2
 
@@ -531,7 +517,7 @@ Unit 2124
 
 21
 
-12 mo
+14 mo
 
 $1,700
 
@@ -760,7 +746,7 @@ Unit 2922
 
 29
 
-12 mo
+14 mo
 
 $1,850
 
@@ -990,7 +976,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-10:00am - 6:00pm
+9:00am - 6:00pm
 
 Costs and pricing
 

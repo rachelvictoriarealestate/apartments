@@ -104,6 +104,20 @@ January 11th, 2027
 View details
 , Unit 711
 
+Unit 1411
+
+1
+
+13 mo
+
+$1,934
+
+$1,729
+
+Now
+View details
+, Unit 1411
+
 Unit 1211
 
 1
@@ -117,6 +131,34 @@ $1,755
 Now
 View details
 , Unit 1211
+
+Unit 2011
+
+1
+
+13 mo
+
+$1,974
+
+$1,769
+
+Now
+View details
+, Unit 2011
+
+Unit 2611
+
+1
+
+13 mo
+
+$1,984
+
+$1,779
+
+Now
+View details
+, Unit 2611
 
 Unit 1311
 
@@ -132,19 +174,19 @@ Now
 View details
 , Unit 1311
 
-Unit 1411
+Unit 2811
 
 1
 
 13 mo
 
-$1,995
+$1,994
 
-$1,790
+$1,789
 
 Now
 View details
-, Unit 1411
+, Unit 2811
 
 Unit 1611
 
@@ -159,48 +201,6 @@ $1,810
 Now
 View details
 , Unit 1611
-
-Unit 2611
-
-1
-
-13 mo
-
-$2,020
-
-$1,815
-
-Now
-View details
-, Unit 2611
-
-Unit 2811
-
-1
-
-13 mo
-
-$2,040
-
-$1,835
-
-Now
-View details
-, Unit 2811
-
-Unit 2011
-
-1
-
-13 mo
-
-$2,055
-
-$1,850
-
-Now
-View details
-, Unit 2011
 
 Unit 911
 
@@ -277,9 +277,9 @@ T-09
 544 sq. ft.
 
 Total from
-$2,165
+$2,180
 
-Base rent from $1,960
+Base rent from $1,975
 
 Unit | Building
 
@@ -290,20 +290,6 @@ Total
 Base Rent
 
 Available
-
-Unit 909
-
-1
-
-13 mo
-
-$2,165
-
-$1,960
-
-January 18th, 2027
-View details
-, Unit 909
 
 Unit 809
 
@@ -360,7 +346,7 @@ $2,100
 Now
 View details
 , Unit 2409
-Show 5 available
+Show 4 available
 
 T-10
 
@@ -371,9 +357,9 @@ T-10
 510 sq. ft.
 
 Total from
-$2,380
+$2,248
 
-Base rent from $2,175
+Base rent from $2,043
 
 Unit | Building
 
@@ -384,6 +370,34 @@ Total
 Base Rent
 
 Available
+
+Unit 710
+
+1
+
+13 mo
+
+$2,248
+
+$2,043
+
+Now
+View details
+, Unit 710
+
+Unit 1010
+
+1
+
+13 mo
+
+$2,344
+
+$2,139
+
+Now
+View details
+, Unit 1010
 
 Unit 510
 
@@ -399,6 +413,104 @@ February 15th, 2027
 View details
 , Unit 510
 
+Unit 2110
+
+1
+
+13 mo
+
+$2,389
+
+$2,184
+
+Now
+View details
+, Unit 2110
+
+Unit 1810
+
+1
+
+13 mo
+
+$2,394
+
+$2,189
+
+Now
+View details
+, Unit 1810
+
+Unit 2410
+
+1
+
+13 mo
+
+$2,394
+
+$2,189
+
+Now
+View details
+, Unit 2410
+
+Unit 2510
+
+1
+
+13 mo
+
+$2,404
+
+$2,199
+
+Now
+View details
+, Unit 2510
+
+Unit 2710
+
+1
+
+13 mo
+
+$2,414
+
+$2,209
+
+Now
+View details
+, Unit 2710
+
+Unit 2610
+
+1
+
+13 mo
+
+$2,414
+
+$2,209
+
+Now
+View details
+, Unit 2610
+
+Unit 2910
+
+1
+
+13 mo
+
+$2,424
+
+$2,219
+
+December 21st, 2026
+View details
+, Unit 2910
+
 Unit 610
 
 1
@@ -413,34 +525,6 @@ March 8th, 2027
 View details
 , Unit 610
 
-Unit 710
-
-1
-
-13 mo
-
-$2,430
-
-$2,225
-
-Now
-View details
-, Unit 710
-
-Unit 1010
-
-1
-
-13 mo
-
-$2,430
-
-$2,225
-
-Now
-View details
-, Unit 1010
-
 Unit 1410
 
 1
@@ -454,104 +538,6 @@ $2,265
 February 8th, 2027
 View details
 , Unit 1410
-
-Unit 1810
-
-1
-
-13 mo
-
-$2,495
-
-$2,290
-
-Now
-View details
-, Unit 1810
-
-Unit 2110
-
-1
-
-13 mo
-
-$2,525
-
-$2,320
-
-Now
-View details
-, Unit 2110
-
-Unit 2410
-
-1
-
-13 mo
-
-$2,555
-
-$2,350
-
-Now
-View details
-, Unit 2410
-
-Unit 2510
-
-1
-
-13 mo
-
-$2,580
-
-$2,375
-
-Now
-View details
-, Unit 2510
-
-Unit 2710
-
-1
-
-13 mo
-
-$2,585
-
-$2,380
-
-Now
-View details
-, Unit 2710
-
-Unit 2610
-
-1
-
-13 mo
-
-$2,590
-
-$2,385
-
-Now
-View details
-, Unit 2610
-
-Unit 2910
-
-1
-
-13 mo
-
-$2,620
-
-$2,415
-
-December 21st, 2026
-View details
-, Unit 2910
 Show 12 available
 
 T-03
@@ -591,6 +577,20 @@ January 15th, 2027
 View details
 , Unit 603
 
+Unit 1003
+
+1
+
+13 mo
+
+$2,430
+
+$2,225
+
+January 25th, 2027
+View details
+, Unit 1003
+
 Unit 1503
 
 1
@@ -618,6 +618,7 @@ $2,410
 Now
 View details
 , Unit 3003
+Show 4 available
 
 T-13
 
@@ -1207,9 +1208,9 @@ T-02
 1198 sq. ft.
 
 Total from
-$4,355
+$4,304
 
-Base rent from $4,150
+Base rent from $4,099
 
 Unit | Building
 
@@ -1220,6 +1221,20 @@ Total
 Base Rent
 
 Available
+
+Unit 1302
+
+1
+
+13 mo
+
+$4,304
+
+$4,099
+
+Now
+View details
+, Unit 1302
 
 Unit 602A
 
@@ -1234,6 +1249,20 @@ $4,150
 February 15th, 2027
 View details
 , Unit 602A
+
+Unit 1802
+
+1
+
+13 mo
+
+$4,366
+
+$4,161
+
+Now
+View details
+, Unit 1802
 
 Unit 902
 
@@ -1291,34 +1320,6 @@ January 12th, 2027
 View details
 , Unit 1102
 
-Unit 1302
-
-1
-
-13 mo
-
-$4,435
-
-$4,230
-
-Now
-View details
-, Unit 1302
-
-Unit 1802
-
-1
-
-13 mo
-
-$4,470
-
-$4,265
-
-Now
-View details
-, Unit 1802
-
 Unit 3002
 
 1
@@ -1343,9 +1344,9 @@ T-14
 1291 sq. ft.
 
 Total from
-$4,695
+$4,304
 
-Base rent from $4,490
+Base rent from $4,099
 
 Unit | Building
 
@@ -1356,6 +1357,34 @@ Total
 Base Rent
 
 Available
+
+Unit 714
+
+1
+
+13 mo
+
+$4,304
+
+$4,099
+
+Now
+View details
+, Unit 714
+
+Unit 1714
+
+1
+
+13 mo
+
+$4,434
+
+$4,229
+
+Now
+View details
+, Unit 1714
 
 Unit 614
 
@@ -1371,20 +1400,6 @@ January 15th, 2027
 View details
 , Unit 614
 
-Unit 714
-
-1
-
-13 mo
-
-$4,795
-
-$4,590
-
-Now
-View details
-, Unit 714
-
 Unit 1314
 
 1
@@ -1398,20 +1413,6 @@ $4,620
 Now
 View details
 , Unit 1314
-
-Unit 1714
-
-1
-
-13 mo
-
-$4,865
-
-$4,660
-
-Now
-View details
-, Unit 1714
 
 Unit 2714
 
@@ -1519,7 +1520,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-10:00am - 6:00pm
+10:00am - 5:00pm
 
 Costs and pricing
 

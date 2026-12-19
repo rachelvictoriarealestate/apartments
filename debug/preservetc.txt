@@ -147,29 +147,15 @@ February 10th, 2027
 View details
 , Unit 3913
 
-Unit 3513
-
-35
-
-15 mo
-
-$1,316
-
-$1,255
-
-February 17th, 2027
-View details
-, Unit 3513
-
 Unit 1616
 
 16
 
 13 mo
 
-$1,334
+$1,331
 
-$1,273
+$1,270
 
 Now
 View details
@@ -216,7 +202,7 @@ $1,385
 January 31st, 2027
 View details
 , Unit 1917
-Show 11 available
+Show 10 available
 
 A2
 
@@ -728,9 +714,9 @@ B1
 1054 sq. ft.
 
 Total from
-$1,850
+$1,845
 
-Base rent from $1,789
+Base rent from $1,784
 
 Unit | Building
 
@@ -741,6 +727,20 @@ Total
 Base Rent
 
 Available
+
+Unit 0732
+
+7
+
+13 mo
+
+$1,845
+
+$1,784
+
+February 23rd, 2027
+View details
+, Unit 0732
 
 Unit 2922
 
@@ -811,7 +811,7 @@ $1,914
 Now
 View details
 , Unit 1412
-Show 5 available
+Show 6 available
 
 B3
 
@@ -976,7 +976,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-9:00am - 6:00pm
+10:00am - 5:00pm
 
 Costs and pricing
 

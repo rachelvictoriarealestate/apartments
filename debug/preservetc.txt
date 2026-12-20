@@ -153,9 +153,9 @@ Unit 1616
 
 13 mo
 
-$1,331
+$1,327
 
-$1,270
+$1,266
 
 Now
 View details
@@ -283,20 +283,6 @@ February 3rd, 2027
 View details
 , Unit 3034
 
-Unit 2211
-
-22
-
-12 mo
-
-$1,270
-
-$1,209
-
-Now
-View details
-, Unit 2211
-
 Unit 4014
 
 40
@@ -352,7 +338,7 @@ $1,395
 February 14th, 2027
 View details
 , Unit 2214
-Show 9 available
+Show 8 available
 
 A1
 
@@ -390,20 +376,6 @@ $1,435
 Now
 View details
 , Unit 1322
-
-Unit 3232
-
-32
-
-12 mo
-
-$1,498
-
-$1,437
-
-Now
-View details
-, Unit 3232
 
 Unit 0537
 
@@ -460,7 +432,7 @@ $1,667
 January 24th, 2027
 View details
 , Unit 1317
-Show 6 available
+Show 5 available
 
 B2
 
@@ -593,7 +565,7 @@ $1,765
 
 $1,704
 
-December 20th, 2026
+Now
 View details
 , Unit 0135
 
@@ -976,7 +948,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-10:00am - 5:00pm
+Closed
 
 Costs and pricing
 

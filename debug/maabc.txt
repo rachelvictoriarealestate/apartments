@@ -116,7 +116,7 @@ Base Rent: $2,455
 2 Beds
 2.5 Baths
 1,230 Sq. Ft.
-Available Dec. 19, 2026
+Available Dec. 20, 2026
 1st Floor
 Amenities
 Two Car Garage
@@ -134,7 +134,7 @@ Base Rent: $2,815
 3 Beds
 3.5 Baths
 1,545 Sq. Ft.
-Available Dec. 19, 2026
+Available Dec. 20, 2026
 1st Floor
 Amenities
 Tandem Garage
@@ -152,7 +152,7 @@ Base Rent: $2,185
 2 Beds
 2.5 Baths
 1,274 Sq. Ft.
-Available Dec. 19, 2026
+Available Dec. 20, 2026
 1st Floor
 Amenities
 Tandem Garage
@@ -170,7 +170,7 @@ Base Rent: $2,445
 2 Beds
 2.5 Baths
 1,230 Sq. Ft.
-Available Dec. 19, 2026
+Available Dec. 20, 2026
 1st Floor
 Amenities
 Two Car Garage

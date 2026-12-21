@@ -182,7 +182,7 @@ Studio
 551 Sq. Ft.
 Available now
 STARTING FROM
-$2,525
+$2,250
 /month
 Only 1 unit left
 View Floor Plan
@@ -285,19 +285,27 @@ Apartment Map
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
 
 STARTING FROM
-$2,525
+$2,250
 /month
 Apply Now
 Schedule A Tour
+2011
+Best Price
+Move-in Dec 30, 2026
+STARTING FROM
+$2,250
+/month
+View Unit
 2711
 Available now
 STARTING FROM
 $2,525
 /month
 View Unit
-1 Unit Available
-1 of 1
+2 Units Available
+1–2 of 2
 1 Available now
+1 Available from Dec 30, 2026
 Units
 MOVE-IN DATE
 SORT BY
@@ -306,8 +314,29 @@ Default Order
 Price: Low To High
 Price: High To Low
 Available: Soonest
-1 Unit Available
+2 Units Available
 1 Available now
+1 Available from Dec 30, 2026
+UNIT
+2011
+STARTING FROM
+$2,250
+/month
+AVAILABILITY
+Dec 30, 2026
+BEDS
+Studio
+BATHS
+1
+SIZE
+551 Sq. Ft.
+Open Floor Plan Unit Special
+Open Property Apartment Map
+Open Floor Plan Unit Video
+Open Floor Plan Unit Virtual Tour
+Schedule A Tour
+Apply Now
+VIEW UNIT TOUR
 UNIT
 2711
 STARTING FROM
@@ -1164,15 +1193,16 @@ STARTING FROM
 $15,815
 /month
 Join Waitlist
-B8
+B5
 2 Beds
-2.5 Baths
-1,899 Sq. Ft.
-Waitlist
+2 Baths
+1,503 Sq. Ft.
+Available now
 STARTING FROM
-$9,809
+$7,439
 /month
-Join Waitlist
+Only 1 unit left
+View Floor Plan
 More Floor Plans
 
 A NEW STANDARD OF ELEGANCE
@@ -1315,13 +1345,13 @@ STARTING FROM
 $15,815
 /month
 Join Waitlist
-B7
+B6
 2 Beds
-2 Baths
-1,607 Sq. Ft.
+2.5 Baths
+1,515 Sq. Ft.
 Available now
 STARTING FROM
-$7,830
+$6,435
 /month
 Only 1 unit left
 View Floor Plan

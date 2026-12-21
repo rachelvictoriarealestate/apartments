@@ -151,11 +151,11 @@ Unit 1616
 
 16
 
-13 mo
+15 mo
 
-$1,327
+$1,322
 
-$1,266
+$1,261
 
 Now
 View details
@@ -443,9 +443,9 @@ B2
 1062 sq. ft.
 
 Total from
-$1,699
+$1,700
 
-Base rent from $1,638
+Base rent from $1,639
 
 Unit | Building
 
@@ -463,9 +463,9 @@ Unit 0625
 
 12 mo
 
-$1,699
+$1,700
 
-$1,638
+$1,639
 
 Now
 View details
@@ -477,9 +477,9 @@ Unit 2124
 
 14 mo
 
-$1,700
+$1,701
 
-$1,639
+$1,640
 
 February 14th, 2027
 View details
@@ -491,9 +491,9 @@ Unit 3531
 
 12 mo
 
-$1,710
+$1,711
 
-$1,649
+$1,650
 
 January 10th, 2027
 View details
@@ -505,9 +505,9 @@ Unit 0125
 
 12 mo
 
-$1,714
+$1,715
 
-$1,653
+$1,654
 
 Now
 View details
@@ -519,9 +519,9 @@ Unit 3928
 
 15 mo
 
-$1,720
+$1,721
 
-$1,659
+$1,660
 
 January 28th, 2027
 View details
@@ -533,9 +533,9 @@ Unit 1928
 
 12 mo
 
-$1,729
+$1,730
 
-$1,668
+$1,669
 
 Now
 View details
@@ -547,9 +547,9 @@ Unit 0131
 
 12 mo
 
-$1,730
+$1,731
 
-$1,669
+$1,670
 
 January 10th, 2027
 View details
@@ -561,9 +561,9 @@ Unit 0135
 
 12 mo
 
-$1,765
+$1,766
 
-$1,704
+$1,705
 
 Now
 View details
@@ -575,9 +575,9 @@ Unit 1914
 
 12 mo
 
-$1,798
+$1,799
 
-$1,737
+$1,738
 
 Now
 View details
@@ -589,9 +589,9 @@ Unit 1215
 
 12 mo
 
-$1,800
+$1,801
 
-$1,739
+$1,740
 
 Now
 View details
@@ -603,9 +603,9 @@ Unit 1911
 
 12 mo
 
-$1,810
+$1,811
 
-$1,749
+$1,750
 
 Now
 View details
@@ -686,9 +686,9 @@ B1
 1054 sq. ft.
 
 Total from
-$1,845
+$1,846
 
-Base rent from $1,784
+Base rent from $1,785
 
 Unit | Building
 
@@ -706,9 +706,9 @@ Unit 0732
 
 13 mo
 
-$1,845
+$1,846
 
-$1,784
+$1,785
 
 February 23rd, 2027
 View details
@@ -720,9 +720,9 @@ Unit 2922
 
 14 mo
 
-$1,850
+$1,851
 
-$1,789
+$1,790
 
 February 10th, 2027
 View details
@@ -734,9 +734,9 @@ Unit 1131
 
 12 mo
 
-$1,860
+$1,861
 
-$1,799
+$1,800
 
 January 20th, 2027
 View details
@@ -748,9 +748,9 @@ Unit 0821
 
 12 mo
 
-$1,870
+$1,871
 
-$1,809
+$1,810
 
 January 17th, 2027
 View details
@@ -762,9 +762,9 @@ Unit 2923
 
 12 mo
 
-$1,920
+$1,921
 
-$1,859
+$1,860
 
 January 10th, 2027
 View details
@@ -776,9 +776,9 @@ Unit 1412
 
 12 mo
 
-$1,975
+$1,976
 
-$1,914
+$1,915
 
 Now
 View details
@@ -948,7 +948,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-Closed
+9:00am - 6:00pm
 
 Costs and pricing
 
@@ -1080,6 +1080,79 @@ Submit
 
 By clicking "Submit," you consent to receive email communications from Greystar solely in connection with your inquiry and the specific property you have expressed interest in. You confirm that the contact information provided is your own. Your information will be processed in accordance with our Global Privacy Policy. You may unsubscribe from these communications at any time by clicking the unsubscribe link or replying "unsubscribe" to any message.
 
+Similar communities
+
+Similar communities
+
+You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
+
+Alexan Garza Ranch
+4009 Sabio Drive, Austin, TX 78749
+
+15 month lease from
+$1,382
+
+Base rent from $1,321
+
+Jovie Belterra
+167 Hargraves Dr, Austin, TX 78737
+
+14 month lease from
+$1,807
+
+Base rent from $1,699
+
+New Listing
+Anthem at Ledge Stone
+383 Rocky Ridge Trail, Austin, TX 78737
+
+17 month lease from
+$1,256
+
+Base rent from $1,146
+
+Sonora Apartments & Homes
+8350 W US HWY 290, Austin, TX 78736
+
+Contact the community for more information on price and availability
+
+New Listing
+The Michael at Presidio
+13535 Lyndhurst Street, Austin, TX 78717
+
+15 month lease from
+$1,099
+
+Base rent from $1,047
+
+Trillium Terrace
+6500 Menchaca Rd., Austin, TX 78745
+
+12 month lease from
+$1,315
+
+Base rent from $1,276
+
+Alexan Braker Pointe
+10801 N Mopac Expwy Bldg 4, Austin, TX 78759
+
+16 month lease from
+$1,564
+
+Base rent from $1,411
+
+Move In Specials
+The Terrace Hill Country Townhomes
+9601 Ledgestone Terrace, Austin, TX 78737
+
+12 month lease from
+$2,784
+
+Base rent from $2,699
+
+New Listing
+1 of 7
+Search Greystar Communities
 Find a rental
 Search for homes
 Homes to rent

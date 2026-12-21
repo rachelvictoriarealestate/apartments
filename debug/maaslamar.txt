@@ -107,7 +107,7 @@ Base Rent: $2,045
 2 Beds
 2 Baths
 966 Sq. Ft.
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 2nd Floor
 Amenities
 Washer and Dryer
@@ -125,7 +125,7 @@ Base Rent: $1,535
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 1st Floor
 Amenities
 Pool View
@@ -144,7 +144,7 @@ Base Rent: $2,280
 2 Beds
 2 Baths
 1,146 Sq. Ft.
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 1st Floor
 Amenities
 Double Vanity
@@ -162,7 +162,7 @@ Base Rent: $2,425
 2 Beds
 2 Baths
 1,190 Sq. Ft.
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 2nd Floor
 Amenities
 City View
@@ -181,7 +181,7 @@ Base Rent: $1,540
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 1st Floor
 Amenities
 Washer and Dryer
@@ -200,7 +200,7 @@ Base Rent: $1,510
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 1st Floor
 Amenities
 Washer and Dryer
@@ -218,7 +218,7 @@ Base Rent: $1,540
 1 Bed
 1 Bath
 637 Sq. Ft.
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 2nd Floor
 Amenities
 Pool View
@@ -236,7 +236,7 @@ Base Rent: $1,442
 1 Bed
 1 Bath
 593 Sq. Ft.
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 1st Floor
 Amenities
 Smart Home Technology
@@ -254,7 +254,7 @@ Base Rent: $1,540
 1 Bed
 1 Bath
 601 Sq. Ft.
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 5th Floor
 Amenities
 Pool View
@@ -537,10 +537,10 @@ Apply Now
 Rent Calc
 Unit #3038
 Monthly price from
-$2,150
+$2,165
 including fees
 Details
-Base Rent: $2,110
+Base Rent: $2,125
 2 Beds
 2 Baths
 1,148 Sq. Ft.
@@ -555,10 +555,10 @@ Apply Now
 Rent Calc
 Unit #2053
 Monthly price from
-$2,160
+$2,175
 including fees
 Details
-Base Rent: $2,120
+Base Rent: $2,135
 2 Beds
 2 Baths
 1,146 Sq. Ft.
@@ -625,10 +625,10 @@ Apply Now
 Rent Calc
 Unit #1046
 Monthly price from
-$2,070
+$2,090
 including fees
 Details
-Base Rent: $2,030
+Base Rent: $2,050
 2 Beds
 2 Baths
 1,148 Sq. Ft.
@@ -714,10 +714,10 @@ Apply Now
 Rent Calc
 Unit #2067
 Monthly price from
-$2,290
+$2,310
 including fees
 Details
-Base Rent: $2,250
+Base Rent: $2,270
 2 Beds
 2 Baths
 1,146 Sq. Ft.
@@ -840,10 +840,10 @@ Apply Now
 Rent Calc
 Unit #1053
 Monthly price from
-$2,140
+$2,155
 including fees
 Details
-Base Rent: $2,100
+Base Rent: $2,115
 2 Beds
 2 Baths
 1,146 Sq. Ft.
@@ -858,10 +858,10 @@ Apply Now
 Rent Calc
 Unit #4042
 Monthly price from
-$2,180
+$2,195
 including fees
 Details
-Base Rent: $2,140
+Base Rent: $2,155
 2 Beds
 2 Baths
 1,146 Sq. Ft.
@@ -912,10 +912,10 @@ Apply Now
 Rent Calc
 Unit #2063
 Monthly price from
-$2,120
+$2,135
 including fees
 Details
-Base Rent: $2,080
+Base Rent: $2,095
 2 Beds
 2 Baths
 1,176 Sq. Ft.

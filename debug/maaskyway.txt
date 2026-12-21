@@ -107,7 +107,7 @@ Base Rent: $1,478
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -125,7 +125,7 @@ Base Rent: $1,278
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 Amenities
 Select K/B upgrades
 Smart Home Technology
@@ -142,7 +142,7 @@ Base Rent: $1,478
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -160,7 +160,7 @@ Base Rent: $1,278
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -176,7 +176,7 @@ Base Rent: $1,448
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 Amenities
 Smart Home Technology
 Redesigned Interior
@@ -192,7 +192,7 @@ Base Rent: $1,278
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -208,7 +208,7 @@ Base Rent: $1,308
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 20, 2026
+Available Dec. 21, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -285,10 +285,10 @@ Apply Now
 Rent Calc
 Unit #101008
 Monthly price from
-$1,621
+$1,626
 including fees
 Details
-Base Rent: $1,518
+Base Rent: $1,523
 2 Beds
 1 Bath
 790 Sq. Ft.
@@ -335,10 +335,10 @@ Apply Now
 Rent Calc
 Unit #212101
 Monthly price from
-$2,026
+$2,006
 including fees
 Details
-Base Rent: $1,923
+Base Rent: $1,903
 2 Beds
 2 Baths
 905 Sq. Ft.
@@ -450,10 +450,10 @@ Apply Now
 Rent Calc
 Unit #212106
 Monthly price from
-$2,036
+$2,031
 including fees
 Details
-Base Rent: $1,933
+Base Rent: $1,928
 2 Beds
 2 Baths
 905 Sq. Ft.
@@ -483,10 +483,10 @@ Apply Now
 Rent Calc
 Unit #313108
 Monthly price from
-$2,036
+$2,031
 including fees
 Details
-Base Rent: $1,933
+Base Rent: $1,928
 2 Beds
 2 Baths
 905 Sq. Ft.
@@ -515,10 +515,10 @@ Apply Now
 Rent Calc
 Unit #323204
 Monthly price from
-$1,611
+$1,616
 including fees
 Details
-Base Rent: $1,508
+Base Rent: $1,513
 2 Beds
 1 Bath
 790 Sq. Ft.
@@ -548,10 +548,10 @@ Apply Now
 Rent Calc
 Unit #121208
 Monthly price from
-$1,611
+$1,616
 including fees
 Details
-Base Rent: $1,508
+Base Rent: $1,513
 2 Beds
 1 Bath
 790 Sq. Ft.

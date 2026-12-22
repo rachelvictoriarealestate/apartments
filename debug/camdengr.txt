@@ -24,7 +24,7 @@ Camden Gaines Ranch
 
 1 - 2 Baths
 
-Starting at $1,409
+Starting at $1,379
 
 Newly renovated apartment homes available!
 
@@ -79,7 +79,7 @@ Heading level 3:
 Suggested Floor Plans
 All Available Floor Plans
 Square footages are approximate. Floor plans may vary.
-Carousel with 8 slides. Use left and right arrow keys to navigate.
+Carousel with 9 slides. Use left and right arrow keys to navigate.
 1A
 1 Bed
 1 Bath
@@ -90,7 +90,7 @@ Tomorrow
 
 Starting Price
 
-$1,409
+$1,379
 
 See Inside
 See More
@@ -104,7 +104,7 @@ Available
 
 Starting Price
 
-$1,489
+$1,469
 
 See Inside
 See More
@@ -127,13 +127,13 @@ Home Office Space!
 1 Bed
 1 Bath
 902 SqFt
-Only 2 Available!
+Last 1 Available!
 
-1/20/2027
+2/5/2027
 
 Starting Price
 
-$1,719
+$1,749
 
 See Inside
 See More
@@ -155,7 +155,7 @@ See More
 2 Beds
 2 Baths
 1,068 SqFt
-Available
+Only 2 Available!
 
 Tomorrow
 
@@ -190,6 +190,21 @@ Tomorrow
 Starting Price
 
 $2,349
+
+See Inside
+See More
+Two Private Patios/Balconies
+2C
+2 Beds
+2 Baths
+1,656 SqFt
+Last 1 Available!
+
+3/5/2027
+
+Starting Price
+
+$2,809
 
 See Inside
 See More

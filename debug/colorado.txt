@@ -509,16 +509,6 @@ Open Floor Plan Unit Virtual Tour
 Schedule A Tour
 Apply Now
 VIEW UNIT TOUR
-A7
-1 Bed
-1 Bath
-1,009 Sq. Ft.
-Move-in Feb 3, 2027
-STARTING FROM
-$4,775
-/month
-1 unit
-View Floor Plan
 A4
 1 Bed
 1 Bath
@@ -539,6 +529,15 @@ $4,279
 /month
 1 unit
 View Floor Plan
+A6
+1 Bed
+1 Bath
+1,031 Sq. Ft.
+Waitlist
+STARTING FROM
+$4,130
+/month
+Join Waitlist
 More Floor Plans
 
 A NEW STANDARD OF ELEGANCE

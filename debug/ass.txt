@@ -15,7 +15,7 @@ Floor Plans & Pricing
 (844) 323-4431
 Schedule a Tour
 
-(499)
+(500)
 
 Need corporate housing?
 Units
@@ -27,7 +27,7 @@ Move-in
 Features
 Floors
 
-2 of 28 units
+3 of 31 units
 
 1Total Monthly Price reflects pricing for the lowest monthly rent offered of an available unit over the next 60 days at the community regardless of the number of bedrooms PLUS all required mandatory monthly fees. Excludes variable or usage-based fees and required charges due at or prior to move-in or at move-out as well as any user-selected optional fees or programs.
 
@@ -35,18 +35,38 @@ Understanding Costs
 FLOOR
 UNITS
 1
-2 UNITS
+3 UNITS
 2
-9 UNITS
+10 UNITS
 3
 4 UNITS
 4
-7 UNITS
+8 UNITS
 5
 4 UNITS
 6
 2 UNITS
 1 Bedroom
+#1087
+A3a
+1
+Bed
+1
+Bath
+730
+ft2
+1st
+
+Ground Floor, Large entry closet
+
+Total monthly price 1
+$2,129
+.50
+/mo
+$2,127 Base rent
+Available 02/27/2027
+Virtual Tour
+Get Pricing
 #1002
 A3a
 1
@@ -60,10 +80,10 @@ ft2
 Fenced Yard, Ground Floor, Large entry closet
 
 Total monthly price 1
-$2,318
+$2,329
 .50
 /mo
-$2,316 Base rent
+$2,327 Base rent
 Available 03/06/2027
 Virtual Tour
 Get Pricing
@@ -80,10 +100,10 @@ ft2
 Fenced Yard, Ground Floor, Large entry closet
 
 Total monthly price 1
-$2,318
+$2,329
 .50
 /mo
-$2,316 Base rent
+$2,327 Base rent
 Available 01/23/2027
 Virtual Tour
 Get Pricing

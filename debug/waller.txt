@@ -104,20 +104,6 @@ January 11th, 2027
 View details
 , Unit 711
 
-Unit 1411
-
-1
-
-13 mo
-
-$1,934
-
-$1,729
-
-Now
-View details
-, Unit 1411
-
 Unit 1211
 
 1
@@ -215,7 +201,7 @@ $1,890
 Now
 View details
 , Unit 911
-Show 11 available
+Show 10 available
 
 T-05
 
@@ -267,6 +253,20 @@ $1,795
 February 1st, 2027
 View details
 , Unit 1905
+
+Unit 2705
+
+1
+
+13 mo
+
+$2,065
+
+$1,860
+
+Now
+View details
+, Unit 2705
 
 T-09
 
@@ -923,20 +923,6 @@ Now
 View details
 , Unit 2006
 
-Unit 2206
-
-1
-
-13 mo
-
-$2,750
-
-$2,545
-
-February 8th, 2027
-View details
-, Unit 2206
-
 Unit 2306
 
 1
@@ -964,7 +950,7 @@ $2,615
 January 24th, 2027
 View details
 , Unit 2906
-Show 7 available
+Show 6 available
 
 T-04
 
@@ -1542,11 +1528,10 @@ You’re seeing total monthly leasing price which includes base rent, all mandat
 
 For more information, see pricing and costs.
 
-Host your home and earn with Airbnb
+PropertyDetailsNeighborhood
 
-This community joined the Airbnb-friendly program to make it easier for renters to earn extra money from hosting on Airbnb when they're away.
+Content SDK component is missing React implementation. See the developer console for more information.
 
-Learn more
 Map
 Experience a culture hub, world-class dining, and unparalleled nightlife in Austin's Downtown/Warehouse District. Find your next apartment in Texas's capital city.
 Explore Downtown Austin
@@ -1664,70 +1649,6 @@ Submit
 
 By clicking "Submit," you consent to receive email communications from Greystar solely in connection with your inquiry and the specific property you have expressed interest in. You confirm that the contact information provided is your own. Your information will be processed in accordance with our Global Privacy Policy. You may unsubscribe from these communications at any time by clicking the unsubscribe link or replying "unsubscribe" to any message.
 
-Similar communities
-
-Similar communities
-
-You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
-
-SEVEN Apartments
-615 W 7th St, Austin, TX 78701
-
-12 month lease from
-$2,403
-
-Base rent from $2,341
-
-700 River
-700 River Street, Austin, TX 78701
-
-12 month lease from
-$3,674
-
-Base rent from $3,416
-
-Lux Living
-Ashton Austin
-101 Colorado St., Austin, TX 78701
-
-13 month lease from
-$3,074
-
-Base rent from $2,916
-
-Railyard Apartments
-201 E. 4th Street, Austin, TX 78701
-
-Contact the community for more information on price and availability
-
-Renovated
-Pressler Apartments
-507 Pressler Street, Austin, TX 78703
-
-Contact the community for more information on price and availability
-
-5th Street Commons Apartments
-1611 West 5th Street, Austin, TX 78703
-
-Contact the community for more information on price and availability
-
-Location
-Northshore Apartments
-110 San Antonio Street, Austin, TX 78701
-
-Contact the community for more information on price and availability
-
-Prospect
-122 Sheraton Ave, Austin, TX 78745
-
-12 month lease from
-$1,128
-
-Base rent from $1,045
-
-Move In Specials
-1 of 7
-Search Greystar Communities
 Find a rental
 Search for homes
 Homes to rent

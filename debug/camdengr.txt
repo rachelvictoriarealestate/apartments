@@ -86,7 +86,7 @@ Carousel with 9 slides. Use left and right arrow keys to navigate.
 740 SqFt
 Available
 
-Tomorrow
+12/26/2026
 
 Starting Price
 
@@ -118,7 +118,35 @@ Last 1 Available!
 
 Starting Price
 
-$1,659
+$1,709
+
+See Inside
+See More
+2A
+2 Beds
+2 Baths
+1,011 SqFt
+Available
+
+12/26/2026
+
+Starting Price
+
+$1,779
+
+See Inside
+See More
+2B
+2 Beds
+2 Baths
+1,068 SqFt
+Available
+
+12/26/2026
+
+Starting Price
+
+$1,779
 
 See Inside
 See More
@@ -133,35 +161,7 @@ Last 1 Available!
 
 Starting Price
 
-$1,749
-
-See Inside
-See More
-2A
-2 Beds
-2 Baths
-1,011 SqFt
-Available
-
-Tomorrow
-
-Starting Price
-
-$1,779
-
-See Inside
-See More
-2B
-2 Beds
-2 Baths
-1,068 SqFt
-Only 2 Available!
-
-Tomorrow
-
-Starting Price
-
-$1,779
+$1,799
 
 See Inside
 See More
@@ -171,7 +171,7 @@ See More
 1,190 SqFt
 Last 1 Available!
 
-Tomorrow
+12/26/2026
 
 Starting Price
 
@@ -185,7 +185,7 @@ See More
 1,177 SqFt
 Last 1 Available!
 
-Tomorrow
+12/26/2026
 
 Starting Price
 
@@ -198,7 +198,7 @@ Two Private Patios/Balconies
 2 Beds
 2 Baths
 1,656 SqFt
-Last 1 Available!
+Only 2 Available!
 
 3/5/2027
 

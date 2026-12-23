@@ -23,9 +23,9 @@ Display By
 Qualification Requirements
 Virtual Community Tour
  
-8 AVAILABLE FLOOR PLANS
+7 AVAILABLE FLOOR PLANS
 
-Pricing updated: 12/22/2026 11:31 AM CT
+Pricing updated: 12/23/2026 9:31 AM CT
 
 LIST VIEW
 Sort By: 
@@ -33,17 +33,8 @@ Date Available
 Rent
 Square Footage
 Most Viewed
-Capital
-2 Bed  |   2 Bath  |   1048 Sq. Ft.
-35 recent views
- 
-DETAILS
-Rent starting at: $1,899
-Available Date: Now
-VIEW AVAILABLE APARTMENTS (1)
 Greenbelt
 2 Bed  |   2 Bath  |   1036 Sq. Ft.
-22 recent views
  
 DETAILS
 Rent starting at: $1,959
@@ -51,7 +42,6 @@ Available Date: 12/30/2026
 VIEW AVAILABLE APARTMENTS (2)
 Senator
 2 Bed  |   2 Bath  |   953 Sq. Ft.
-28 recent views
  
 DETAILS
 Rent starting at: $1,679
@@ -59,7 +49,6 @@ Available Date: 1/16/2027
 VIEW AVAILABLE APARTMENTS (2)
 Mesquite
 1 Bed  |   1 Bath  |   738 Sq. Ft.
-36 recent views
  
 DETAILS
 Rent starting at: $1,592
@@ -67,7 +56,6 @@ Available Date: 1/23/2027
 VIEW AVAILABLE APARTMENTS (2)
 Governor
 1 Bed  |   1.5 Bath  |   800 Sq. Ft.
-20 recent views
  
 DETAILS
 Rent starting at: $1,718
@@ -75,7 +63,6 @@ Available Date: 1/23/2027
 VIEW AVAILABLE APARTMENTS (1)
 Tumbleweed
 2 Bed  |   1 Bath  |   847 Sq. Ft.
-9 recent views
  
 DETAILS
 Rent starting at: $1,731
@@ -83,7 +70,6 @@ Available Date: 2/13/2027
 VIEW AVAILABLE APARTMENTS (1)
 Legislator
 2 Bed  |   2 Bath  |   907 Sq. Ft.
-8 recent views
  
 DETAILS
 Rent starting at: $1,721
@@ -91,7 +77,6 @@ Available Date: 2/13/2027
 VIEW AVAILABLE APARTMENTS (3)
 Bluebonnet
 1 Bed  |   1.5 Bath  |   792 Sq. Ft.
-7 recent views
  
 DETAILS
 Rent starting at: $1,759
@@ -101,6 +86,10 @@ Currently Unavailable Floor Plans
 Sorry, but these floor plans are currently unavailable. Join the waitlist to be notified when they become available.
 Lonestar
 1 Bed  |   1 Bath  |   625 Sq. Ft.
+ 
+ALERT ME WHEN AVAILABLE
+Capital
+2 Bed  |   2 Bath  |   1048 Sq. Ft.
  
 ALERT ME WHEN AVAILABLE
 Apartments for Every Lifestyle

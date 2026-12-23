@@ -81,7 +81,7 @@ Unit 1626
 
 16
 
-15 mo
+12 mo
 
 $1,266
 
@@ -95,13 +95,13 @@ Unit 2127
 
 21
 
-13 mo
+12 mo
 
 $1,266
 
 $1,205
 
-February 25th, 2027
+February 27th, 2027
 View details
 , Unit 2127
 
@@ -147,11 +147,25 @@ Now
 View details
 , Unit 3512
 
+Unit 1616
+
+16
+
+14 mo
+
+$1,313
+
+$1,252
+
+Now
+View details
+, Unit 1616
+
 Unit 3913
 
 39
 
-15 mo
+12 mo
 
 $1,316
 
@@ -160,20 +174,6 @@ $1,255
 February 10th, 2027
 View details
 , Unit 3913
-
-Unit 1616
-
-16
-
-15 mo
-
-$1,318
-
-$1,257
-
-Now
-View details
-, Unit 1616
 
 Unit 1617
 
@@ -193,7 +193,7 @@ Unit 0617
 
 6
 
-15 mo
+12 mo
 
 $1,416
 
@@ -207,11 +207,11 @@ Unit 1917
 
 19
 
-12 mo
+14 mo
 
-$1,446
+$1,449
 
-$1,385
+$1,388
 
 January 31st, 2027
 View details
@@ -227,9 +227,9 @@ A2
 788 sq. ft.
 
 Total from
-$1,211
+$1,214
 
-Base rent from $1,150
+Base rent from $1,153
 
 Unit | Building
 
@@ -245,11 +245,11 @@ Unit 3021
 
 30
 
-12 mo
+13 mo
 
-$1,211
+$1,214
 
-$1,150
+$1,153
 
 January 17th, 2027
 View details
@@ -259,25 +259,39 @@ Unit 0224
 
 2
 
-12 mo
+14 mo
 
-$1,221
+$1,224
 
-$1,160
+$1,163
 
 January 27th, 2027
 View details
 , Unit 0224
 
-Unit 2531
+Unit 4032
 
-25
+40
 
 12 mo
 
 $1,236
 
 $1,175
+
+March 7th, 2027
+View details
+, Unit 4032
+
+Unit 2531
+
+25
+
+15 mo
+
+$1,241
+
+$1,180
 
 January 27th, 2027
 View details
@@ -301,11 +315,11 @@ Unit 4014
 
 40
 
-12 mo
+13 mo
 
-$1,306
+$1,309
 
-$1,245
+$1,248
 
 January 16th, 2027
 View details
@@ -315,35 +329,21 @@ Unit 2512
 
 25
 
-12 mo
+13 mo
 
-$1,306
+$1,329
 
-$1,245
+$1,268
 
 January 2nd, 2027
 View details
 , Unit 2512
 
-Unit 4012
-
-40
-
-12 mo
-
-$1,386
-
-$1,325
-
-Now
-View details
-, Unit 4012
-
 Unit 2214
 
 22
 
-15 mo
+12 mo
 
 $1,456
 
@@ -363,9 +363,9 @@ A1
 692 sq. ft.
 
 Total from
-$1,496
+$1,495
 
-Base rent from $1,435
+Base rent from $1,434
 
 Unit | Building
 
@@ -383,13 +383,27 @@ Unit 1322
 
 12 mo
 
-$1,496
+$1,495
 
-$1,435
+$1,434
 
 Now
 View details
 , Unit 1322
+
+Unit 2033
+
+20
+
+12 mo
+
+$1,497
+
+$1,436
+
+March 17th, 2027
+View details
+, Unit 2033
 
 Unit 0537
 
@@ -397,9 +411,9 @@ Unit 0537
 
 12 mo
 
-$1,536
+$1,535
 
-$1,475
+$1,474
 
 Now
 View details
@@ -411,9 +425,9 @@ Unit 3213
 
 12 mo
 
-$1,575
+$1,574
 
-$1,514
+$1,513
 
 Now
 View details
@@ -423,30 +437,44 @@ Unit 0513
 
 5
 
-12 mo
+13 mo
 
-$1,600
+$1,623
 
-$1,539
+$1,562
 
 January 10th, 2027
 View details
 , Unit 0513
 
+Unit 2016
+
+20
+
+12 mo
+
+$1,702
+
+$1,641
+
+February 28th, 2027
+View details
+, Unit 2016
+
 Unit 1317
 
 13
 
-12 mo
+13 mo
 
-$1,728
+$1,731
 
-$1,667
+$1,670
 
 January 24th, 2027
 View details
 , Unit 1317
-Show 5 available
+Show 7 available
 
 B2
 
@@ -583,6 +611,20 @@ Now
 View details
 , Unit 0135
 
+Unit 1215
+
+12
+
+12 mo
+
+$1,796
+
+$1,735
+
+Now
+View details
+, Unit 1215
+
 Unit 1914
 
 19
@@ -596,20 +638,6 @@ $1,738
 Now
 View details
 , Unit 1914
-
-Unit 1215
-
-12
-
-12 mo
-
-$1,801
-
-$1,740
-
-Now
-View details
-, Unit 1215
 
 Unit 1911
 
@@ -653,7 +681,7 @@ Unit 1034
 
 10
 
-15 mo
+12 mo
 
 $1,774
 
@@ -667,11 +695,11 @@ Unit 1311
 
 13
 
-13 mo
+14 mo
 
-$1,864
+$1,868
 
-$1,803
+$1,807
 
 Now
 View details
@@ -681,7 +709,7 @@ Unit 1015
 
 10
 
-13 mo
+12 mo
 
 $2,044
 
@@ -700,9 +728,9 @@ B1
 1054 sq. ft.
 
 Total from
-$1,846
+$1,851
 
-Base rent from $1,785
+Base rent from $1,790
 
 Unit | Building
 
@@ -713,20 +741,6 @@ Total
 Base Rent
 
 Available
-
-Unit 0732
-
-7
-
-15 mo
-
-$1,846
-
-$1,785
-
-January 25th, 2027
-View details
-, Unit 0732
 
 Unit 2922
 
@@ -755,6 +769,20 @@ $1,800
 January 20th, 2027
 View details
 , Unit 1131
+
+Unit 0732
+
+7
+
+15 mo
+
+$1,861
+
+$1,800
+
+January 28th, 2027
+View details
+, Unit 0732
 
 Unit 0821
 
@@ -790,9 +818,9 @@ Unit 1412
 
 12 mo
 
-$1,971
+$1,965
 
-$1,910
+$1,904
 
 Now
 View details
@@ -884,11 +912,11 @@ Unit 2713
 
 13 mo
 
-$2,527
+$2,542
 
-$2,466
+$2,481
 
-February 24th, 2027
+February 26th, 2027
 View details
 , Unit 2713
 Show 5 available
@@ -976,7 +1004,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-10:00am - 6:00pm
+9:00am - 6:00pm
 
 Costs and pricing
 
@@ -1108,6 +1136,81 @@ Submit
 
 By clicking "Submit," you consent to receive email communications from Greystar solely in connection with your inquiry and the specific property you have expressed interest in. You confirm that the contact information provided is your own. Your information will be processed in accordance with our Global Privacy Policy. You may unsubscribe from these communications at any time by clicking the unsubscribe link or replying "unsubscribe" to any message.
 
+Similar communities
+
+Similar communities
+
+You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
+
+Anthem at Ledge Stone
+383 Rocky Ridge Trail, Austin, TX 78737
+
+17 month lease from
+$1,256
+
+Base rent from $1,146
+
+Alexan Garza Ranch
+4009 Sabio Drive, Austin, TX 78749
+
+15 month lease from
+$1,382
+
+Base rent from $1,321
+
+Jovie Belterra
+167 Hargraves Dr, Austin, TX 78737
+
+14 month lease from
+$1,807
+
+Base rent from $1,699
+
+New Listing
+Sonora Apartments & Homes
+8350 W US HWY 290, Austin, TX 78736
+
+Contact the community for more information on price and availability
+
+New Listing
+The Bouldin
+1401 South Lamar, Austin, TX 78704
+
+12 month lease from
+$2,420
+
+Base rent from $2,251
+
+Lux Living
+Onyx 183
+6800 McNeil Drive, Austin, TX 78729
+
+13 month lease from
+$1,162
+
+Base rent from $1,136
+
+New Listing
+FLATIRON Domain
+10727 Domain Dr., Austin, TX 78758
+
+15 month lease from
+$1,330
+
+Base rent from $1,194
+
+Lux Living
+Prospect
+122 Sheraton Ave, Austin, TX 78745
+
+12 month lease from
+$1,078
+
+Base rent from $995
+
+Move In Specials
+1 of 7
+Search Greystar Communities
 Find a rental
 Search for homes
 Homes to rent

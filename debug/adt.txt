@@ -26,7 +26,7 @@ Pricing
 Move-in
 Floors
 
-1 of 4 units
+1 of 3 units
 
 1Total Monthly Price reflects pricing for the lowest monthly rent offered of an available unit over the next 60 days at the community regardless of the number of bedrooms PLUS all required mandatory monthly fees. Excludes variable or usage-based fees and required charges due at or prior to move-in or at move-out as well as any user-selected optional fees or programs.
 
@@ -46,7 +46,7 @@ P1
 4
 0 UNITS
 5
-1 UNIT
+0 UNITS
 6
 1 UNIT
 7

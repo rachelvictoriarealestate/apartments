@@ -62,7 +62,7 @@ Floor
 0 avail
 Floor
 11
-1 avail
+0 avail
 Floor
 12
 1 avail
@@ -74,7 +74,7 @@ Floor
 3 avail
 Floor
 16
-1 avail
+2 avail
 Floor
 17
 0 avail
@@ -230,7 +230,7 @@ Lease Violation Fee
 Non-Sufficient Funds Fee	$30.00	Per Occurrence	Situational
 Transfer Fee 
 	$2,000.00	Per Occurrence	Situational
-Date of Issuance: 12/22/2026
+Date of Issuance: 12/23/2026
 Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
  Download PDF
 Alexan Waterloo
@@ -2424,7 +2424,7 @@ B0
 2 bed
 2 bath
 1315 sq. ft.
-Only 1 left!
+Only 2 left!
 $3,212.75 - $3,242.75 /mo*
 18 months
 $3,002 Base Rent
@@ -2542,6 +2542,14 @@ $3,212.75 - $3,242.75 /mo*
 18 months
 $3,002 Base Rent
 Available Jan 28
+#1608
+Building 1
+Floor 16
+1315 sq. ft.
+$3,212.75 - $3,242.75 /mo*
+18 months
+$3,002 Base Rent
+Available Feb 10
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
 Designed for modern luxury.

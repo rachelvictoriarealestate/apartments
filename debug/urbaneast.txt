@@ -81,7 +81,7 @@ Find out if you qualify
 
 $1,212.37 - $1,515.37 /mo*
 
-Only 3 Left!
+Only 2 Left!
 
 12 months$1,095 - $1,398 Base Rent
 * Total Monthly Leasing Price
@@ -113,9 +113,6 @@ A2 Affordable
 Find out if you qualify
 
 $1,436.37 - $1,486.37 /mo*
-
-Only 3 Left!
-
 12 months$1,319 - $1,369 Base Rent
 * Total Monthly Leasing Price
 
@@ -556,7 +553,7 @@ A1 Affordable
 1 bath
 661 - 737 sq. ft.
 Find out if you qualify
-Only 3 Left!
+Only 2 Left!
 $1,212.37 - $1,515.37 /mo*
 12 months
 $1,095 - $1,398 Base Rent
@@ -574,14 +571,6 @@ $1,212.37 /mo*
 12 months
 $1,095 Base Rent
 Available Feb 21
-#2218
-Building 2
-Floor 2
-690 sq. ft.
-$1,311.37 /mo*
-12 months
-$1,194 Base Rent
-Available Now
 #1518
 Building 3
 Floor 5
@@ -1001,7 +990,6 @@ A2 Affordable
 1 bath
 710 sq. ft.
 Find out if you qualify
-Only 3 Left!
 $1,436.37 - $1,486.37 /mo*
 12 months
 $1,319 - $1,369 Base Rent
@@ -1012,6 +1000,14 @@ Find Out If You Qualify
 Book a Tour
 Check Availability
 #2117
+Building 2
+Floor 1
+698 sq. ft.
+$1,436.37 /mo*
+12 months
+$1,319 Base Rent
+Available Now
+#2121
 Building 2
 Floor 1
 698 sq. ft.
@@ -1228,14 +1224,6 @@ $1,436.37 /mo*
 13 months
 $1,319 Base Rent
 Available Jan 15
-#1413
-Building 3
-Floor 4
-760 sq. ft.
-$1,446.37 /mo*
-13 months
-$1,329 Base Rent
-Available Jan 28
 #1137
 Building 3
 Floor 1

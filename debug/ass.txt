@@ -60,10 +60,10 @@ ft2
 Ground Floor, Large entry closet
 
 Total monthly price 1
-$2,129
+$2,140
 .50
 /mo
-$2,127 Base rent
+$2,138 Base rent
 Available 02/27/2027
 Virtual Tour
 Get Pricing
@@ -80,10 +80,10 @@ ft2
 Fenced Yard, Ground Floor, Large entry closet
 
 Total monthly price 1
-$2,329
+$2,340
 .50
 /mo
-$2,327 Base rent
+$2,338 Base rent
 Available 03/06/2027
 Virtual Tour
 Get Pricing
@@ -100,10 +100,10 @@ ft2
 Fenced Yard, Ground Floor, Large entry closet
 
 Total monthly price 1
-$2,329
+$2,340
 .50
 /mo
-$2,327 Base rent
+$2,338 Base rent
 Available 01/23/2027
 Virtual Tour
 Get Pricing
@@ -179,7 +179,7 @@ Accessibility
 Website Terms & Conditions
 Leasing Promotion Terms & Conditions
 Privacy Policy
-Do Not Sell or Share My Personal Information
+Cookie Settings
 
 Studio–3 Bedroom Floor Plans in East Riverside, Austin, TX | AMLI South Shore
 

@@ -27,7 +27,7 @@ Move-in
 Features
 Floors
 
-1 of 7 units
+1 of 6 units
 
 1Total Monthly Price reflects pricing for the lowest monthly rent offered of an available unit over the next 60 days at the community regardless of the number of bedrooms PLUS all required mandatory monthly fees. Excludes variable or usage-based fees and required charges due at or prior to move-in or at move-out as well as any user-selected optional fees or programs.
 
@@ -42,7 +42,7 @@ Lower Level
 2
 1 UNIT
 3
-4 UNITS
+3 UNITS
 4
 0 UNITS
 2 Bedrooms
@@ -60,10 +60,10 @@ Lower Level
 Balcony, Larger primary bedroom, Garden tub in secondary bath, Garden tub in primary bath, Sound dampening windows
 
 Total monthly price 1
-$2,771
+$2,776
 .50
 /mo
-$2,769 Base rent
+$2,774 Base rent
 Available 03/13/2027
 Virtual Tour
 Get Pricing
@@ -137,7 +137,7 @@ Accessibility
 Website Terms & Conditions
 Leasing Promotion Terms & Conditions
 Privacy Policy
-Do Not Sell or Share My Personal Information
+Cookie Settings
 
 Studio–2 Bedroom Floor Plans in Downtown Austin TX | AMLI 300
 

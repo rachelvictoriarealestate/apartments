@@ -26,6 +26,18 @@ For full transparency, the Costs Overview section at the bottom of this page lis
 
 Clarity. Confidence. Convenience. Move forward with ease – and find the home that fits.
 
+Property fee Calculator Modal Opened
+Your Total Leasing Price, Made Simple.
+
+Budgeting for your new home should feel simple and stress-free. That’s why Windsor is committed to displaying the Total Monthly Leasing Price: a clear snapshot of your rent plus all fixed, required fees in one straightforward number.
+
+Want to personalize your estimate? Tap the calculator icon to explore what your monthly price would look like with your preferred options.
+
+For complete transparency, you’ll also find a full list of potential resident fees at the bottom of this page.
+
+Clarity. Confidence. Convenience. Move forward with ease – and find the home that fits.
+
+LET’S GO!
 SCHEDULE A TOUR
 CONTACT US
 Beds
@@ -44,9 +56,9 @@ B1R
 2 Bath
 1,374 ft2
 Avail. Now
-$4,141.14
+$4,133.14
 /mo
-$3,803 Base Rent
+$3,795 Base Rent
 14 Mo.
 1404
 B1R
@@ -54,9 +66,9 @@ B1R
 2 Bath
 1,374 ft2
 Avail. Now
-$4,341.14
+$4,333.14
 /mo
-$4,003 Base Rent
+$3,995 Base Rent
 14 Mo.
 711
 B2F
@@ -64,9 +76,9 @@ B2F
 2 Bath
 1,400 ft2
 Avail. Now
-$4,736.14
+$4,728.14
 /mo
-$4,398 Base Rent
+$4,390 Base Rent
 14 Mo.
 1208
 B1R
@@ -74,9 +86,9 @@ B1R
 2 Bath
 1,374 ft2
 Avail. Now
-$3,941.14
+$3,933.14
 /mo
-$3,603 Base Rent
+$3,595 Base Rent
 14 Mo.
 910
 A1D
@@ -94,9 +106,9 @@ B1R
 2 Bath
 1,374 ft2
 Avail. Now
-$4,171.14
+$4,163.14
 /mo
-$3,833 Base Rent
+$3,825 Base Rent
 14 Mo.
 2104
 B1R
@@ -104,9 +116,9 @@ B1R
 2 Bath
 1,374 ft2
 Avail. Jan 04
-$4,291.14
+$4,283.14
 /mo
-$3,953 Base Rent
+$3,945 Base Rent
 13 Mo.
 2105
 A1D
@@ -485,7 +497,7 @@ Required
 No
 Costs overview footnotes
 
-Date: December 24, 2026
+Date: December 25, 2026
 
 All pricing set forth above is current, but is subject to change at any time prior to submitting your application. You may be required to pay a security deposit and/or a credit risk premium, the amount of which may vary based on your credit and lease/mortgage history (and other criteria), but will not exceed any legal maximum. Some charges may not apply to affordable housing units. Contact us with any questions and/or request a copy of the lease and any applicable addenda before submitting your application.
 

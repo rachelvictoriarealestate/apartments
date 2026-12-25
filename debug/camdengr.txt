@@ -86,7 +86,7 @@ Carousel with 9 slides. Use left and right arrow keys to navigate.
 740 SqFt
 Available
 
-12/26/2026
+Tomorrow
 
 Starting Price
 
@@ -114,11 +114,11 @@ See More
 861 SqFt
 Last 1 Available!
 
-12/26/2026
+Tomorrow
 
 Starting Price
 
-$1,759
+$1,789
 
 See Inside
 See More
@@ -128,7 +128,7 @@ See More
 1,011 SqFt
 Available
 
-12/26/2026
+Tomorrow
 
 Starting Price
 
@@ -142,7 +142,7 @@ See More
 1,068 SqFt
 Available
 
-12/26/2026
+Tomorrow
 
 Starting Price
 
@@ -161,7 +161,7 @@ Last 1 Available!
 
 Starting Price
 
-$1,849
+$1,879
 
 See Inside
 See More
@@ -171,11 +171,11 @@ See More
 1,190 SqFt
 Last 1 Available!
 
-12/26/2026
+Tomorrow
 
 Starting Price
 
-$2,149
+$2,109
 
 See Inside
 See More
@@ -185,11 +185,11 @@ See More
 1,177 SqFt
 Last 1 Available!
 
-12/26/2026
+Tomorrow
 
 Starting Price
 
-$2,279
+$2,229
 
 See Inside
 See More

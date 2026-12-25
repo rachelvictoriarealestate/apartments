@@ -289,7 +289,7 @@ Utility - Vacant Cost Recovery
 	Usage-Based (Utilities)	Per Occurrence	Per Occurrence	Situational
 Utility - Vacant Processing Fee 
 	$50.00	Per Occurrence	Per Occurrence	Situational
-Date of Issuance: 12/24/2026
+Date of Issuance: 12/25/2026
 All fees paid to property unless indicated by ⮂ symbol. Unless a fee is explicitly identified as refundable, all fees are non-refundable. Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
 Price varies based on floor plan type/size. ↩
 Price varies based on floor plan type/size, Fee does not apply to affordable units. ↩
@@ -582,6 +582,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -997,6 +999,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -1448,6 +1452,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -1844,6 +1850,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -2254,6 +2262,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -2663,6 +2673,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -3093,6 +3105,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -3539,6 +3553,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -3948,6 +3964,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -4357,6 +4375,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -4552,9 +4572,9 @@ B1
 2 bath
 1169 sq. ft.
 Only 2 left!
-$5,400.52 - $5,625.52 /mo*
+$5,463.52 - $5,688.52 /mo*
 18 months
-$5,143 - $5,243 Base Rent
+$5,206 - $5,306 Base Rent
 2D
 3D
 Book a Tour
@@ -4656,16 +4676,16 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #3102
 Floor 31
 1169 sq. ft.
-$5,500.52 - $5,625.52 /mo*
+$5,563.52 - $5,688.52 /mo*
 18 months
-$5,243 Base Rent
+$5,306 Base Rent
 Available Now
 #2702
 Floor 27
 1169 sq. ft.
-$5,400.52 - $5,525.52 /mo*
+$5,463.52 - $5,588.52 /mo*
 18 months
-$5,143 Base Rent
+$5,206 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -4759,6 +4779,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -4954,9 +4976,9 @@ B2
 2 bath
 1257 sq. ft.
 Only 1 left!
-$6,435.52 - $6,560.52 /mo*
+$6,498.52 - $6,623.52 /mo*
 18 months
-$6,178 Base Rent
+$6,241 Base Rent
 2D
 3D
 Book a Tour
@@ -5058,9 +5080,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #1715
 Floor 17
 1257 sq. ft.
-$6,435.52 - $6,560.52 /mo*
+$6,498.52 - $6,623.52 /mo*
 18 months
-$6,178 Base Rent
+$6,241 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -5154,6 +5176,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -5348,9 +5372,9 @@ B4
 2 bed
 2 bath
 1405 sq. ft.
-$7,300.52 - $7,575.52 /mo*
+$7,363.52 - $7,638.52 /mo*
 18 months
-$7,043 - $7,193 Base Rent
+$7,106 - $7,256 Base Rent
 2D
 3D
 Book a Tour
@@ -5452,30 +5476,30 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #3701
 Floor 37
 1405 sq. ft.
-$7,400.52 - $7,525.52 /mo*
+$7,463.52 - $7,588.52 /mo*
 18 months
-$7,143 Base Rent
+$7,206 Base Rent
 Available Now
 #3601
 Floor 36
 1405 sq. ft.
-$7,300.52 - $7,425.52 /mo*
+$7,363.52 - $7,488.52 /mo*
 18 months
-$7,043 Base Rent
+$7,106 Base Rent
 Available Now
 #3801
 Floor 38
 1405 sq. ft.
-$7,350.52 - $7,475.52 /mo*
+$7,413.52 - $7,538.52 /mo*
 18 months
-$7,093 Base Rent
+$7,156 Base Rent
 Available Now
 #3901
 Floor 39
 1405 sq. ft.
-$7,450.52 - $7,575.52 /mo*
+$7,513.52 - $7,638.52 /mo*
 18 months
-$7,193 Base Rent
+$7,256 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -5569,6 +5593,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -5764,9 +5790,9 @@ B5
 2 bath
 1539 sq. ft.
 Only 2 left!
-$9,657.52 - $10,182.52 /mo*
+$9,720.52 - $10,245.52 /mo*
 18 months
-$9,400 - $9,800 Base Rent
+$9,463 - $9,863 Base Rent
 2D
 3D
 Book a Tour
@@ -5868,16 +5894,16 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #3516
 Floor 35
 1539 sq. ft.
-$10,057.52 - $10,182.52 /mo*
+$10,120.52 - $10,245.52 /mo*
 18 months
-$9,800 Base Rent
+$9,863 Base Rent
 Available Feb 09
 #3016
 Floor 30
 1539 sq. ft.
-$9,657.52 - $9,782.52 /mo*
+$9,720.52 - $9,845.52 /mo*
 18 months
-$9,400 Base Rent
+$9,463 Base Rent
 Available Mar 02
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -5971,6 +5997,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -6166,9 +6194,9 @@ B6
 2.5 bath
 1552 sq. ft.
 Only 3 left!
-$9,295.52 - $9,520.52 /mo*
+$8,658.52 - $8,883.52 /mo*
 18 months
-$9,038 - $9,138 Base Rent
+$8,401 - $8,501 Base Rent
 2D
 3D
 Book a Tour
@@ -6270,23 +6298,23 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #3711
 Floor 37
 1552 sq. ft.
-$9,345.52 - $9,470.52 /mo*
+$8,708.52 - $8,833.52 /mo*
 18 months
-$9,088 Base Rent
+$8,451 Base Rent
 Available Now
 #3811
 Floor 38
 1552 sq. ft.
-$9,295.52 - $9,420.52 /mo*
+$8,658.52 - $8,783.52 /mo*
 18 months
-$9,038 Base Rent
+$8,401 Base Rent
 Available Now
 #3911
 Floor 39
 1552 sq. ft.
-$9,395.52 - $9,520.52 /mo*
+$8,758.52 - $8,883.52 /mo*
 18 months
-$9,138 Base Rent
+$8,501 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -6380,6 +6408,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -6830,6 +6860,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -7026,9 +7058,9 @@ B1 Penthouse
 Penthouse
 1574 sq. ft.
 Only 1 left!
-$10,047.52 - $10,172.52 /mo*
+$5,888.52 - $6,013.52 /mo*
 18 months
-$9,790 Base Rent
+$5,631 Base Rent
 2D
 3D
 Book a Tour
@@ -7130,9 +7162,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #4105
 Floor 41
 1574 sq. ft.
-$10,047.52 - $10,172.52 /mo*
+$5,888.52 - $6,013.52 /mo*
 18 months
-$9,790 Base Rent
+$5,631 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -7226,6 +7258,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -7422,9 +7456,9 @@ B2 Penthouse
 Penthouse
 1945 sq. ft.
 Only 1 left!
-$12,867.52 - $12,992.52 /mo*
+$12,230.52 - $12,355.52 /mo*
 18 months
-$12,610 Base Rent
+$11,973 Base Rent
 2D
 3D
 Book a Tour
@@ -7526,9 +7560,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #4001
 Floor 40
 1945 sq. ft.
-$12,867.52 - $12,992.52 /mo*
+$12,230.52 - $12,355.52 /mo*
 18 months
-$12,610 Base Rent
+$11,973 Base Rent
 Available Jan 21
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -7622,6 +7656,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -7818,9 +7854,9 @@ B4 Penthouse
 Penthouse
 2409 sq. ft.
 Only 2 left!
-$16,167.52 - $16,342.52 /mo*
+$15,530.52 - $15,705.52 /mo*
 18 months
-$15,910 - $15,960 Base Rent
+$15,273 - $15,323 Base Rent
 2D
 3D
 Book a Tour
@@ -7922,16 +7958,16 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 #4006
 Floor 40
 2409 sq. ft.
-$16,167.52 - $16,292.52 /mo*
+$15,530.52 - $15,655.52 /mo*
 18 months
-$15,910 Base Rent
+$15,273 Base Rent
 Available Now
 #4206
 Floor 42
 2409 sq. ft.
-$16,217.52 - $16,342.52 /mo*
+$15,580.52 - $15,705.52 /mo*
 18 months
-$15,960 Base Rent
+$15,323 Base Rent
 Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
@@ -8025,6 +8061,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -8421,6 +8459,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon
@@ -8827,6 +8867,8 @@ Fri
 22
 Sat
 23
+Sun
+24
 December
 Sun
 Mon

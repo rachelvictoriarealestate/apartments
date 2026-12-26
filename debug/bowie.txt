@@ -58,7 +58,7 @@ Floor
 0 avail
 Floor
 19
-4 avail
+5 avail
 Floor
 20
 5 avail
@@ -585,7 +585,7 @@ Lease Now
 Floor 20
 1353 sq. ft.
 Starting at $4,241
-Available Dec 26
+Available Now
 View on Map
 Lease Now
 Floorplans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Please see a representative for details.
@@ -1524,7 +1524,7 @@ Lease Now
 Floor 14
 1148 sq. ft.
 Starting at $3,783
-Available Dec 26
+Available Now
 View on Map
 Lease Now
 #1903

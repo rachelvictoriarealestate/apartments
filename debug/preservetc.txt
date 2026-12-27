@@ -457,9 +457,9 @@ B2
 1062 sq. ft.
 
 Total from
-$1,700
+$1,701
 
-Base rent from $1,639
+Base rent from $1,640
 
 Unit | Building
 
@@ -470,20 +470,6 @@ Total
 Base Rent
 
 Available
-
-Unit 0625
-
-6
-
-12 mo
-
-$1,700
-
-$1,639
-
-Now
-View details
-, Unit 0625
 
 Unit 2124
 
@@ -498,6 +484,20 @@ $1,640
 February 14th, 2027
 View details
 , Unit 2124
+
+Unit 0625
+
+6
+
+13 mo
+
+$1,704
+
+$1,643
+
+Now
+View details
+, Unit 0625
 
 Unit 3531
 
@@ -517,11 +517,11 @@ Unit 0125
 
 1
 
-12 mo
+13 mo
 
-$1,715
+$1,719
 
-$1,654
+$1,658
 
 Now
 View details
@@ -541,20 +541,6 @@ January 28th, 2027
 View details
 , Unit 3928
 
-Unit 1928
-
-19
-
-12 mo
-
-$1,730
-
-$1,669
-
-Now
-View details
-, Unit 1928
-
 Unit 0131
 
 1
@@ -569,15 +555,29 @@ January 10th, 2027
 View details
 , Unit 0131
 
+Unit 1928
+
+19
+
+13 mo
+
+$1,734
+
+$1,673
+
+Now
+View details
+, Unit 1928
+
 Unit 0135
 
 1
 
-12 mo
+13 mo
 
-$1,757
+$1,755
 
-$1,696
+$1,694
 
 Now
 View details
@@ -587,11 +587,11 @@ Unit 1215
 
 12
 
-12 mo
+13 mo
 
-$1,782
+$1,783
 
-$1,721
+$1,722
 
 Now
 View details
@@ -603,9 +603,9 @@ Unit 1914
 
 12 mo
 
-$1,799
+$1,804
 
-$1,738
+$1,743
 
 Now
 View details
@@ -617,9 +617,9 @@ Unit 1911
 
 12 mo
 
-$1,811
+$1,816
 
-$1,750
+$1,755
 
 Now
 View details
@@ -790,9 +790,9 @@ Unit 1412
 
 12 mo
 
-$1,952
+$1,957
 
-$1,891
+$1,896
 
 Now
 View details
@@ -962,7 +962,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-10:00am - 5:00pm
+Closed
 
 Costs and pricing
 

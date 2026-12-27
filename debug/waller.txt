@@ -286,9 +286,9 @@ T-10
 510 sq. ft.
 
 Total from
-$2,248
+$2,344
 
-Base rent from $2,043
+Base rent from $2,139
 
 Unit | Building
 
@@ -299,20 +299,6 @@ Total
 Base Rent
 
 Available
-
-Unit 710
-
-1
-
-13 mo
-
-$2,248
-
-$2,043
-
-Now
-View details
-, Unit 710
 
 Unit 1010
 
@@ -467,7 +453,7 @@ $2,265
 February 8th, 2027
 View details
 , Unit 1410
-Show 12 available
+Show 11 available
 
 T-03
 
@@ -1392,7 +1378,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-10:00am - 5:00pm
+1:00pm - 5:00pm
 
 Costs and pricing
 

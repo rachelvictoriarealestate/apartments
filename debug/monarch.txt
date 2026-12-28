@@ -56,9 +56,9 @@ B1R
 2 Bath
 1,374 ft2
 Avail. Now
-$4,118.14
+$4,112.14
 /mo
-$3,780 Base Rent
+$3,774 Base Rent
 14 Mo.
 1404
 B1R
@@ -66,9 +66,9 @@ B1R
 2 Bath
 1,374 ft2
 Avail. Now
-$4,318.14
+$4,312.14
 /mo
-$3,980 Base Rent
+$3,974 Base Rent
 14 Mo.
 711
 B2F
@@ -76,9 +76,9 @@ B2F
 2 Bath
 1,400 ft2
 Avail. Now
-$4,713.14
+$4,707.14
 /mo
-$4,375 Base Rent
+$4,369 Base Rent
 14 Mo.
 1208
 B1R
@@ -86,9 +86,9 @@ B1R
 2 Bath
 1,374 ft2
 Avail. Now
-$3,918.14
+$3,912.14
 /mo
-$3,580 Base Rent
+$3,574 Base Rent
 14 Mo.
 910
 A1D
@@ -106,9 +106,9 @@ B1R
 2 Bath
 1,374 ft2
 Avail. Now
-$4,148.14
+$4,142.14
 /mo
-$3,810 Base Rent
+$3,804 Base Rent
 14 Mo.
 2104
 B1R
@@ -116,9 +116,9 @@ B1R
 2 Bath
 1,374 ft2
 Avail. Jan 04
-$4,268.14
+$4,262.14
 /mo
-$3,930 Base Rent
+$3,924 Base Rent
 13 Mo.
 2105
 A1D
@@ -497,7 +497,7 @@ Required
 No
 Costs overview footnotes
 
-Date: December 27, 2026
+Date: December 28, 2026
 
 All pricing set forth above is current, but is subject to change at any time prior to submitting your application. You may be required to pay a security deposit and/or a credit risk premium, the amount of which may vary based on your credit and lease/mortgage history (and other criteria), but will not exceed any legal maximum. Some charges may not apply to affordable housing units. Contact us with any questions and/or request a copy of the lease and any applicable addenda before submitting your application.
 

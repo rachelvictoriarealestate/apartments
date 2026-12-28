@@ -1,10 +1,11 @@
 === LIST https://quincyatx.com/floorplans/
 Your Privacy Choices
 
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy.
+We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy. Please review your choices.
 
-I understand
-Press Alt+1 for screen-reader mode, Alt+0 to cancel
+Accept All
+Customize Settings
+Reject All
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
 Skip to main content
 Step into your new home today
@@ -93,7 +94,7 @@ Floor
 0 avail
 Floor
 22
-4 avail
+3 avail
 Floor
 23
 0 avail
@@ -132,8 +133,8 @@ Studio
 
 Floor Plan layout: S1
 
-$1,909 /mo*
-16 months$1,746 Base Rent
+$1,805 /mo*
+16 months$1,642 Base Rent
 
 S2
 
@@ -147,8 +148,8 @@ Studio
 
 Floor Plan layout: S2
 
-$2,095 /mo*
-15 months$1,932 Base Rent
+$1,991 /mo*
+15 months$1,828 Base Rent
 
 S1
 
@@ -162,8 +163,8 @@ Studio
 
 Floor Plan layout: S1
 
-$1,969 /mo*
-16 months$1,806 Base Rent
+$1,865 /mo*
+16 months$1,702 Base Rent
 
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 
@@ -235,7 +236,7 @@ Lease Violation Fee
 Non-Sufficient Funds Fee	$30.00	Per Occurrence	Situational
 Transfer Fee 
 	$500.00 - $2,000.00	Per Occurrence	Situational
-Date of Issuance: 12/27/2026
+Date of Issuance: 12/28/2026
 Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
  Download PDF
 The Quincy
@@ -317,9 +318,9 @@ Studio
 1 bath
 382 sq. ft.
 Only 2 left!
-$1,909 - $1,969 /mo*
+$1,805 - $1,865 /mo*
 16 months
-$1,746 - $1,806 Base Rent
+$1,642 - $1,702 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -427,17 +428,17 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 12
 382 sq. ft.
-$1,909 /mo*
+$1,805 /mo*
 16 months
-$1,746 Base Rent
+$1,642 Base Rent
 Available Now
 #1204
 Building 1
 Floor 12
 382 sq. ft.
-$1,969 /mo*
+$1,865 /mo*
 16 months
-$1,806 Base Rent
+$1,702 Base Rent
 Available Feb 07
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -472,8 +473,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -510,6 +509,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -561,10 +566,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -675,9 +680,9 @@ Studio
 1 bath
 415 sq. ft.
 Only 2 left!
-$2,095 - $2,444 /mo*
+$1,991 - $2,340 /mo*
 16 months
-$1,932 - $2,281 Base Rent
+$1,828 - $2,177 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -785,17 +790,17 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 12
 415 sq. ft.
-$2,095 /mo*
+$1,991 /mo*
 15 months
-$1,932 Base Rent
+$1,828 Base Rent
 Available Jan 15
 #3008
 Building 1
 Floor 30
 415 sq. ft.
-$2,444 /mo*
+$2,340 /mo*
 16 months
-$2,281 Base Rent
+$2,177 Base Rent
 Available Mar 10
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -830,8 +835,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -868,6 +871,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -919,10 +928,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -1033,9 +1042,9 @@ Studio
 1 bath
 519 sq. ft.
 Only 2 left!
-$2,401 - $2,804 /mo*
+$2,296 - $2,700 /mo*
 16 months
-$2,238 - $2,641 Base Rent
+$2,133 - $2,537 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -1143,17 +1152,17 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 30
 519 sq. ft.
-$2,804 /mo*
+$2,700 /mo*
 16 months
-$2,641 Base Rent
+$2,537 Base Rent
 Available Now
 #2603
 Building 1
 Floor 26
 519 sq. ft.
-$2,401 /mo*
+$2,296 /mo*
 15 months
-$2,238 Base Rent
+$2,133 Base Rent
 Available Jan 21
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -1188,8 +1197,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -1226,6 +1233,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -1277,10 +1290,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -1391,9 +1404,9 @@ Studio
 1 bath
 551 sq. ft.
 Only 1 left!
-$2,356 /mo*
+$2,252 /mo*
 15 months
-$2,193 Base Rent
+$2,089 Base Rent
 Virtual Tour
 PDF
 Schedule a Tour
@@ -1502,9 +1515,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 29
 551 sq. ft.
-$2,356 /mo*
+$2,252 /mo*
 15 months
-$2,193 Base Rent
+$2,089 Base Rent
 Available Jan 13
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -1539,8 +1552,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -1577,6 +1588,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -1628,10 +1645,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -1742,9 +1759,9 @@ A2C
 1 bath
 756 sq. ft.
 Only 1 left!
-$3,079 /mo*
+$2,931 /mo*
 16 months
-$2,916 Base Rent
+$2,768 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -1852,9 +1869,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 15
 756 sq. ft.
-$3,079 /mo*
+$2,931 /mo*
 16 months
-$2,916 Base Rent
+$2,768 Base Rent
 Available Now
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -1889,8 +1906,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -1927,6 +1942,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -1978,10 +1999,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -2262,8 +2283,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -2300,6 +2319,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -2351,10 +2376,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -2621,8 +2646,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -2659,6 +2682,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -2710,10 +2739,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -2988,8 +3017,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -3026,6 +3053,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -3077,10 +3110,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -3346,8 +3379,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -3384,6 +3415,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -3435,10 +3472,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -3696,8 +3733,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -3734,6 +3769,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -3785,10 +3826,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -4046,8 +4087,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -4084,6 +4123,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -4135,10 +4180,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -4248,10 +4293,10 @@ B3B
 2 bed
 2 bath
 1210 sq. ft.
-Only 2 left!
-$3,944 - $3,962 /mo*
+Only 1 left!
+$3,962 /mo*
 16 months
-$3,781 - $3,799 Base Rent
+$3,799 Base Rent
 Virtual Tour
 PDF
 Schedule a Tour
@@ -4356,14 +4401,6 @@ Message
 Submit
 Thank you, {first_name}!
 We got your message! Thanks for reaching out. You'll hear from us soon.
-#2210
-Building 1
-Floor 22
-1210 sq. ft.
-$3,944 /mo*
-16 months
-$3,781 Base Rent
-Available Now
 #2610
 Building 1
 Floor 26
@@ -4405,8 +4442,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -4443,6 +4478,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -4494,10 +4535,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -4755,8 +4796,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
 Thu
 7
 Fri
@@ -4793,6 +4832,12 @@ Sat
 23
 Sun
 24
+Mon
+25
+Tue
+26
+Wed
+27
 January
 Sun
 Mon
@@ -4844,10 +4889,10 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
+Thursday, January 7, 2027
 3:00 pm
+3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back

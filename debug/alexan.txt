@@ -1,10 +1,11 @@
 === LIST https://alexanwaterloo.com/floorplans/
 Your Privacy Choices
 
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy.
+We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy. Please review your choices.
 
-I understand
-Press Alt+1 for screen-reader mode, Alt+0 to cancel
+Accept All
+Customize Settings
+Reject All
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
 Skip to main content
 Home
@@ -230,7 +231,7 @@ Lease Violation Fee
 Non-Sufficient Funds Fee	$30.00	Per Occurrence	Situational
 Transfer Fee 
 	$2,000.00	Per Occurrence	Situational
-Date of Issuance: 12/27/2026
+Date of Issuance: 12/28/2026
 Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
  Download PDF
 Alexan Waterloo
@@ -304,9 +305,9 @@ E1
 Studio
 1 bath
 575 sq. ft.
-$2,354.75 - $2,513.75 /mo*
+$2,354.75 - $2,509.75 /mo*
 18 months
-$2,144 - $2,273 Base Rent
+$2,144 - $2,269 Base Rent
 PDF
 Book a Tour
 Check Availability
@@ -417,9 +418,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 24
 575 sq. ft.
-$2,483.75 - $2,513.75 /mo*
+$2,479.75 - $2,509.75 /mo*
 18 months
-$2,273 Base Rent
+$2,269 Base Rent
 Available Now
 #1211
 Building 1

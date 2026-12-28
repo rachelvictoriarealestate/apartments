@@ -509,25 +509,6 @@ Open Floor Plan Unit Virtual Tour
 Schedule A Tour
 Apply Now
 VIEW UNIT TOUR
-A6
-1 Bed
-1 Bath
-1,031 Sq. Ft.
-Waitlist
-STARTING FROM
-$4,130
-/month
-Join Waitlist
-A7
-1 Bed
-1 Bath
-1,009 Sq. Ft.
-Move-in Feb 3, 2027
-STARTING FROM
-$4,775
-/month
-1 unit
-View Floor Plan
 A4
 1 Bed
 1 Bath
@@ -538,6 +519,25 @@ $4,104
 /month
 2 units
 View Floor Plan
+A5
+1 Bed
+1 Bath
+994 Sq. Ft.
+Move-in Jan 30, 2027
+STARTING FROM
+$4,279
+/month
+1 unit
+View Floor Plan
+A6
+1 Bed
+1 Bath
+1,031 Sq. Ft.
+Waitlist
+STARTING FROM
+$4,130
+/month
+Join Waitlist
 More Floor Plans
 
 A NEW STANDARD OF ELEGANCE
@@ -994,6 +994,15 @@ Open Floor Plan Unit Video
 Open Floor Plan Unit Virtual Tour
 Schedule A Tour
 Apply Now
+A6
+1 Bed
+1 Bath
+1,031 Sq. Ft.
+Waitlist
+STARTING FROM
+$4,130
+/month
+Join Waitlist
 A4
 1 Bed
 1 Bath
@@ -1014,15 +1023,6 @@ $4,279
 /month
 1 unit
 View Floor Plan
-A6
-1 Bed
-1 Bath
-1,031 Sq. Ft.
-Waitlist
-STARTING FROM
-$4,130
-/month
-Join Waitlist
 More Floor Plans
 
 A NEW STANDARD OF ELEGANCE
@@ -1552,168 +1552,15 @@ STARTING FROM
 $15,815
 /month
 Join Waitlist
-B7
-2 Beds
-2 Baths
-1,607 Sq. Ft.
-Available now
-STARTING FROM
-$7,830
-/month
-Only 1 unit left
-View Floor Plan
-More Floor Plans
-
-A NEW STANDARD OF ELEGANCE
-
-Pet Policy
-Residents Portal
-OFFICE HOURS
-Monday – Friday: 9:00 AM – 6:00 PM
-Saturday: 10:00 AM – 6:00 PM
-Sunday: 12:00 PM – 5:00 PM
-CONTACT US
-(737) 339-8970
-415 Colorado St, Austin, Texas, 78701
-MANAGED BY RPM LIVING
-OWNED, DEVELOPED, & MANAGED BY: STONELAKE CAPITAL PARTNERS
-© 2026 415 COLORADO
-PRIVACY POLICY
-DISCLAIMER
-TERMS
-DISCLOSURE AND LICENSING
-We value your privacy
-
-This site uses cookies and similar technologies for essential functionality, analytics, and advertising.
-
-ACCEPT ALL
-MANAGE PREFERENCES
-
-Some third-party technologies may operate outside these controls. Learn more in our Cookie Policy.
-
-Set your cookie preferences
-Essential
-
-Required for core site functionality. These technologies are always active and cannot be disabled through these controls.
-
-Analytics
-
-Helps us understand how visitors use this site so we can measure performance and improve the experience.
-
-Personalized Ads
-
-Allows advertising technologies to measure campaign performance and, where enabled, provide more relevant ads based on browsing activity and interests.
-
-ACCEPT ALL
-REJECT NON-ESSENTIAL
-SAVE PREFERENCES
-
-About these controls: Your preferences apply to technologies managed through this site’s consent controls. Some third-party technologies may operate independently and may not be controlled by these settings. Learn more in our Cookie Policy.
-
-=== PLAN https://www.415colorado.com/floor-plan/b7-2/
-Skip to main content
-Skip to footer
-
-Now Open! Contact Us To Schedule Your Private Tour & Receive Up To 8 Weeks Free! View Details
-
-Now Open! Contact Us To Schedule Your Private Tour & Receive Up To 8 Weeks Free!
-
-*Lease Terms & Restrictions Apply. Call For More Details.
-
-SCHEDULE YOUR PRIVATE TOUR
-SKYLINE LIVING
-IN AUSTIN, TX
-(737) 339-8970
-SCHEDULE A TOUR
-All Floor Plans
-/
-B7
-Save
-B7
-2 Beds
-·
-2 Baths
-·
-1,607 Sq. Ft.
-·
-Available now
-Enlarge Floor Plan
-Apartment Map
-
-Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
-
-STARTING FROM
-$7,830
-/month
-Apply Now
-Schedule A Tour
-4312
-Available now
-STARTING FROM
-$7,830
-/month
-View Unit
-1 Unit Available
-1 of 1
-1 Available now
-Units
-MOVE-IN DATE
-SORT BY
-Default Order
-Default Order
-Price: Low To High
-Price: High To Low
-Available: Soonest
-1 Unit Available
-1 Available now
-UNIT
-4312
-STARTING FROM
-$7,830
-/month
-AVAILABILITY
-Available now
-BEDS
-2
-BATHS
-2
-SIZE
-1,607 Sq. Ft.
-Open Floor Plan Unit Special
-Open Property Apartment Map
-Open Floor Plan Unit Video
-Open Floor Plan Unit Virtual Tour
-Schedule A Tour
-Apply Now
-VIEW UNIT TOUR
-PH1
-2 Beds
-2 Baths
-1,588 Sq. Ft.
-Waitlist
-STARTING FROM
-$13,295
-/month
-Join Waitlist
-PH2
+B8
 2 Beds
 2.5 Baths
-1,916 Sq. Ft.
+1,899 Sq. Ft.
 Waitlist
 STARTING FROM
-$15,815
+$9,809
 /month
 Join Waitlist
-B5
-2 Beds
-2 Baths
-1,503 Sq. Ft.
-Available now
-STARTING FROM
-$7,439
-/month
-Only 1 unit left
-View Floor Plan
 More Floor Plans
 
 A NEW STANDARD OF ELEGANCE

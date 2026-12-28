@@ -200,57 +200,6 @@ View details
 , Unit 1429
 Show 10 available
 
-A1
-
-1 bed
-·
-1 bath
-·
-555 sq. ft.
-
-Total from
-$1,278
-
-Base rent from $1,225
-
-Unit | Building
-
-Lease
-
-Total
-
-Base Rent
-
-Available
-
-Unit 1019
-
-1
-
-12 mo
-
-$1,278
-
-$1,225
-
-January 23rd, 2027
-View details
-, Unit 1019
-
-Unit 1109
-
-1
-
-12 mo
-
-$1,428
-
-$1,375
-
-February 13th, 2027
-View details
-, Unit 1109
-
 A2
 
 1 bed
@@ -316,20 +265,6 @@ January 26th, 2027
 View details
 , Unit 1015
 
-Unit 2207
-
-2
-
-12 mo
-
-$1,428
-
-$1,375
-
-Now
-View details
-, Unit 2207
-
 Unit 1411
 
 1
@@ -357,7 +292,7 @@ $1,707
 February 16th, 2027
 View details
 , Unit 1304
-Show 6 available
+Show 5 available
 
 A3
 
@@ -396,18 +331,18 @@ January 9th, 2027
 View details
 , Unit 1101
 
-B1
+A1
 
-2 bed
+1 bed
 ·
-2 bath
+1 bath
 ·
-768 sq. ft.
+555 sq. ft.
 
 Total from
-$1,593
+$1,428
 
-Base rent from $1,540
+Base rent from $1,375
 
 Unit | Building
 
@@ -419,19 +354,56 @@ Base Rent
 
 Available
 
-Unit 1113
+Unit 1109
 
 1
 
 12 mo
 
-$1,593
+$1,428
 
-$1,540
+$1,375
 
-Now
+February 13th, 2027
 View details
-, Unit 1113
+, Unit 1109
+
+Unit 2301
+
+2
+
+12 mo
+
+$1,453
+
+$1,400
+
+March 6th, 2027
+View details
+, Unit 2301
+
+B1
+
+2 bed
+·
+2 bath
+·
+768 sq. ft.
+
+Total from
+$1,648
+
+Base rent from $1,595
+
+Unit | Building
+
+Lease
+
+Total
+
+Base Rent
+
+Available
 
 Unit 1323
 
@@ -488,7 +460,7 @@ $1,795
 January 22nd, 2027
 View details
 , Unit 2230
-Show 5 available
+Show 4 available
 
 B2
 
@@ -530,7 +502,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-Closed
+9:00am - 6:00pm
 
 Costs and pricing
 

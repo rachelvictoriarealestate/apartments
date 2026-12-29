@@ -107,15 +107,15 @@ Price Range
 All Filters
 Unit #03337
 Monthly price from
-$1,446
+$1,491
 including fees
 Details
-Base Rent: $1,343
+Base Rent: $1,388
 2 Beds
 1 Bath
 912 Sq. Ft.
 High-Speed WiFi
-Available Dec. 28, 2026
+Available Dec. 29, 2026
 Third Floor
 Amenities
 Washer and Dryer
@@ -123,15 +123,15 @@ Apply Now
 Rent Calc
 Unit #101027
 Monthly price from
-$2,016
+$1,991
 including fees
 Details
-Base Rent: $1,913
+Base Rent: $1,888
 3 Beds
 2 Baths
 1,352 Sq. Ft.
 High-Speed WiFi
-Available Dec. 28, 2026
+Available Dec. 29, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -139,15 +139,15 @@ Apply Now
 Rent Calc
 Unit #02212
 Monthly price from
-$1,506
+$1,521
 including fees
 Details
-Base Rent: $1,403
+Base Rent: $1,418
 1 Bed
 1 Bath
 838 Sq. Ft.
 High-Speed WiFi
-Available Dec. 28, 2026
+Available Dec. 29, 2026
 First Floor
 Amenities
 Pool Location
@@ -159,15 +159,15 @@ Rent Calc
 Unit #08821
 Special Offer
 Monthly price from
-$1,471
+$1,516
 including fees
 Details
-Base Rent: $1,368
+Base Rent: $1,413
 2 Beds
 1 Bath
 912 Sq. Ft.
 High-Speed WiFi
-Available Dec. 28, 2026
+Available Dec. 29, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -175,10 +175,10 @@ Apply Now
 Rent Calc
 Unit #111121
 Monthly price from
-$1,331
+$1,316
 including fees
 Details
-Base Rent: $1,228
+Base Rent: $1,213
 1 Bed
 1 Bath
 838 Sq. Ft.
@@ -190,10 +190,10 @@ Apply Now
 Rent Calc
 Unit #05511
 Monthly price from
-$2,121
+$2,126
 including fees
 Details
-Base Rent: $2,018
+Base Rent: $2,023
 3 Beds
 2 Baths
 1,352 Sq. Ft.
@@ -207,10 +207,10 @@ Apply Now
 Rent Calc
 Unit #02224
 Monthly price from
-$1,276
+$1,266
 including fees
 Details
-Base Rent: $1,173
+Base Rent: $1,163
 1 Bed
 1 Bath
 650 Sq. Ft.
@@ -274,10 +274,10 @@ Apply Now
 Rent Calc
 Unit #07711
 Monthly price from
-$1,666
+$1,691
 including fees
 Details
-Base Rent: $1,563
+Base Rent: $1,588
 2 Beds
 2 Baths
 1,069 Sq. Ft.
@@ -291,10 +291,10 @@ Apply Now
 Rent Calc
 Unit #06632
 Monthly price from
-$1,586
+$1,611
 including fees
 Details
-Base Rent: $1,483
+Base Rent: $1,508
 2 Beds
 2 Baths
 1,069 Sq. Ft.
@@ -326,10 +326,10 @@ Apply Now
 Rent Calc
 Unit #05537
 Monthly price from
-$2,056
+$2,061
 including fees
 Details
-Base Rent: $1,953
+Base Rent: $1,958
 3 Beds
 2 Baths
 1,352 Sq. Ft.
@@ -412,7 +412,7 @@ DOWNTOWN AUSTIN | TRAVIS HEIGHTS | ZILKER PARK
 MAA South Lamar
 
 Monthly price from
-$1,122 - $5,040 including fees
+$1,122 - $5,205 including fees
 Studio–2 bd
 1500 South Lamar Blvd, Austin, TX 78704
 Quick View
@@ -424,7 +424,7 @@ BARTON HILLS | ZILKER PARK | ROLLINGWOOD
 MAA Barton Creek
 
 Monthly price from
-$1,803 - $5,898 including fees
+$1,788 - $5,923 including fees
 1–3 bd
 2001 S. Mopac Expressway, Austin, TX 78746
 Quick View
@@ -436,7 +436,7 @@ CIRCLE C RANCH | WESTERN OAKS
 MAA Western Oaks
 
 Monthly price from
-$1,351 - $4,616 including fees
+$1,361 - $4,616 including fees
 1–3 bd
 8801 La Cresada Dr, Austin, TX 78749
 Quick View
@@ -448,7 +448,7 @@ UNIVERSITY HILLS
 MAA East Austin
 
 Monthly price from
-$821 - $2,451 including fees
+$811 - $2,421 including fees
 Studio–2 bd
 6600 Ed Bluestein, Austin, TX 78723
 Quick View

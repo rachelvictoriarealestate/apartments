@@ -26,7 +26,7 @@ Pricing
 Move-in
 Floors
 
-1 of 14 units
+1 of 15 units
 
 1Total Monthly Price reflects pricing for the lowest monthly rent offered of an available unit over the next 60 days at the community regardless of the number of bedrooms PLUS all required mandatory monthly fees. Excludes variable or usage-based fees and required charges due at or prior to move-in or at move-out as well as any user-selected optional fees or programs.
 
@@ -48,7 +48,7 @@ UNITS
 7
 0 UNITS
 8
-0 UNITS
+1 UNIT
 9
 2 UNITS
 10
@@ -83,10 +83,10 @@ ft2
 Large balcony, 10-ft. ceilings, Northern exposure, Full-size washer/dryer incl, Limited city view
 
 Total monthly price 1
-$2,978
+$2,989
 .49
 /mo
-$2,916 Base rent
+$2,927 Base rent
 Available Now
 Virtual Tour
 Get Pricing
@@ -98,6 +98,7 @@ Explore Other AMLI Communities in the 2ND Street District Neighborhood
 These communities are within .13 miles of AMLI on 2ND.
 
 2ND Street District Neighborhood
+Sorry, we have no imagery here.
 AMLI on 2ND
 Keyboard shortcuts
 Map data ©2026 Google

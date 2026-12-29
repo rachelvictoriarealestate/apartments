@@ -108,20 +108,6 @@ $1,509
 
 See Inside
 See More
-1C
-1 Bed
-1 Bath
-861 SqFt
-Last 1 Available!
-
-Tomorrow
-
-Starting Price
-
-$1,789
-
-See Inside
-See More
 2A
 2 Beds
 2 Baths
@@ -150,6 +136,20 @@ $1,819
 
 See Inside
 See More
+1C
+1 Bed
+1 Bath
+861 SqFt
+Last 1 Available!
+
+Tomorrow
+
+Starting Price
+
+$1,839
+
+See Inside
+See More
 Home Office Space!
 1B Den
 1 Bed
@@ -161,7 +161,7 @@ Last 1 Available!
 
 Starting Price
 
-$1,879
+$1,939
 
 See Inside
 See More

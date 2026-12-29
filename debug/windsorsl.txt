@@ -73,7 +73,7 @@ Avail. Now
 $2,181.89
 /mo
 $1,994 Base Rent
-15 Mo.
+14 Mo.
 Special
 267
 A2
@@ -84,7 +84,7 @@ Avail. Now
 $2,076.89
 /mo
 $1,889 Base Rent
-15 Mo.
+14 Mo.
 Special
 415
 A4
@@ -95,16 +95,16 @@ Avail. Now
 $2,191.89
 /mo
 $2,004 Base Rent
-15 Mo.
+14 Mo.
 238
 B10
 2 Bed
 2 Bath
 1,513 ft2
 Avail. Now
-$3,596.89
+$3,597.89
 /mo
-$3,409 Base Rent
+$3,410 Base Rent
 15 Mo.
 Special
 567
@@ -116,7 +116,7 @@ Avail. Now
 $2,156.89
 /mo
 $1,969 Base Rent
-15 Mo.
+14 Mo.
 Special
 365
 B2
@@ -124,9 +124,9 @@ B2
 2 Bath
 1,080 ft2
 Avail. Now
-$2,946.89
+$2,947.89
 /mo
-$2,759 Base Rent
+$2,760 Base Rent
 15 Mo.
 Special
 242
@@ -138,7 +138,7 @@ Avail. Now
 $2,291.89
 /mo
 $2,104 Base Rent
-15 Mo.
+14 Mo.
 Special
 367
 A2
@@ -149,7 +149,7 @@ Avail. Now
 $2,091.89
 /mo
 $1,904 Base Rent
-15 Mo.
+14 Mo.
 1
 2
 3
@@ -534,7 +534,7 @@ Required
 No
 Costs overview footnotes
 
-Date: December 28, 2026
+Date: December 29, 2026
 
 All pricing set forth above is current, but is subject to change at any time prior to submitting your application. You may be required to pay a security deposit and/or a credit risk premium, the amount of which may vary based on your credit and lease/mortgage history (and other criteria), but will not exceed any legal maximum. Some charges may not apply to affordable housing units. Contact us with any questions and/or request a copy of the lease and any applicable addenda before submitting your application.
 

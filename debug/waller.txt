@@ -506,20 +506,6 @@ January 25th, 2027
 View details
 , Unit 1003
 
-Unit 1503
-
-1
-
-13 mo
-
-$2,465
-
-$2,260
-
-Now
-View details
-, Unit 1503
-
 Unit 3003
 
 1
@@ -533,7 +519,6 @@ $2,410
 Now
 View details
 , Unit 3003
-Show 4 available
 
 T-13
 
@@ -716,6 +701,20 @@ $2,400
 January 15th, 2027
 View details
 , Unit 607
+
+Unit 707
+
+1
+
+13 mo
+
+$2,605
+
+$2,400
+
+Now
+View details
+, Unit 707
 
 Unit 1807
 

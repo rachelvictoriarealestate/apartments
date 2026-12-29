@@ -6,6 +6,7 @@ We and our vendors use technology that collects data about your use of our site 
 Accept All
 Customize Settings
 Reject All
+Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
 Skip to main content
 Step into your new home today
@@ -67,7 +68,7 @@ Floor
 3 avail
 Floor
 13
-1 avail
+2 avail
 Floor
 14
 0 avail
@@ -103,10 +104,10 @@ Floor
 0 avail
 Floor
 25
-1 avail
+0 avail
 Floor
 26
-5 avail
+4 avail
 Floor
 27
 1 avail
@@ -236,7 +237,7 @@ Lease Violation Fee
 Non-Sufficient Funds Fee	$30.00	Per Occurrence	Situational
 Transfer Fee 
 	$500.00 - $2,000.00	Per Occurrence	Situational
-Date of Issuance: 12/28/2026
+Date of Issuance: 12/29/2026
 Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
  Download PDF
 The Quincy
@@ -473,8 +474,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -515,6 +514,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -566,8 +567,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -835,8 +835,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -877,6 +875,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -928,8 +928,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -1197,8 +1196,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -1239,6 +1236,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -1290,8 +1289,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -1552,8 +1550,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -1594,6 +1590,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -1645,8 +1643,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -1906,8 +1903,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -1948,6 +1943,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -1999,8 +1996,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -2233,7 +2229,7 @@ Floor 22
 $3,186 /mo*
 16 months
 $3,023 Base Rent
-Available Dec 29
+Available Now
 #1814
 Building 1
 Floor 18
@@ -2283,8 +2279,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -2325,6 +2319,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -2376,8 +2372,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -2646,8 +2641,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -2688,6 +2681,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -2739,8 +2734,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -3017,8 +3011,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -3059,6 +3051,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -3110,8 +3104,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -3223,10 +3216,10 @@ A4A
 1 bed
 1 bath
 818 sq. ft.
-Only 2 left!
-$3,332 - $3,423 /mo*
+Only 1 left!
+$3,423 /mo*
 16 months
-$3,169 - $3,260 Base Rent
+$3,260 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -3330,14 +3323,6 @@ Message
 Submit
 Thank you, {first_name}!
 We got your message! Thanks for reaching out. You'll hear from us soon.
-#2515
-Building 1
-Floor 25
-818 sq. ft.
-$3,332 /mo*
-16 months
-$3,169 Base Rent
-Available Now
 #2615
 Building 1
 Floor 26
@@ -3379,8 +3364,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -3421,6 +3404,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -3472,8 +3457,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -3733,8 +3717,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -3775,6 +3757,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -3826,8 +3810,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -4087,8 +4070,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -4129,6 +4110,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -4180,8 +4163,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -4237,7 +4219,7 @@ Contact Us
 Schedule a Tour
 ×
 
-=== PLAN https://quincyatx.com/floorplans/b3b/
+=== PLAN https://quincyatx.com/floorplans/b3a/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
 Skip to main content
@@ -4289,14 +4271,14 @@ Apply Now
 Floor Plans
 « Back
 « Back
-B3B
+B3A
 2 bed
 2 bath
-1210 sq. ft.
+1190 sq. ft.
 Only 1 left!
-$3,962 /mo*
+$3,697 /mo*
 16 months
-$3,799 Base Rent
+$3,534 Base Rent
 Virtual Tour
 PDF
 Schedule a Tour
@@ -4401,14 +4383,14 @@ Message
 Submit
 Thank you, {first_name}!
 We got your message! Thanks for reaching out. You'll hear from us soon.
-#2610
+#1316
 Building 1
-Floor 26
-1210 sq. ft.
-$3,962 /mo*
+Floor 13
+1190 sq. ft.
+$3,697 /mo*
 16 months
-$3,799 Base Rent
-Available Feb 12
+$3,534 Base Rent
+Available Jan 10
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
 Where bold luxury meets inner grit.
@@ -4442,8 +4424,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -4484,6 +4464,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -4535,8 +4517,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next
@@ -4796,8 +4777,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Thu
-7
 Fri
 8
 Sat
@@ -4838,6 +4817,8 @@ Tue
 26
 Wed
 27
+Thu
+28
 January
 Sun
 Mon
@@ -4889,8 +4870,7 @@ Sat
 5
 6
 Choose a Time
-Thursday, January 7, 2027
-3:00 pm
+Friday, January 8, 2027
 3:30 pm
 4:00 pm
 Next

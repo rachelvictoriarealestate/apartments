@@ -40,170 +40,6 @@ All
 3+ bedrooms
 All filters
 
-A3
-
-1 bed
-·
-1 bath
-·
-793 sq. ft.
-
-Total from
-$1,202
-
-Base rent from $1,141
-
-Unit | Building
-
-Lease
-
-Total
-
-Base Rent
-
-Available
-
-Unit 3526
-
-35
-
-12 mo
-
-$1,202
-
-$1,141
-
-Now
-View details
-, Unit 3526
-
-Unit 1232
-
-12
-
-12 mo
-
-$1,246
-
-$1,185
-
-January 29th, 2027
-View details
-, Unit 1232
-
-Unit 1626
-
-16
-
-12 mo
-
-$1,266
-
-$1,205
-
-February 14th, 2027
-View details
-, Unit 1626
-
-Unit 2127
-
-21
-
-12 mo
-
-$1,266
-
-$1,205
-
-February 27th, 2027
-View details
-, Unit 2127
-
-Unit 2112
-
-21
-
-12 mo
-
-$1,299
-
-$1,238
-
-Now
-View details
-, Unit 2112
-
-Unit 3512
-
-35
-
-12 mo
-
-$1,311
-
-$1,250
-
-Now
-View details
-, Unit 3512
-
-Unit 3913
-
-39
-
-12 mo
-
-$1,316
-
-$1,255
-
-February 10th, 2027
-View details
-, Unit 3913
-
-Unit 1617
-
-16
-
-12 mo
-
-$1,346
-
-$1,285
-
-Now
-View details
-, Unit 1617
-
-Unit 0617
-
-6
-
-12 mo
-
-$1,416
-
-$1,355
-
-February 12th, 2027
-View details
-, Unit 0617
-
-Unit 1917
-
-19
-
-14 mo
-
-$1,449
-
-$1,388
-
-January 31st, 2027
-View details
-, Unit 1917
-Show 10 available
-
 A2
 
 1 bed
@@ -339,6 +175,156 @@ February 14th, 2027
 View details
 , Unit 2214
 Show 8 available
+
+A3
+
+1 bed
+·
+1 bath
+·
+793 sq. ft.
+
+Total from
+$1,246
+
+Base rent from $1,185
+
+Unit | Building
+
+Lease
+
+Total
+
+Base Rent
+
+Available
+
+Unit 1232
+
+12
+
+12 mo
+
+$1,246
+
+$1,185
+
+January 29th, 2027
+View details
+, Unit 1232
+
+Unit 1626
+
+16
+
+12 mo
+
+$1,266
+
+$1,205
+
+February 14th, 2027
+View details
+, Unit 1626
+
+Unit 2127
+
+21
+
+12 mo
+
+$1,266
+
+$1,205
+
+February 27th, 2027
+View details
+, Unit 2127
+
+Unit 2112
+
+21
+
+13 mo
+
+$1,299
+
+$1,238
+
+Now
+View details
+, Unit 2112
+
+Unit 3512
+
+35
+
+13 mo
+
+$1,311
+
+$1,250
+
+Now
+View details
+, Unit 3512
+
+Unit 3913
+
+39
+
+12 mo
+
+$1,316
+
+$1,255
+
+February 10th, 2027
+View details
+, Unit 3913
+
+Unit 1617
+
+16
+
+13 mo
+
+$1,346
+
+$1,285
+
+Now
+View details
+, Unit 1617
+
+Unit 0617
+
+6
+
+12 mo
+
+$1,416
+
+$1,355
+
+February 12th, 2027
+View details
+, Unit 0617
+
+Unit 1917
+
+19
+
+14 mo
+
+$1,449
+
+$1,388
+
+January 31st, 2027
+View details
+, Unit 1917
+Show 9 available
 
 A1
 
@@ -589,9 +575,9 @@ Unit 0135
 
 12 mo
 
-$1,747
+$1,745
 
-$1,686
+$1,684
 
 Now
 View details
@@ -635,9 +621,9 @@ A4
 912 sq. ft.
 
 Total from
-$1,774
+$1,790
 
-Base rent from $1,713
+Base rent from $1,729
 
 Unit | Building
 
@@ -655,9 +641,9 @@ Unit 1034
 
 12 mo
 
-$1,774
+$1,790
 
-$1,713
+$1,729
 
 February 10th, 2027
 View details
@@ -667,11 +653,11 @@ Unit 1311
 
 13
 
-12 mo
+13 mo
 
-$1,879
+$1,885
 
-$1,818
+$1,824
 
 Now
 View details
@@ -683,9 +669,9 @@ Unit 1015
 
 12 mo
 
-$2,044
+$2,060
 
-$1,983
+$1,999
 
 February 24th, 2027
 View details
@@ -808,9 +794,9 @@ B3
 1165 sq. ft.
 
 Total from
-$2,152
+$2,201
 
-Base rent from $2,091
+Base rent from $2,140
 
 Unit | Building
 
@@ -828,9 +814,9 @@ Unit 2722
 
 12 mo
 
-$2,152
+$2,201
 
-$2,091
+$2,140
 
 January 13th, 2027
 View details
@@ -842,9 +828,9 @@ Unit 0525
 
 12 mo
 
-$2,159
+$2,208
 
-$2,098
+$2,147
 
 Now
 View details
@@ -856,9 +842,9 @@ Unit 0323
 
 12 mo
 
-$2,169
+$2,218
 
-$2,108
+$2,157
 
 Now
 View details
@@ -870,9 +856,9 @@ Unit 2733
 
 12 mo
 
-$2,212
+$2,261
 
-$2,151
+$2,200
 
 January 21st, 2027
 View details
@@ -884,9 +870,9 @@ Unit 2713
 
 13 mo
 
-$2,542
+$2,591
 
-$2,481
+$2,530
 
 February 26th, 2027
 View details
@@ -902,9 +888,9 @@ C1
 1362 sq. ft.
 
 Total from
-$2,582
+$2,508
 
-Base rent from $2,521
+Base rent from $2,447
 
 Unit | Building
 
@@ -916,29 +902,15 @@ Base Rent
 
 Available
 
-Unit 0921
-
-9
-
-13 mo
-
-$2,582
-
-$2,521
-
-Now
-View details
-, Unit 0921
-
 Unit 0934
 
 9
 
 12 mo
 
-$2,639
+$2,508
 
-$2,578
+$2,447
 
 January 30th, 2027
 View details
@@ -950,9 +922,9 @@ Unit 3814
 
 12 mo
 
-$2,899
+$2,768
 
-$2,838
+$2,707
 
 February 17th, 2027
 View details
@@ -964,19 +936,18 @@ Unit 3613
 
 12 mo
 
-$2,999
+$2,868
 
-$2,938
+$2,807
 
 February 2nd, 2027
 View details
 , Unit 3613
-Show 4 available
 Apply now
 Contact leasing office
 Office hours
 Today
-9:00am - 6:00pm
+10:00am - 6:00pm
 
 Costs and pricing
 

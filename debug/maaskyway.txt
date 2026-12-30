@@ -74,7 +74,7 @@ Closed
 You won't find a more beautiful setting than MAA Barton Skyway, southwest of Austin. The beautiful old oaks provide shade throughout our community of luxury apartments for rent and welcome residents to homes with smart home technology, walk-in closets, and an in-unit washer and dryer. Residents flock to a two-tiered pool, fitness center, and dog park that welcomes all breeds. Start your day with a morning run or a peaceful hike along the Barton Creek Greenbelt trails, or enjoy a sunny afternoon picnic at iconic Zilker Park, just minutes away. When hunger strikes, neighborhood staples like Taco Deli offer legendary breakfast tacos, while Terry Black’s Barbecue, Chuy’s and Black Sheep Lodge are perfect for laid-back meals and cold drinks with friends. For shopping, Barton Creek Square delivers a classic indoor mall experience with big-name stores and convenient dining spots, while South Congress Avenue tempts with one-of-a-kind boutiques and local gems. Art and culture enthusiasts can wander through the Umlauf Sculpture Garden + Museum or explore hands-on exhibits at the Austin Nature & Science Center. You’ll also find world-class art at the Blanton Museum and live performances at The Long Center for the Performing Arts. And when it’s game day, the energy at the Darrell K Royal – Texas Memorial Stadium, home of Texas Longhorns basketball and major events, is just a short drive away.
 
 Monthly price from
-$1,351 - $4,341
+$1,351 - $4,291
 including fees
 Bedrooms
 1 - 2 bd
@@ -97,23 +97,6 @@ Beds & Baths
 Move-in Date
 Price Range
 All Filters
-Unit #252513
-Monthly price from
-$1,371
-including fees
-Details
-Base Rent: $1,268
-1 Bed
-1 Bath
-650 Sq. Ft.
-High-Speed WiFi
-Available Dec. 29, 2026
-Amenities
-Select K/B upgrades
-Smart Home Technology
-Redesigned Interior
-Apply Now
-Rent Calc
 Unit #343406
 Monthly price from
 $1,626
@@ -124,7 +107,7 @@ Base Rent: $1,523
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 29, 2026
+Available Dec. 30, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -142,7 +125,7 @@ Base Rent: $1,248
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 29, 2026
+Available Dec. 30, 2026
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -158,7 +141,7 @@ Base Rent: $1,493
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 29, 2026
+Available Dec. 30, 2026
 Amenities
 Smart Home Technology
 Redesigned Interior
@@ -174,7 +157,7 @@ Base Rent: $1,248
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 29, 2026
+Available Dec. 30, 2026
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -190,7 +173,7 @@ Base Rent: $1,278
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 29, 2026
+Available Dec. 30, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -208,7 +191,7 @@ Base Rent: $1,523
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 29, 2026
+Available Dec. 30, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -226,7 +209,7 @@ Base Rent: $1,493
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 29, 2026
+Available Dec. 30, 2026
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -242,7 +225,7 @@ Base Rent: $1,248
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 29, 2026
+Available Dec. 30, 2026
 Amenities
 Select K/B upgrades
 Redesigned Interior
@@ -259,7 +242,7 @@ Base Rent: $1,248
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 29, 2026
+Available Dec. 30, 2026
 Amenities
 Smart Home Technology
 Redesigned Interior
@@ -275,7 +258,7 @@ Base Rent: $1,523
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 29, 2026
+Available Dec. 30, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -292,7 +275,7 @@ Base Rent: $1,248
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 29, 2026
+Available Dec. 30, 2026
 Amenities
 Smart Home Technology
 Redesigned Interior
@@ -317,10 +300,10 @@ Apply Now
 Rent Calc
 Unit #212101
 Monthly price from
-$2,011
+$1,996
 including fees
 Details
-Base Rent: $1,908
+Base Rent: $1,893
 2 Beds
 2 Baths
 905 Sq. Ft.
@@ -350,10 +333,10 @@ Apply Now
 Rent Calc
 Unit #131304
 Monthly price from
-$2,126
+$2,101
 including fees
 Details
-Base Rent: $2,023
+Base Rent: $1,998
 2 Beds
 2 Baths
 1,030 Sq. Ft.
@@ -398,22 +381,6 @@ Smart Home Technology
 Redesigned Interior
 Apply Now
 Rent Calc
-Unit #222207
-Monthly price from
-$1,351
-including fees
-Details
-Base Rent: $1,248
-1 Bed
-1 Bath
-650 Sq. Ft.
-High-Speed WiFi
-Available Jan. 28, 2027
-Amenities
-Redesigned Interior
-Smart Home Technology
-Apply Now
-Rent Calc
 Unit #111110
 Monthly price from
 $1,351
@@ -448,10 +415,10 @@ Apply Now
 Rent Calc
 Unit #212106
 Monthly price from
-$2,056
+$2,031
 including fees
 Details
-Base Rent: $1,953
+Base Rent: $1,928
 2 Beds
 2 Baths
 905 Sq. Ft.
@@ -481,10 +448,10 @@ Apply Now
 Rent Calc
 Unit #313108
 Monthly price from
-$2,056
+$2,031
 including fees
 Details
-Base Rent: $1,953
+Base Rent: $1,928
 2 Beds
 2 Baths
 905 Sq. Ft.
@@ -495,12 +462,28 @@ Redesigned Interior
 Smart Home Technology
 Apply Now
 Rent Calc
-Unit #191905
+Unit #161608
 Monthly price from
-$2,056
+$2,031
 including fees
 Details
-Base Rent: $1,953
+Base Rent: $1,928
+2 Beds
+2 Baths
+905 Sq. Ft.
+High-Speed WiFi
+Available Feb. 26, 2027
+Amenities
+Redesigned Interior
+Smart Home Technology
+Apply Now
+Rent Calc
+Unit #191905
+Monthly price from
+$2,036
+including fees
+Details
+Base Rent: $1,933
 2 Beds
 2 Baths
 1,030 Sq. Ft.
@@ -513,10 +496,10 @@ Apply Now
 Rent Calc
 Unit #323204
 Monthly price from
-$1,631
+$1,626
 including fees
 Details
-Base Rent: $1,528
+Base Rent: $1,523
 2 Beds
 1 Bath
 790 Sq. Ft.
@@ -544,12 +527,28 @@ Smart Home Technology
 Redesigned Interior
 Apply Now
 Rent Calc
-Unit #121208
+Unit #282805
 Monthly price from
-$1,631
+$1,351
 including fees
 Details
-Base Rent: $1,528
+Base Rent: $1,248
+1 Bed
+1 Bath
+650 Sq. Ft.
+High-Speed WiFi
+Available Mar. 6, 2027
+Amenities
+Redesigned Interior
+Smart Home Technology
+Apply Now
+Rent Calc
+Unit #121208
+Monthly price from
+$1,626
+including fees
+Details
+Base Rent: $1,523
 2 Beds
 1 Bath
 790 Sq. Ft.
@@ -563,10 +562,10 @@ Apply Now
 Rent Calc
 Unit #101002
 Monthly price from
-$1,671
+$1,666
 including fees
 Details
-Base Rent: $1,568
+Base Rent: $1,563
 2 Beds
 1 Bath
 790 Sq. Ft.
@@ -665,7 +664,7 @@ DOWNTOWN AUSTIN | TRAVIS HEIGHTS | ZILKER PARK
 MAA South Lamar
 
 Monthly price from
-$1,122 - $5,205 including fees
+$1,122 - $5,210 including fees
 Studio–2 bd
 1500 South Lamar Blvd, Austin, TX 78704
 Quick View
@@ -677,7 +676,7 @@ UNIVERSITY HILLS
 MAA East Austin
 
 Monthly price from
-$811 - $2,421 including fees
+$811 - $2,416 including fees
 Studio–2 bd
 6600 Ed Bluestein, Austin, TX 78723
 Quick View

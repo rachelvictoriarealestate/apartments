@@ -115,20 +115,6 @@ Now
 View details
 , Unit 1127
 
-Unit 1442
-
-1
-
-12 mo
-
-$1,048
-
-$995
-
-Now
-View details
-, Unit 1442
-
 Unit 1230
 
 1
@@ -142,6 +128,20 @@ $995
 Now
 View details
 , Unit 1230
+
+Unit 1442
+
+1
+
+12 mo
+
+$1,048
+
+$995
+
+Now
+View details
+, Unit 1442
 
 Unit 1438
 

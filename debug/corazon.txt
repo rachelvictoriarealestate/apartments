@@ -1,4 +1,4 @@
-=== LIST https://www.corazonatxapartments.com/apartments/tx/austin/floor-plans?xdtid=78a6929e-0e7a-41bb-8f47-1bbb99d8d1ee#/
+=== LIST https://www.corazonatxapartments.com/apartments/tx/austin/floor-plans?xdtid=d55d575d-dab5-4a41-a176-f2ff73ece717#/
 ___
 MENU
 RESIDENT PORTAL
@@ -11,7 +11,6 @@ NEIGHBORHOOD
 CONTACT US
 MAP + DIRECTIONS
 AFFORDABLE
-SPECIALS
 SPACE & STYLE
 LUXURY STUDIO, 1 & 2 BEDROOM FLOOR PLANS IN AUSTIN, TEXAS
 
@@ -121,10 +120,10 @@ Studio
 770 Sq.Ft
 
 Total Rent + Mandatory Fees
-$1,514
+$1,548
 
 Base Rent
-$1,363
+$1,397
 
 All prices are based on 12 month lease term
 

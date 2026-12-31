@@ -100,7 +100,7 @@ See More
 775 SqFt
 Available
 
-1/8/2027
+1/3/2027
 
 Starting Price
 
@@ -146,7 +146,21 @@ Tomorrow
 
 Starting Price
 
-$1,899
+$1,919
+
+See Inside
+See More
+2B4
+2 Beds
+2 Baths
+1,190 SqFt
+Last 1 Available!
+
+Tomorrow
+
+Starting Price
+
+$2,009
 
 See Inside
 See More
@@ -161,21 +175,7 @@ Last 1 Available!
 
 Starting Price
 
-$1,999
-
-See Inside
-See More
-2B4
-2 Beds
-2 Baths
-1,190 SqFt
-Last 1 Available!
-
-Tomorrow
-
-Starting Price
-
-$2,049
+$2,019
 
 See Inside
 See More
@@ -183,13 +183,13 @@ See More
 2 Beds
 2 Baths
 1,177 SqFt
-Last 1 Available!
+Only 2 Available!
 
-Tomorrow
+3/19/2027
 
 Starting Price
 
-$2,169
+$2,079
 
 See Inside
 See More

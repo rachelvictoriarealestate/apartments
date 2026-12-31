@@ -1,13 +1,11 @@
 === LIST https://quincyatx.com/floorplans/
-Your Privacy Choices
-
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy. Please review your choices.
-
-Accept All
-Customize Settings
-Reject All
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
+Your Privacy Choices
+
+We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy.
+
+I understand
 Skip to main content
 Step into your new home today
 
@@ -95,7 +93,7 @@ Floor
 0 avail
 Floor
 22
-3 avail
+4 avail
 Floor
 23
 0 avail
@@ -134,8 +132,8 @@ Studio
 
 Floor Plan layout: S1
 
-$1,612 /mo*
-16 months$1,449 Base Rent
+$1,765 /mo*
+6 months$1,602 Base Rent
 
 S2
 
@@ -164,8 +162,8 @@ Studio
 
 Floor Plan layout: S1
 
-$1,672 /mo*
-16 months$1,509 Base Rent
+$1,697 /mo*
+14 months$1,534 Base Rent
 
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 
@@ -237,7 +235,7 @@ Lease Violation Fee
 Non-Sufficient Funds Fee	$30.00	Per Occurrence	Situational
 Transfer Fee 
 	$500.00 - $2,000.00	Per Occurrence	Situational
-Date of Issuance: 12/30/2026
+Date of Issuance: 12/31/2026
 Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
  Download PDF
 The Quincy
@@ -265,15 +263,6 @@ Site Map
 === PLAN https://quincyatx.com/floorplans/s1/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -328,9 +317,9 @@ Studio
 1 bath
 382 sq. ft.
 Only 2 left!
-$1,612 - $1,672 /mo*
-16 months
-$1,449 - $1,509 Base Rent
+$1,697 - $1,765 /mo*
+14 months
+$1,534 - $1,602 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -438,17 +427,17 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 12
 382 sq. ft.
-$1,612 /mo*
-16 months
-$1,449 Base Rent
+$1,765 /mo*
+6 months
+$1,602 Base Rent
 Available Now
 #1204
 Building 1
 Floor 12
 382 sq. ft.
-$1,672 /mo*
-16 months
-$1,509 Base Rent
+$1,697 /mo*
+14 months
+$1,534 Base Rent
 Available Feb 07
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -483,12 +472,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -531,6 +514,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -582,10 +567,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -642,15 +625,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/s2/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -705,9 +679,9 @@ Studio
 1 bath
 415 sq. ft.
 Only 2 left!
-$1,798 - $2,147 /mo*
-16 months
-$1,635 - $1,984 Base Rent
+$1,798 - $2,154 /mo*
+15 months
+$1,635 - $1,991 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -823,9 +797,9 @@ Available Jan 15
 Building 1
 Floor 30
 415 sq. ft.
-$2,147 /mo*
-16 months
-$1,984 Base Rent
+$2,154 /mo*
+15 months
+$1,991 Base Rent
 Available Mar 10
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -860,12 +834,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -908,6 +876,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -959,10 +929,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -1019,15 +987,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/s4/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -1082,9 +1041,9 @@ Studio
 1 bath
 519 sq. ft.
 Only 2 left!
-$2,102 - $2,507 /mo*
-16 months
-$1,939 - $2,344 Base Rent
+$2,102 - $2,660 /mo*
+15 months
+$1,939 - $2,497 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -1192,9 +1151,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 30
 519 sq. ft.
-$2,507 /mo*
-16 months
-$2,344 Base Rent
+$2,660 /mo*
+6 months
+$2,497 Base Rent
 Available Now
 #2603
 Building 1
@@ -1237,12 +1196,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -1285,6 +1238,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -1336,10 +1291,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -1396,15 +1349,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/s3/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -1607,12 +1551,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -1655,6 +1593,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -1706,10 +1646,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -1766,15 +1704,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/a2c/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -1828,10 +1757,10 @@ A2C
 1 bed
 1 bath
 756 sq. ft.
-Only 1 left!
-$2,931 /mo*
-16 months
-$2,768 Base Rent
+Only 2 left!
+$2,939 - $3,119 /mo*
+15 months
+$2,776 - $2,956 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -1939,10 +1868,18 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 15
 756 sq. ft.
-$2,931 /mo*
-16 months
-$2,768 Base Rent
+$2,939 /mo*
+15 months
+$2,776 Base Rent
 Available Now
+#2218
+Building 1
+Floor 22
+756 sq. ft.
+$3,119 /mo*
+15 months
+$2,956 Base Rent
+Available Apr 08
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
 Where bold luxury meets inner grit.
@@ -1976,12 +1913,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -2024,6 +1955,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -2075,10 +2008,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -2135,15 +2066,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/a3c/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -2197,9 +2119,9 @@ A3C
 1 bed
 1 bath
 770 sq. ft.
-$3,128 - $3,649 /mo*
-16 months
-$2,965 - $3,486 Base Rent
+$3,128 - $3,660 /mo*
+15 months
+$2,965 - $3,497 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -2307,17 +2229,17 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 30
 770 sq. ft.
-$3,649 /mo*
-16 months
-$3,486 Base Rent
+$3,660 /mo*
+15 months
+$3,497 Base Rent
 Available Now
 #2214
 Building 1
 Floor 22
 770 sq. ft.
-$3,186 /mo*
-16 months
-$3,023 Base Rent
+$3,197 /mo*
+15 months
+$3,034 Base Rent
 Available Now
 #1814
 Building 1
@@ -2331,9 +2253,9 @@ Available Jan 26
 Building 1
 Floor 28
 770 sq. ft.
-$3,290 /mo*
-16 months
-$3,127 Base Rent
+$3,299 /mo*
+14 months
+$3,136 Base Rent
 Available Feb 27
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -2368,12 +2290,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -2416,6 +2332,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -2467,10 +2385,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -2527,15 +2443,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/a3a/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -2590,9 +2497,9 @@ A3A
 1 bath
 775 sq. ft.
 Only 2 left!
-$3,087 - $3,107 /mo*
-16 months
-$2,924 - $2,944 Base Rent
+$3,087 - $3,117 /mo*
+15 months
+$2,924 - $2,954 Base Rent
 Virtual Tour
 PDF
 Schedule a Tour
@@ -2701,9 +2608,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 26
 775 sq. ft.
-$3,107 /mo*
-16 months
-$2,944 Base Rent
+$3,117 /mo*
+15 months
+$2,954 Base Rent
 Available Now
 #2205
 Building 1
@@ -2746,12 +2653,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -2794,6 +2695,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -2845,10 +2748,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -2905,15 +2806,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/a3b/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -2968,9 +2860,9 @@ A3B
 1 bath
 778 sq. ft.
 Only 3 left!
-$2,987 - $3,271 /mo*
-16 months
-$2,824 - $3,108 Base Rent
+$2,987 - $3,284 /mo*
+15 months
+$2,824 - $3,121 Base Rent
 Virtual Tour
 PDF
 Schedule a Tour
@@ -3079,10 +2971,10 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 27
 778 sq. ft.
-$3,146 /mo*
-16 months
-$2,983 Base Rent
-Available Dec 31
+$3,157 /mo*
+15 months
+$2,994 Base Rent
+Available Now
 #1504
 Building 1
 Floor 15
@@ -3095,9 +2987,9 @@ Available Jan 31
 Building 1
 Floor 29
 778 sq. ft.
-$3,271 /mo*
-16 months
-$3,108 Base Rent
+$3,284 /mo*
+15 months
+$3,121 Base Rent
 Available Feb 07
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -3132,12 +3024,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -3180,6 +3066,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -3231,10 +3119,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -3291,15 +3177,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/a4a/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -3354,9 +3231,9 @@ A4A
 1 bath
 818 sq. ft.
 Only 1 left!
-$3,423 /mo*
-16 months
-$3,260 Base Rent
+$3,435 /mo*
+14 months
+$3,272 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -3464,9 +3341,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 26
 818 sq. ft.
-$3,423 /mo*
-16 months
-$3,260 Base Rent
+$3,435 /mo*
+14 months
+$3,272 Base Rent
 Available Feb 04
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -3501,12 +3378,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -3549,6 +3420,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -3600,10 +3473,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -3660,15 +3531,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/a4b/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -3870,12 +3732,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -3918,6 +3774,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -3969,10 +3827,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -4029,15 +3885,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/a5/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -4239,12 +4086,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -4287,6 +4128,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -4338,10 +4181,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -4398,15 +4239,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/b2/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -4461,9 +4293,9 @@ B2
 2 bath
 1096 sq. ft.
 Only 1 left!
-$3,911 /mo*
-16 months
-$3,748 Base Rent
+$3,941 /mo*
+15 months
+$3,778 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -4571,9 +4403,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 22
 1096 sq. ft.
-$3,911 /mo*
-16 months
-$3,748 Base Rent
+$3,941 /mo*
+15 months
+$3,778 Base Rent
 Available Jan 18
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -4608,12 +4440,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -4656,6 +4482,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -4707,10 +4535,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -4767,15 +4593,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/b3a/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -4830,9 +4647,9 @@ B3A
 2 bath
 1190 sq. ft.
 Only 1 left!
-$3,725 /mo*
-16 months
-$3,562 Base Rent
+$3,754 /mo*
+15 months
+$3,591 Base Rent
 Virtual Tour
 PDF
 Schedule a Tour
@@ -4941,9 +4758,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 13
 1190 sq. ft.
-$3,725 /mo*
-16 months
-$3,562 Base Rent
+$3,754 /mo*
+15 months
+$3,591 Base Rent
 Available Jan 10
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -4978,12 +4795,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -5026,6 +4837,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -5077,10 +4890,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back
@@ -5137,15 +4948,6 @@ Schedule a Tour
 === PLAN https://quincyatx.com/floorplans/b4/
 Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
-Your Privacy Choices
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use.
-To learn more about our privacy practices review our
-Privacy Policy
-. P
-lease review your choices.
-Accept All
-Customize Settings
-Reject All
 Skip to main content
 ×
 Office Hours
@@ -5200,9 +5002,9 @@ B4
 2 bath
 1234 sq. ft.
 Only 1 left!
-$4,235 /mo*
-16 months
-$4,072 Base Rent
+$4,260 /mo*
+14 months
+$4,097 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -5310,9 +5112,9 @@ We got your message! Thanks for reaching out. You'll hear from us soon.
 Building 1
 Floor 26
 1234 sq. ft.
-$4,235 /mo*
-16 months
-$4,072 Base Rent
+$4,260 /mo*
+14 months
+$4,097 Base Rent
 Available Mar 18
 *Your TOTAL MONTHLY PRICE reflects our commitment to clarity and includes BASE RENT plus all MANDATORY MONTHLY FEES AND CHARGES. It does not include variable or usage-based fees, optional services, situational fees, or charges required at or before move-in or at move-out. These variable fees—such as utilities or third-party services—may change based on provider rates, resident usage, or other external factors. Base rent is informed by the local market. Security deposit amounts (if required) may be adjusted based on screening results. Residents are responsible for damages beyond ordinary wear and tear and may be required to maintain renters insurance or obtain a liability waiver, if offered. As part of our commitment to transparency, all required local tenant-rights disclosures will be provided during the application process. Our team is available to walk you through any details.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every home. Prices and availability are updated regularly. Contact a representative for details.
@@ -5347,12 +5149,6 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
-Wed
-6
-Thu
-7
-Fri
-8
 Sat
 9
 Sun
@@ -5395,6 +5191,8 @@ Thu
 28
 Fri
 29
+Sat
+30
 January
 Sun
 Mon
@@ -5446,10 +5244,8 @@ Sat
 5
 6
 Choose a Time
-Wednesday, January 6, 2027
-2:00 pm
-2:30 pm
-3:00 pm
+Saturday, January 9, 2027
+3:30 pm
 Next
 Select Your Tour
 Back

@@ -94,7 +94,7 @@ Floor
 3 avail
 Floor
 20
-2 avail
+1 avail
 Floor
 21
 2 avail
@@ -289,7 +289,7 @@ Utility - Vacant Cost Recovery
 	Usage-Based (Utilities)	Per Occurrence	Per Occurrence	Situational
 Utility - Vacant Processing Fee 
 	$50.00	Per Occurrence	Per Occurrence	Situational
-Date of Issuance: 12/30/2026
+Date of Issuance: 12/31/2026
 All fees paid to property unless indicated by ⮂ symbol. Unless a fee is explicitly identified as refundable, all fees are non-refundable. Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
 Price varies based on floor plan type/size. ↩
 Price varies based on floor plan type/size, Fee does not apply to affordable units. ↩
@@ -523,13 +523,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -584,7 +578,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -592,8 +588,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -631,12 +630,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -940,13 +938,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -1001,7 +993,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -1009,8 +1003,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1048,12 +1045,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -1386,13 +1382,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -1447,7 +1437,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -1455,8 +1447,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1494,12 +1489,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -1784,13 +1778,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -1845,7 +1833,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -1853,8 +1843,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1892,12 +1885,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -2196,13 +2188,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -2257,7 +2243,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -2265,8 +2253,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -2304,12 +2295,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -2600,13 +2590,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -2661,7 +2645,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -2669,8 +2655,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -2708,12 +2697,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -3025,13 +3013,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -3086,7 +3068,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -3094,8 +3078,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -3133,12 +3120,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -3432,7 +3418,7 @@ Floor 20
 $5,141.52 - $5,266.52 /mo*
 18 months
 $4,884 Base Rent
-Available Jan 05
+Available Jan 06
 #1810
 Floor 18
 1095 sq. ft.
@@ -3473,13 +3459,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -3534,7 +3514,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -3542,8 +3524,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -3581,12 +3566,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -3884,13 +3868,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -3945,7 +3923,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -3953,8 +3933,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -3992,12 +3975,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -4139,10 +4121,10 @@ A13
 1 bed
 1.5 bath
 1049 sq. ft.
-Only 3 left!
-$5,017.52 - $5,227.52 /mo*
+Only 2 left!
+$5,082.52 - $5,227.52 /mo*
 18 months
-$4,760 - $4,845 Base Rent
+$4,825 - $4,845 Base Rent
 2D
 3D
 Book a Tour
@@ -4248,13 +4230,6 @@ $5,102.52 - $5,227.52 /mo*
 18 months
 $4,845 Base Rent
 Available Now
-#2008
-Floor 20
-1049 sq. ft.
-$5,017.52 - $5,142.52 /mo*
-18 months
-$4,760 Base Rent
-Available Now
 #1908
 Floor 19
 1049 sq. ft.
@@ -4295,13 +4270,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -4356,7 +4325,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -4364,8 +4335,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -4403,12 +4377,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -4692,13 +4665,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -4753,7 +4720,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -4761,8 +4730,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -4800,12 +4772,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -5109,13 +5080,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -5170,7 +5135,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -5178,8 +5145,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -5217,12 +5187,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -5513,13 +5482,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -5574,7 +5537,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -5582,8 +5547,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -5621,12 +5589,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -5924,13 +5891,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -5985,7 +5946,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -5993,8 +5956,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -6032,12 +5998,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -6376,13 +6341,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -6437,7 +6396,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -6445,8 +6406,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -6484,12 +6448,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -6774,13 +6737,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -6835,7 +6792,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -6843,8 +6802,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -6882,12 +6844,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -7179,13 +7140,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -7240,7 +7195,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -7248,8 +7205,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -7287,12 +7247,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -7577,13 +7536,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -7638,7 +7591,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -7646,8 +7601,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -7685,12 +7643,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -7985,13 +7942,7 @@ Guided Tours
 700 River Street
 Austin, TX 78701
 Select a Date
-December 2026
-Thu
-31
-Fri
-1
-Sat
-2
+January 2027
 Sun
 3
 Mon
@@ -8046,7 +7997,9 @@ Thu
 28
 Fri
 29
-December
+Sat
+30
+January
 Sun
 Mon
 Tue
@@ -8054,8 +8007,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -8093,12 +8049,11 @@ Sat
 4
 5
 6
-7
-8
-9
 Choose a Time
-Thursday, December 31, 2026
-10:00 am
+Sunday, January 3, 2027
+1:00 pm
+2:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back

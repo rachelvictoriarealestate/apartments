@@ -107,7 +107,7 @@ Base Rent: $1,523
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -125,7 +125,7 @@ Base Rent: $1,248
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -141,7 +141,7 @@ Base Rent: $1,493
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Amenities
 Smart Home Technology
 Redesigned Interior
@@ -157,7 +157,7 @@ Base Rent: $1,248
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -173,7 +173,7 @@ Base Rent: $1,278
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -191,7 +191,7 @@ Base Rent: $1,523
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -209,7 +209,7 @@ Base Rent: $1,493
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -225,7 +225,7 @@ Base Rent: $1,248
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Amenities
 Select K/B upgrades
 Redesigned Interior
@@ -242,7 +242,7 @@ Base Rent: $1,248
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Amenities
 Smart Home Technology
 Redesigned Interior
@@ -258,7 +258,7 @@ Base Rent: $1,523
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Amenities
 Fireplace
 Redesigned Interior
@@ -275,7 +275,7 @@ Base Rent: $1,248
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Amenities
 Smart Home Technology
 Redesigned Interior

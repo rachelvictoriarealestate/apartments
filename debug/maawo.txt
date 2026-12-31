@@ -1,5 +1,5 @@
 === LIST https://www.maac.com/texas/austin/maa-western-oaks/
-Lease Now for ONE MONTH free! Certain exclusions may apply.
+Lease Now for 2 WEEKS free! Certain exclusions may apply.
 Claim Offer
 ×
 Communities
@@ -81,7 +81,7 @@ Apply Now
 Tour Your Way
 Ask a Question
 Move-in Special
-Lease Now for ONE MONTH free! Certain exclusions may apply.
+Lease Now for 2 WEEKS free! Certain exclusions may apply.
 Click here to claim
 Available Apartments
 
@@ -94,14 +94,14 @@ Price Range
 All Filters
 Unit #101024
 Monthly price from
-$1,791
+$1,786
 including fees
 Details
-Base Rent: $1,773
+Base Rent: $1,768
 2 Beds
 2 Baths
 1,045 Sq. Ft.
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Second Floor
 Amenities
 Redesigned Interior
@@ -117,15 +117,32 @@ Base Rent: $1,368
 1 Bed
 1 Bath
 800 Sq. Ft.
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Second Floor
 Amenities
 Washer and Dryer
 Den/Study
 Apply Now
 Rent Calc
+Unit #262613
+Monthly price from
+$1,926
+including fees
+Details
+Base Rent: $1,908
+2 Beds
+2 Baths
+980 Sq. Ft.
+Available Dec. 31, 2026
+First Floor
+Amenities
+Premium Flooring
+Premium Yard
+Washer and Dryer
+Show more
+Apply Now
+Rent Calc
 Unit #202028
-Special Offer
 Monthly price from
 $1,441
 including fees
@@ -134,7 +151,7 @@ Base Rent: $1,423
 1 Bed
 1 Bath
 800 Sq. Ft.
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Second Floor
 Amenities
 Washer and Dryer
@@ -142,22 +159,20 @@ Storage
 Den/Study
 Apply Now
 Rent Calc
-Unit #262613
+Unit #030322
 Monthly price from
-$1,931
+$1,776
 including fees
 Details
-Base Rent: $1,913
+Base Rent: $1,758
 2 Beds
 2 Baths
-980 Sq. Ft.
-Available Dec. 30, 2026
-First Floor
+1,045 Sq. Ft.
+Available Dec. 31, 2026
+Second Floor
 Amenities
-Premium Flooring
-Premium Yard
 Washer and Dryer
-Show more
+Redesigned Interior
 Apply Now
 Rent Calc
 Unit #101028
@@ -169,7 +184,7 @@ Base Rent: $1,493
 1 Bed
 1 Bath
 800 Sq. Ft.
-Available Dec. 30, 2026
+Available Dec. 31, 2026
 Second Floor
 Amenities
 Redesigned Interior
@@ -177,24 +192,23 @@ Washer and Dryer
 Den/Study
 Apply Now
 Rent Calc
-Unit #030322
+Unit #111133
 Monthly price from
-$1,781
+$1,661
 including fees
 Details
-Base Rent: $1,763
+Base Rent: $1,643
 2 Beds
 2 Baths
-1,045 Sq. Ft.
-Available Dec. 30, 2026
-Second Floor
+980 Sq. Ft.
+Available Dec. 31, 2026
+Third Floor
 Amenities
+Fireplace
 Washer and Dryer
-Redesigned Interior
 Apply Now
 Rent Calc
 Unit #141428
-Special Offer
 Monthly price from
 $1,451
 including fees
@@ -212,28 +226,12 @@ Storage
 Show more
 Apply Now
 Rent Calc
-Unit #111133
-Monthly price from
-$1,666
-including fees
-Details
-Base Rent: $1,648
-2 Beds
-2 Baths
-980 Sq. Ft.
-Available Dec. 31, 2026
-Third Floor
-Amenities
-Fireplace
-Washer and Dryer
-Apply Now
-Rent Calc
 Unit #151537
 Monthly price from
-$1,386
+$1,391
 including fees
 Details
-Base Rent: $1,368
+Base Rent: $1,373
 1 Bed
 1 Bath
 800 Sq. Ft.
@@ -247,10 +245,10 @@ Apply Now
 Rent Calc
 Unit #282827
 Monthly price from
-$1,521
+$1,526
 including fees
 Details
-Base Rent: $1,503
+Base Rent: $1,508
 1 Bed
 1 Bath
 800 Sq. Ft.
@@ -264,11 +262,12 @@ Show more
 Apply Now
 Rent Calc
 Unit #090913
+Special Offer
 Monthly price from
-$1,806
+$1,796
 including fees
 Details
-Base Rent: $1,788
+Base Rent: $1,778
 2 Beds
 2 Baths
 980 Sq. Ft.
@@ -281,10 +280,10 @@ Apply Now
 Rent Calc
 Unit #101034
 Monthly price from
-$1,656
+$1,646
 including fees
 Details
-Base Rent: $1,638
+Base Rent: $1,628
 2 Beds
 2 Baths
 1,045 Sq. Ft.
@@ -296,10 +295,10 @@ Apply Now
 Rent Calc
 Unit #101025
 Monthly price from
-$1,386
+$1,391
 including fees
 Details
-Base Rent: $1,368
+Base Rent: $1,373
 1 Bed
 1 Bath
 844 Sq. Ft.
@@ -311,10 +310,10 @@ Apply Now
 Rent Calc
 Unit #272731
 Monthly price from
-$1,706
+$1,696
 including fees
 Details
-Base Rent: $1,688
+Base Rent: $1,678
 2 Beds
 2 Baths
 1,140 Sq. Ft.
@@ -392,10 +391,10 @@ Apply Now
 Rent Calc
 Unit #151523
 Monthly price from
-$1,671
+$1,661
 including fees
 Details
-Base Rent: $1,653
+Base Rent: $1,643
 2 Beds
 2 Baths
 980 Sq. Ft.
@@ -440,6 +439,24 @@ Washer and Dryer
 Den/Study
 Apply Now
 Rent Calc
+Unit #222211
+Monthly price from
+$1,771
+including fees
+Details
+Base Rent: $1,753
+2 Beds
+2 Baths
+1,140 Sq. Ft.
+Available Mar. 7, 2027
+First Floor
+Amenities
+Premium Flooring
+Washer and Dryer
+Select K/B upgrades
+Show more
+Apply Now
+Rent Calc
 Unit #202022
 Monthly price from
 $1,396
@@ -458,10 +475,10 @@ Apply Now
 Rent Calc
 Unit #262632
 Monthly price from
-$1,688
+$1,678
 including fees
 Details
-Base Rent: $1,670
+Base Rent: $1,660
 2 Beds
 2 Baths
 1,140 Sq. Ft.
@@ -474,10 +491,10 @@ Apply Now
 Rent Calc
 Unit #272733
 Monthly price from
-$1,781
+$1,771
 including fees
 Details
-Base Rent: $1,763
+Base Rent: $1,753
 2 Beds
 2 Baths
 1,045 Sq. Ft.
@@ -570,7 +587,7 @@ BARTON HILLS | ZILKER PARK | ROLLINGWOOD
 MAA Barton Creek
 
 Monthly price from
-$1,778 - $5,923 including fees
+$1,763 - $5,923 including fees
 1–3 bd
 2001 S. Mopac Expressway, Austin, TX 78746
 Quick View

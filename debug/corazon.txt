@@ -1,4 +1,4 @@
-=== LIST https://www.corazonatxapartments.com/apartments/tx/austin/floor-plans?xdtid=d55d575d-dab5-4a41-a176-f2ff73ece717#/
+=== LIST https://www.corazonatxapartments.com/apartments/tx/austin/floor-plans?xdtid=d186e02d-2ba5-4562-9354-8aab72747239#/
 ___
 MENU
 RESIDENT PORTAL
@@ -66,10 +66,28 @@ B3
 667 Sq.Ft
 
 Total Rent + Mandatory Fees
-$3,807
+$3,840
 
 Base Rent
-$3,633
+$3,666
+
+All prices are based on 12 month lease term
+
+Estimated price does not include non-optional fees.
+
+VIEW 1 APARTMENT
+
+A2 Affordable
+
+1 Bed
+1 Bath
+730 Sq.Ft
+
+Total Rent + Mandatory Fees
+$1,556
+
+Base Rent
+$1,405
 
 All prices are based on 12 month lease term
 
@@ -84,10 +102,10 @@ A2
 730 Sq.Ft
 
 Total Rent + Mandatory Fees
-$2,203
+$2,206
 
 Base Rent
-$2,029
+$2,032
 
 All prices are based on 12 month lease term
 
@@ -102,10 +120,10 @@ A4
 765 Sq.Ft
 
 Total Rent + Mandatory Fees
-$2,807
+$2,765
 
 Base Rent
-$2,633
+$2,591
 
 All prices are based on 12 month lease term
 
@@ -138,10 +156,10 @@ A3
 845 Sq.Ft
 
 Total Rent + Mandatory Fees
-$2,192
+$2,161
 
 Base Rent
-$2,018
+$1,987
 
 All prices are based on 12 month lease term
 
@@ -156,10 +174,10 @@ A6
 879 Sq.Ft
 
 Total Rent + Mandatory Fees
-$3,170
+$3,128
 
 Base Rent
-$2,996
+$2,954
 
 All prices are based on 12 month lease term
 
@@ -244,18 +262,6 @@ B3 Affordable
 2 Beds
 2 Baths
 667 Sq.Ft
-
-All prices are based on varying lease terms
-
-Estimated price does not include non-optional fees.
-
-Please Call 737-406-1127
-
-A2 Affordable
-
-1 Bed
-1 Bath
-730 Sq.Ft
 
 All prices are based on varying lease terms
 

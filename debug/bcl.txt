@@ -14,7 +14,7 @@ FILTER APARTMENTS
  
 Bedrooms
 1 BEDROOM (STARTING AT $1,439) 
-2 BEDROOMS (STARTING AT $1,679) 
+2 BEDROOMS (STARTING AT $1,696) 
 Move-in Date
 Monthly Rent
 Bathrooms
@@ -25,7 +25,7 @@ Virtual Community Tour
  
 6 AVAILABLE FLOOR PLANS
 
-Pricing updated: 12/30/2026 3:32 PM CT
+Pricing updated: 12/31/2026 9:31 AM CT
 
 LIST VIEW
 Sort By: 
@@ -35,23 +35,13 @@ Square Footage
 Most Viewed
 Greenbelt
 2 Bed  |   2 Bath  |   1036 Sq. Ft.
-46 recent views
  
 DETAILS
-Rent starting at: $1,898
+Rent starting at: $1,858
 Available Date: Now
-VIEW AVAILABLE APARTMENTS (3)
-Senator
-2 Bed  |   2 Bath  |   953 Sq. Ft.
-40 recent views
- 
-DETAILS
-Rent starting at: $1,679
-Available Date: 1/16/2027
-VIEW AVAILABLE APARTMENTS (2)
+VIEW AVAILABLE APARTMENTS (4)
 Mesquite
 1 Bed  |   1 Bath  |   738 Sq. Ft.
-51 recent views
  
 DETAILS
 Rent starting at: $1,439
@@ -59,15 +49,20 @@ Available Date: 1/23/2027
 VIEW AVAILABLE APARTMENTS (3)
 Governor
 1 Bed  |   1.5 Bath  |   800 Sq. Ft.
-20 recent views
  
 DETAILS
 Rent starting at: $1,718
 Available Date: 1/23/2027
 VIEW AVAILABLE APARTMENTS (1)
+Senator
+2 Bed  |   2 Bath  |   953 Sq. Ft.
+ 
+DETAILS
+Rent starting at: $1,696
+Available Date: 1/30/2027
+VIEW AVAILABLE APARTMENTS (1)
 Tumbleweed
 2 Bed  |   1 Bath  |   847 Sq. Ft.
-12 recent views
  
 DETAILS
 Rent starting at: $1,731
@@ -75,7 +70,6 @@ Available Date: 2/13/2027
 VIEW AVAILABLE APARTMENTS (1)
 Legislator
 2 Bed  |   2 Bath  |   907 Sq. Ft.
-22 recent views
  
 DETAILS
 Rent starting at: $1,721

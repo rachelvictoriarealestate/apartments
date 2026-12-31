@@ -31,7 +31,7 @@ Move In Date
 Floorplan
 Floor
 10
-2 avail
+3 avail
 Floor
 11
 1 avail
@@ -111,6 +111,20 @@ Floor
 R
 0 avail
 
+A3
+
+View unit
+#1011
+Available Jan 07
+
+1 bed
+1 bath
+837 sq. ft.
+
+Floorplan layout: A3
+
+Starting at $2,983
+
 B8
 
 View unit
@@ -145,9 +159,6 @@ Community Fee Guide
 
 Whether you're a current resident or an interested prospect, we want to make it easy to understand what your rent includes and what may constitute additional fees. To help with this, we've created a fee list below so you can quickly see what fees may apply in addition to your base rent.
 
-A place to call home.
-Floorplans
-Book a Tour
 The Bowie
 311 Bowie Street
 Austin, TX 78703
@@ -1432,7 +1443,7 @@ Lease Now
 Floor 25
 703 sq. ft.
 Starting at $2,820
-Available Dec 31
+Available Now
 View on Map
 Lease Now
 #2415
@@ -1531,7 +1542,7 @@ Lease Now
 Floor 19
 1148 sq. ft.
 Starting at $4,034
-Available Dec 31
+Available Now
 View on Map
 Lease Now
 #1103

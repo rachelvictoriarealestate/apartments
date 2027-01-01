@@ -61,7 +61,7 @@ Floor
 5 avail
 Floor
 20
-5 avail
+4 avail
 Floor
 21
 3 avail
@@ -173,7 +173,7 @@ Gallery
 Residents
 Contact
 
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 
 Privacy Policy
 Disclosures & Licenses
@@ -256,7 +256,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -334,7 +334,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -419,7 +419,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -532,7 +532,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -616,7 +616,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -729,7 +729,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -807,7 +807,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -858,20 +858,13 @@ S2
 Studio
 1 bath
 534 sq. ft.
-Starting at $1,976
+Starting at $1,985
 Book a Tour
 Check Availability
 #1311
 534 sq. ft.
 Starting at $2,026
 Available Now
-Lease Now
-#2011
-Floor 20
-534 sq. ft.
-Starting at $1,976
-Available Now
-View on Map
 Lease Now
 #1711
 Floor 17
@@ -940,7 +933,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -1018,7 +1011,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -1094,7 +1087,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -1201,7 +1194,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -1279,7 +1272,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -1378,7 +1371,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -1470,7 +1463,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -1582,7 +1575,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -1709,7 +1702,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -1822,7 +1815,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -1912,7 +1905,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -2018,7 +2011,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -2096,7 +2089,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map
@@ -2174,7 +2167,7 @@ Neighborhood
 Gallery
 Residents
 Contact
-© Copyright 2026 The Bowie. All Rights Reserved.
+© Copyright 2027 The Bowie. All Rights Reserved.
 Privacy Policy
 Disclosures & Licenses
 Site Map

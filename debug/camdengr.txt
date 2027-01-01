@@ -100,39 +100,11 @@ See More
 775 SqFt
 Available
 
-1/3/2027
+Tomorrow
 
 Starting Price
 
 $1,539
-
-See Inside
-See More
-2A
-2 Beds
-2 Baths
-1,011 SqFt
-Available
-
-Tomorrow
-
-Starting Price
-
-$1,819
-
-See Inside
-See More
-2B
-2 Beds
-2 Baths
-1,068 SqFt
-Available
-
-Tomorrow
-
-Starting Price
-
-$1,819
 
 See Inside
 See More
@@ -146,21 +118,35 @@ Tomorrow
 
 Starting Price
 
-$1,919
+$1,799
 
 See Inside
 See More
-2B4
+2A
 2 Beds
 2 Baths
-1,190 SqFt
-Last 1 Available!
+1,011 SqFt
+Available
 
 Tomorrow
 
 Starting Price
 
-$2,009
+$1,849
+
+See Inside
+See More
+2B
+2 Beds
+2 Baths
+1,068 SqFt
+Available
+
+Tomorrow
+
+Starting Price
+
+$1,849
 
 See Inside
 See More
@@ -175,7 +161,21 @@ Last 1 Available!
 
 Starting Price
 
-$2,019
+$1,889
+
+See Inside
+See More
+2B4
+2 Beds
+2 Baths
+1,190 SqFt
+Last 1 Available!
+
+Tomorrow
+
+Starting Price
+
+$2,009
 
 See Inside
 See More
@@ -204,7 +204,7 @@ Only 2 Available!
 
 Starting Price
 
-$2,729
+$2,689
 
 See Inside
 See More
@@ -330,7 +330,7 @@ Applicants
 Future Residents
 Apply for a Position
 
-© 2026 All Rights Reserved - Camden Property Trust
+© 2027 All Rights Reserved - Camden Property Trust
 
 Investors
 Accessibility Statement

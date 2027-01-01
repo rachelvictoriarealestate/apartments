@@ -3,9 +3,11 @@ Press Alt+1 for screen-reader mode, Alt+0 to cancel
 Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
 Your Privacy Choices
 
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy.
+We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy. Please review your choices.
 
-I understand
+Accept All
+Customize Settings
+Reject All
 Skip to main content
 Home
 Amenities
@@ -231,7 +233,7 @@ Lease Violation Fee
 Non-Sufficient Funds Fee	$30.00	Per Occurrence	Situational
 Transfer Fee 
 	$2,000.00	Per Occurrence	Situational
-Date of Issuance: 12/31/2026
+Date of Issuance: 1/1/2027
 Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
  Download PDF
 Alexan Waterloo
@@ -251,7 +253,7 @@ Preferred Employer Program
 FAQs
 Contact
 
-© Copyright 2026 Alexan Waterloo. All Rights Reserved.
+© Copyright 2027 Alexan Waterloo. All Rights Reserved.
 
 Privacy Policy
 Site Map
@@ -319,8 +321,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -328,8 +330,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -367,9 +372,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -478,7 +480,7 @@ Pet Friendly
 Preferred Employer Program
 FAQs
 Contact
-© Copyright 2026 Alexan Waterloo. All Rights Reserved.
+© Copyright 2027 Alexan Waterloo. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -613,8 +615,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -622,8 +624,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -661,9 +666,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -740,7 +742,7 @@ Pet Friendly
 Preferred Employer Program
 FAQs
 Contact
-© Copyright 2026 Alexan Waterloo. All Rights Reserved.
+© Copyright 2027 Alexan Waterloo. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -875,8 +877,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -884,8 +886,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -923,9 +928,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -1002,7 +1004,7 @@ Pet Friendly
 Preferred Employer Program
 FAQs
 Contact
-© Copyright 2026 Alexan Waterloo. All Rights Reserved.
+© Copyright 2027 Alexan Waterloo. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -1138,8 +1140,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -1147,8 +1149,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1186,9 +1191,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -1265,7 +1267,7 @@ Pet Friendly
 Preferred Employer Program
 FAQs
 Contact
-© Copyright 2026 Alexan Waterloo. All Rights Reserved.
+© Copyright 2027 Alexan Waterloo. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -1400,8 +1402,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -1409,8 +1411,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1448,9 +1453,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -1543,7 +1545,7 @@ Pet Friendly
 Preferred Employer Program
 FAQs
 Contact
-© Copyright 2026 Alexan Waterloo. All Rights Reserved.
+© Copyright 2027 Alexan Waterloo. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -1678,8 +1680,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -1687,8 +1689,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1726,9 +1731,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -1805,7 +1807,7 @@ Pet Friendly
 Preferred Employer Program
 FAQs
 Contact
-© Copyright 2026 Alexan Waterloo. All Rights Reserved.
+© Copyright 2027 Alexan Waterloo. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -1940,8 +1942,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -1949,8 +1951,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1988,9 +1993,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -2067,7 +2069,7 @@ Pet Friendly
 Preferred Employer Program
 FAQs
 Contact
-© Copyright 2026 Alexan Waterloo. All Rights Reserved.
+© Copyright 2027 Alexan Waterloo. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -2203,8 +2205,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -2212,8 +2214,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -2251,9 +2256,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -2338,7 +2340,7 @@ Pet Friendly
 Preferred Employer Program
 FAQs
 Contact
-© Copyright 2026 Alexan Waterloo. All Rights Reserved.
+© Copyright 2027 Alexan Waterloo. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -2473,8 +2475,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -2482,8 +2484,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -2521,9 +2526,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -2608,7 +2610,7 @@ Pet Friendly
 Preferred Employer Program
 FAQs
 Contact
-© Copyright 2026 Alexan Waterloo. All Rights Reserved.
+© Copyright 2027 Alexan Waterloo. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -2743,8 +2745,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -2752,8 +2754,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -2791,9 +2796,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -2878,7 +2880,7 @@ Pet Friendly
 Preferred Employer Program
 FAQs
 Contact
-© Copyright 2026 Alexan Waterloo. All Rights Reserved.
+© Copyright 2027 Alexan Waterloo. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours

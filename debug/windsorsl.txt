@@ -59,10 +59,11 @@ Clear
 
 Total Monthly Leasing Price includes base rent, and both mandatory and optional customer-selected charges, but excludes variable, usage-based, annual and one-time charges. Final amounts depend on the completed application, lease term, and move-in date.
 
-18 Homes
+20 Homes
 28 Plans
 Sort by
 Available Date (Soonest)
+Special
 559
 A4
 1 Bed
@@ -72,7 +73,8 @@ Avail. Now
 $2,190.89
 /mo
 $2,003 Base Rent
-14 Mo.
+15 Mo.
+Special
 267
 A2
 1 Bed
@@ -82,7 +84,8 @@ Avail. Now
 $2,085.89
 /mo
 $1,898 Base Rent
-14 Mo.
+15 Mo.
+Special
 415
 A4
 1 Bed
@@ -92,7 +95,7 @@ Avail. Now
 $2,200.89
 /mo
 $2,013 Base Rent
-14 Mo.
+15 Mo.
 238
 B10
 2 Bed
@@ -103,6 +106,7 @@ $3,606.89
 /mo
 $3,419 Base Rent
 15 Mo.
+Special
 567
 A2
 1 Bed
@@ -112,7 +116,8 @@ Avail. Now
 $2,165.89
 /mo
 $1,978 Base Rent
-14 Mo.
+15 Mo.
+Special
 365
 B2
 2 Bed
@@ -123,6 +128,7 @@ $2,956.89
 /mo
 $2,769 Base Rent
 15 Mo.
+Special
 242
 A8
 1 Bed
@@ -132,7 +138,8 @@ Avail. Now
 $2,300.89
 /mo
 $2,113 Base Rent
-14 Mo.
+15 Mo.
+Special
 367
 A2
 1 Bed
@@ -142,7 +149,7 @@ Avail. Now
 $2,100.89
 /mo
 $1,913 Base Rent
-14 Mo.
+15 Mo.
 1
 2
 3
@@ -527,7 +534,7 @@ Required
 No
 Costs overview footnotes
 
-Date: December 31, 2026
+Date: January 1, 2027
 
 All pricing set forth above is current, but is subject to change at any time prior to submitting your application. You may be required to pay a security deposit and/or a credit risk premium, the amount of which may vary based on your credit and lease/mortgage history (and other criteria), but will not exceed any legal maximum. Some charges may not apply to affordable housing units. Contact us with any questions and/or request a copy of the lease and any applicable addenda before submitting your application.
 
@@ -580,7 +587,7 @@ LEGAL
 PRIVACY POLICY
 YOUR PRIVACY CHOICES
 ACCESSIBILITY
-© 2026 WINDSOR COMMUNITIES
+© 2027 WINDSOR COMMUNITIES
 This site is protected by reCAPTCHA.
 By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts. Cookie Policy Link
 Accept All Cookies Reject All

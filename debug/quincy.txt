@@ -1,11 +1,13 @@
 === LIST https://quincyatx.com/floorplans/
-Press Alt+1 for screen-reader mode, Alt+0 to cancel
-Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
 Your Privacy Choices
 
-We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy.
+We and our vendors use technology that collects data about your use of our site so we can improve and personalize our products and services, for analytics and marketing, and to fulfill your requests. We may also share this information with marketing vendors, social media companies, and analytics partners. By using our website, you acknowledge and agree to our Terms of Use. To learn more about our privacy practices review our Privacy Policy. Please review your choices.
 
-I understand
+Accept All
+Customize Settings
+Reject All
+Press Alt+1 for screen-reader mode, Alt+0 to cancel
+Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
 Skip to main content
 Step into your new home today
 
@@ -63,7 +65,7 @@ Floor
 --
 Floor
 12
-3 avail
+2 avail
 Floor
 13
 2 avail
@@ -134,21 +136,6 @@ Floor Plan layout: S1
 
 $1,765 /mo*
 6 months$1,602 Base Rent
-
-S2
-
-View unit
-#1211
-Available Jan 15
-
-Studio
-1 bath
-415 sq. ft.
-
-Floor Plan layout: S2
-
-$1,798 /mo*
-15 months$1,635 Base Rent
 
 S1
 
@@ -235,7 +222,7 @@ Lease Violation Fee
 Non-Sufficient Funds Fee	$30.00	Per Occurrence	Situational
 Transfer Fee 
 	$500.00 - $2,000.00	Per Occurrence	Situational
-Date of Issuance: 12/31/2026
+Date of Issuance: 1/1/2027
 Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
  Download PDF
 The Quincy
@@ -254,7 +241,7 @@ Retail
 Contact
 Pet Friendly
 
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 
 Privacy Policy
 Site Map
@@ -328,8 +315,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -337,8 +324,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -376,9 +366,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -459,7 +446,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -516,6 +503,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -678,10 +667,10 @@ S2
 Studio
 1 bath
 415 sq. ft.
-Only 2 left!
-$1,798 - $2,154 /mo*
+Only 1 left!
+$2,154 /mo*
 15 months
-$1,635 - $1,991 Base Rent
+$1,991 Base Rent
 PDF
 Schedule a Tour
 Check Availability
@@ -690,8 +679,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -699,8 +688,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -738,9 +730,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -785,14 +774,6 @@ Message
 Submit
 Thank you, {first_name}!
 We got your message! Thanks for reaching out. You'll hear from us soon.
-#1211
-Building 1
-Floor 12
-415 sq. ft.
-$1,798 /mo*
-15 months
-$1,635 Base Rent
-Available Jan 15
 #3008
 Building 1
 Floor 30
@@ -821,7 +802,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -878,6 +859,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -1052,8 +1035,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -1061,8 +1044,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1100,9 +1086,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -1183,7 +1166,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -1240,6 +1223,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -1415,8 +1400,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -1424,8 +1409,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1463,9 +1451,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -1538,7 +1523,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -1595,6 +1580,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -1769,8 +1756,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -1778,8 +1765,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1817,9 +1807,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -1900,7 +1887,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -1957,6 +1944,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -2130,8 +2119,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -2139,8 +2128,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -2178,9 +2170,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -2277,7 +2266,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -2334,6 +2323,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -2509,8 +2500,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -2518,8 +2509,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -2557,9 +2551,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -2640,7 +2631,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -2697,6 +2688,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -2872,8 +2865,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -2881,8 +2874,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -2920,9 +2916,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -3011,7 +3004,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -3068,6 +3061,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -3242,8 +3237,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -3251,8 +3246,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -3290,9 +3288,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -3365,7 +3360,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -3422,6 +3417,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -3596,8 +3593,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -3605,8 +3602,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -3644,9 +3644,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -3719,7 +3716,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -3776,6 +3773,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -3950,8 +3949,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -3959,8 +3958,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -3998,9 +4000,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -4073,7 +4072,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -4130,6 +4129,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -4304,8 +4305,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -4313,8 +4314,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -4352,9 +4356,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -4427,7 +4428,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -4484,6 +4485,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -4659,8 +4662,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -4668,8 +4671,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -4707,9 +4713,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -4782,7 +4785,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -4839,6 +4842,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -5013,8 +5018,8 @@ Last Name
 Email
 Phone
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -5022,8 +5027,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -5061,9 +5069,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -5136,7 +5141,7 @@ Residents
 Retail
 Contact
 Pet Friendly
-© Copyright 2026 The Quincy. All Rights Reserved.
+© Copyright 2027 The Quincy. All Rights Reserved.
 Privacy Policy
 Site Map
 About Our Tours
@@ -5193,6 +5198,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon

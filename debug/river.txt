@@ -289,7 +289,7 @@ Utility - Vacant Cost Recovery
 	Usage-Based (Utilities)	Per Occurrence	Per Occurrence	Situational
 Utility - Vacant Processing Fee 
 	$50.00	Per Occurrence	Per Occurrence	Situational
-Date of Issuance: 12/31/2026
+Date of Issuance: 1/1/2027
 All fees paid to property unless indicated by ⮂ symbol. Unless a fee is explicitly identified as refundable, all fees are non-refundable. Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
 Price varies based on floor plan type/size. ↩
 Price varies based on floor plan type/size, Fee does not apply to affordable units. ↩
@@ -327,7 +327,7 @@ Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
 
-© Copyright 2026 700 River. All Rights Reserved.
+© Copyright 2027 700 River. All Rights Reserved.
 
 === PLAN https://700river.com/floorplans/s3/
 ___
@@ -425,8 +425,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -434,8 +434,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -473,9 +476,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -510,7 +510,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -524,6 +524,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -580,6 +582,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -631,10 +635,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -819,8 +821,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -828,8 +830,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -867,9 +872,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -925,7 +927,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -939,6 +941,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -995,6 +999,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -1046,10 +1052,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -1235,8 +1239,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -1244,8 +1248,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1283,9 +1290,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -1369,7 +1373,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -1383,6 +1387,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -1439,6 +1445,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -1490,10 +1498,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -1680,8 +1686,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -1689,8 +1695,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -1728,9 +1737,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -1765,7 +1771,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -1779,6 +1785,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -1835,6 +1843,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -1886,10 +1896,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -2076,8 +2084,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -2085,8 +2093,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -2124,9 +2135,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -2175,7 +2183,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -2189,6 +2197,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -2245,6 +2255,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -2296,10 +2308,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -2485,8 +2495,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -2494,8 +2504,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -2533,9 +2546,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -2577,7 +2587,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -2591,6 +2601,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -2647,6 +2659,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -2698,10 +2712,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -2887,8 +2899,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -2896,8 +2908,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -2935,9 +2950,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -3000,7 +3012,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -3014,6 +3026,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -3070,6 +3084,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -3121,10 +3137,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -3312,8 +3326,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -3321,8 +3335,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -3360,9 +3377,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -3418,7 +3432,7 @@ Floor 20
 $5,141.52 - $5,266.52 /mo*
 18 months
 $4,884 Base Rent
-Available Jan 06
+Available Jan 08
 #1810
 Floor 18
 1095 sq. ft.
@@ -3446,7 +3460,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -3460,6 +3474,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -3516,6 +3532,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -3567,10 +3585,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -3756,8 +3772,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -3765,8 +3781,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -3804,9 +3823,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -3834,7 +3850,7 @@ Floor 34
 $5,627.52 - $5,752.52 /mo*
 18 months
 $5,370 Base Rent
-Available Jan 01
+Available Now
 * Total Monthly Leasing Price includes base rent, all monthly mandatory and any user-selected optional fees. Excludes variable, usage-based, and required charges due at or prior to move-in or at move-out. Security Deposit may change based on screening results, but total will not exceed legal maximums. Some items may be taxed under applicable law. Some fees may not apply to rental homes subject to an affordable program. All fees are subject to application and/or lease terms. Prices and availability subject to change. Resident is responsible for damages beyond ordinary wear and tear. Resident may need to maintain insurance and to activate and maintain utility services, including but not limited to electricity, water, gas, and internet, per the lease. Additional fees may apply as detailed in the application and/or lease agreement, which can be requested prior to applying.
 Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.
 Write your
@@ -3855,7 +3871,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -3869,6 +3885,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -3925,6 +3943,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -3976,10 +3996,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -4165,8 +4183,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -4174,8 +4192,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -4213,9 +4234,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -4257,7 +4275,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -4271,6 +4289,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -4327,6 +4347,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -4378,10 +4400,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -4567,8 +4587,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -4576,8 +4596,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -4615,9 +4638,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -4652,7 +4672,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -4666,6 +4686,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -4722,6 +4744,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -4773,10 +4797,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -4961,8 +4983,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -4970,8 +4992,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -5009,9 +5034,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -5067,7 +5089,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -5081,6 +5103,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -5137,6 +5161,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -5188,10 +5214,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -5377,8 +5401,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -5386,8 +5410,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -5425,9 +5452,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -5469,7 +5493,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -5483,6 +5507,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -5539,6 +5565,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -5590,10 +5618,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -5779,8 +5805,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -5788,8 +5814,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -5827,9 +5856,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -5878,7 +5904,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -5892,6 +5918,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -5948,6 +5976,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -5999,10 +6029,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -6187,8 +6215,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -6196,8 +6224,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -6235,9 +6266,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -6328,7 +6356,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -6342,6 +6370,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -6398,6 +6428,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -6449,10 +6481,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -6639,8 +6669,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -6648,8 +6678,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -6687,9 +6720,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -6724,7 +6754,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -6738,6 +6768,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -6794,6 +6826,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -6845,10 +6879,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -7035,8 +7067,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -7044,8 +7076,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -7083,9 +7118,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -7127,7 +7159,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -7141,6 +7173,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -7197,6 +7231,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -7248,10 +7284,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -7438,8 +7472,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -7447,8 +7481,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -7486,9 +7523,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -7523,7 +7557,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -7537,6 +7571,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -7593,6 +7629,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -7644,10 +7682,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back
@@ -7844,8 +7880,8 @@ C2 Penthouse (3 bed / 3.5 bath)
 C3 Penthouse (3 bed / 2.5 bath)
 C4 Penthouse (3 bed / 3.5 bath)
 Desired Move-In Date
-December
-2026
+January
+2027
 Sun
 Mon
 Tue
@@ -7853,8 +7889,11 @@ Wed
 Thu
 Fri
 Sat
+27
+28
 29
 30
+31
 1
 2
 3
@@ -7892,9 +7931,6 @@ Sat
 4
 5
 6
-7
-8
-9
 Today
 Clear
 Close
@@ -7929,7 +7965,7 @@ Disclosures & Licenses
 Accessibility Statement
 Customize Cookie Settings
 Renters' Rights & Resources
-© Copyright 2026 700 River.
+© Copyright 2027 700 River.
 All Rights Reserved.
 .c{fill:#044f5d;}.d{fill:#00515f;}.e{fill:none;stroke:url(#b);stroke-miterlimit:10;stroke-width:45.93px;}.f{isolation:isolate;}.g{fill:#fff;}
 .b{fill:#fff;}
@@ -7943,6 +7979,8 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Sat
+2
 Sun
 3
 Mon
@@ -7999,6 +8037,8 @@ Fri
 29
 Sat
 30
+Sun
+31
 January
 Sun
 Mon
@@ -8050,10 +8090,8 @@ Sat
 5
 6
 Choose a Time
-Sunday, January 3, 2027
-1:00 pm
-2:30 pm
-4:00 pm
+Saturday, January 2, 2027
+10:00 am
 Next
 Select Your Tour
 Back

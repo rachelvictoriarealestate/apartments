@@ -157,7 +157,7 @@ $1,332
 
 $1,271
 
-January 2nd, 2027
+Now
 View details
 , Unit 2512
 
@@ -231,7 +231,7 @@ Unit 3512
 
 35
 
-12 mo
+15 mo
 
 $1,311
 
@@ -259,7 +259,7 @@ Unit 1617
 
 16
 
-12 mo
+15 mo
 
 $1,346
 
@@ -461,11 +461,11 @@ Unit 0625
 
 6
 
-13 mo
+12 mo
 
-$1,704
+$1,705
 
-$1,643
+$1,644
 
 Now
 View details
@@ -489,11 +489,11 @@ Unit 0125
 
 1
 
-13 mo
+12 mo
 
-$1,719
+$1,720
 
-$1,658
+$1,659
 
 Now
 View details
@@ -531,11 +531,11 @@ Unit 1928
 
 19
 
-13 mo
+12 mo
 
-$1,734
+$1,735
 
-$1,673
+$1,674
 
 Now
 View details
@@ -611,11 +611,11 @@ Unit 1311
 
 13
 
-12 mo
+15 mo
 
-$1,895
+$1,888
 
-$1,834
+$1,827
 
 Now
 View details
@@ -784,7 +784,7 @@ Unit 0525
 
 5
 
-12 mo
+15 mo
 
 $2,159
 
@@ -798,7 +798,7 @@ Unit 0323
 
 3
 
-12 mo
+15 mo
 
 $2,169
 
@@ -920,7 +920,7 @@ Apply now
 Contact leasing office
 Office hours
 Today
-9:00am - 6:00pm
+10:00am - 5:00pm
 
 Costs and pricing
 
@@ -1052,80 +1052,6 @@ Submit
 
 By clicking "Submit," you consent to receive email communications from Greystar solely in connection with your inquiry and the specific property you have expressed interest in. You confirm that the contact information provided is your own. Your information will be processed in accordance with our Global Privacy Policy. You may unsubscribe from these communications at any time by clicking the unsubscribe link or replying "unsubscribe" to any message.
 
-Similar communities
-
-Similar communities
-
-You’re seeing Total Monthly Leasing Price, which includes base rent and mandatory monthly costs. Explore each listing for a detailed breakdown.
-
-Anthem at Ledge Stone
-383 Rocky Ridge Trail, Austin, TX 78737
-
-17 month lease from
-$1,256
-
-Base rent from $1,146
-
-Jovie Belterra
-167 Hargraves Dr, Austin, TX 78737
-
-14 month lease from
-$1,807
-
-Base rent from $1,699
-
-New Listing
-Alexan Garza Ranch
-4009 Sabio Drive, Austin, TX 78749
-
-14 month lease from
-$1,390
-
-Base rent from $1,329
-
-Sonora Apartments & Homes
-8350 W US HWY 290, Austin, TX 78736
-
-Contact the community for more information on price and availability
-
-New Listing
-The Janis
-3500 E Parmer Lane, Suite #1130, Austin, TX 78754
-
-12 month lease from
-$1,424
-
-Base rent from $1,349
-
-Brand New
-The Morgan
-1801 Wells Branch Pkwy, Austin, TX 78728
-
-12 month lease from
-$770
-
-Base rent from $705
-
-Specials
-Villages at Turtle Rock Apartments
-12800 Turtle Rock Road, Austin, TX 78729
-
-15 month lease from
-$1,014
-
-Base rent from $978
-
-Avana SoCo
-401 Little Texas Lane, Austin, TX 78745
-
-12 month lease from
-$1,159
-
-Base rent from $1,048
-
-Virtual Visit
-1 of 7
-Search Greystar Communities
 Find a rental
 Search for homes
 Homes to rent

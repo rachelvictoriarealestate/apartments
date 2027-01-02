@@ -107,7 +107,7 @@ Base Rent: $1,513
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Jan. 1, 2027
+Available Jan. 2, 2027
 Amenities
 Fireplace
 Redesigned Interior
@@ -125,7 +125,7 @@ Base Rent: $1,253
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Jan. 1, 2027
+Available Jan. 2, 2027
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -141,7 +141,7 @@ Base Rent: $1,483
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Jan. 1, 2027
+Available Jan. 2, 2027
 Amenities
 Smart Home Technology
 Redesigned Interior
@@ -157,7 +157,7 @@ Base Rent: $1,253
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Jan. 1, 2027
+Available Jan. 2, 2027
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -173,7 +173,7 @@ Base Rent: $1,283
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Jan. 1, 2027
+Available Jan. 2, 2027
 Amenities
 Fireplace
 Redesigned Interior
@@ -191,7 +191,7 @@ Base Rent: $1,513
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Jan. 1, 2027
+Available Jan. 2, 2027
 Amenities
 Fireplace
 Redesigned Interior
@@ -209,7 +209,7 @@ Base Rent: $1,483
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Jan. 1, 2027
+Available Jan. 2, 2027
 Amenities
 Redesigned Interior
 Smart Home Technology
@@ -225,7 +225,7 @@ Base Rent: $1,253
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Jan. 1, 2027
+Available Jan. 2, 2027
 Amenities
 Select K/B upgrades
 Redesigned Interior
@@ -242,7 +242,7 @@ Base Rent: $1,253
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Jan. 1, 2027
+Available Jan. 2, 2027
 Amenities
 Smart Home Technology
 Redesigned Interior
@@ -258,7 +258,7 @@ Base Rent: $1,513
 1 Bath
 790 Sq. Ft.
 High-Speed WiFi
-Available Jan. 1, 2027
+Available Jan. 2, 2027
 Amenities
 Fireplace
 Redesigned Interior
@@ -275,7 +275,7 @@ Base Rent: $1,253
 1 Bath
 650 Sq. Ft.
 High-Speed WiFi
-Available Jan. 1, 2027
+Available Jan. 2, 2027
 Amenities
 Smart Home Technology
 Redesigned Interior
@@ -480,10 +480,10 @@ Apply Now
 Rent Calc
 Unit #191905
 Monthly price from
-$2,036
+$2,031
 including fees
 Details
-Base Rent: $1,933
+Base Rent: $1,928
 2 Beds
 2 Baths
 1,030 Sq. Ft.

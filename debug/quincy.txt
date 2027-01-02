@@ -222,7 +222,7 @@ Lease Violation Fee
 Non-Sufficient Funds Fee	$30.00	Per Occurrence	Situational
 Transfer Fee 
 	$500.00 - $2,000.00	Per Occurrence	Situational
-Date of Issuance: 1/1/2027
+Date of Issuance: 1/2/2027
 Standard Security Deposit subject to change based on screening results; total security deposit(s) will not exceed any legal maximum. Resident may be responsible for maintaining insurance pursuant to the Lease. Some fees may not apply to apartment homes subject to an affordable program. Resident is responsible for damages that exceed ordinary wear and tear. Some items may be taxed under applicable law. This form does not modify the lease. Additional fees may apply in specific situations as detailed in the application and/or lease agreement, which can be requested prior to the application process. All fees are subject to the terms of the application and/or lease. Residents may be responsible for activating and maintaining utility services, including but not limited to electricity, water, gas, and internet, as specified in the lease agreement.
  Download PDF
 The Quincy
@@ -459,6 +459,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -505,6 +515,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -556,8 +568,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -815,6 +839,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -861,6 +895,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -912,8 +948,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -1179,6 +1227,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -1225,6 +1283,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -1276,8 +1336,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -1536,6 +1608,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -1582,6 +1664,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -1633,8 +1717,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -1900,6 +1996,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -1946,6 +2052,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -1997,8 +2105,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -2279,6 +2399,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -2325,6 +2455,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -2376,8 +2508,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -2644,6 +2788,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -2690,6 +2844,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -2741,8 +2897,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -3017,6 +3185,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -3063,6 +3241,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -3114,8 +3294,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -3373,6 +3565,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -3419,6 +3621,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -3470,8 +3674,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -3729,6 +3945,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -3775,6 +4001,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -3826,8 +4054,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -4085,6 +4325,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -4131,6 +4381,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -4182,8 +4434,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -4441,6 +4705,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -4487,6 +4761,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -4538,8 +4814,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -4798,6 +5086,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -4844,6 +5142,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -4895,8 +5195,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back
@@ -5154,6 +5466,16 @@ Guided Tours
 Austin, TX 78701
 Select a Date
 January 2027
+Mon
+4
+Tue
+5
+Wed
+6
+Thu
+7
+Fri
+8
 Sat
 9
 Sun
@@ -5200,6 +5522,8 @@ Sat
 30
 Sun
 31
+Mon
+1
 January
 Sun
 Mon
@@ -5251,8 +5575,20 @@ Sat
 5
 6
 Choose a Time
-Saturday, January 9, 2027
+Monday, January 4, 2027
+10:00 am
+10:30 am
+11:00 am
+11:30 am
+12:00 pm
+12:30 pm
+1:00 pm
+1:30 pm
+2:00 pm
+2:30 pm
+3:00 pm
 3:30 pm
+4:00 pm
 Next
 Select Your Tour
 Back

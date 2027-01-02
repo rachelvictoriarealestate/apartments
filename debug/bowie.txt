@@ -673,14 +673,14 @@ Check Availability
 #2013
 Floor 20
 938 sq. ft.
-Starting at $3,168
+Starting at $3,175
 Available Now
 View on Map
 Lease Now
 #1613
 Floor 16
 938 sq. ft.
-Starting at $3,298
+Starting at $3,306
 Available Now
 View on Map
 Lease Now
@@ -1323,27 +1323,27 @@ A5
 1 bed
 1 bath
 872 sq. ft.
-Starting at $2,961
+Starting at $2,968
 Book a Tour
 Check Availability
 #2205
 Floor 22
 872 sq. ft.
-Starting at $3,244
+Starting at $3,252
 Available Now
 View on Map
 Lease Now
 #2405
 Floor 24
 872 sq. ft.
-Starting at $3,260
+Starting at $3,267
 Available Now
 View on Map
 Lease Now
 #1506
 Floor 15
 872 sq. ft.
-Starting at $2,961
+Starting at $2,968
 Available Now
 View on Map
 Lease Now
@@ -1422,20 +1422,20 @@ A2
 1 bed
 1 bath
 703 sq. ft.
-Starting at $2,687
+Starting at $2,693
 Book a Tour
 Check Availability
 #2615
 Floor 26
 703 sq. ft.
-Starting at $2,687
+Starting at $2,693
 Available Now
 View on Map
 Lease Now
 #2515
 Floor 25
 703 sq. ft.
-Starting at $2,820
+Starting at $2,826
 Available Now
 View on Map
 Lease Now
@@ -1626,34 +1626,34 @@ A4b
 1 bed
 1 bath
 842 sq. ft.
-Starting at $2,753
+Starting at $2,759
 Book a Tour
 Check Availability
 #2807
 Floor 28
 842 sq. ft.
-Starting at $3,184
+Starting at $3,191
 Available Now
 View on Map
 Lease Now
 #1208
 Floor 12
 842 sq. ft.
-Starting at $2,920
+Starting at $2,927
 Available Now
 View on Map
 Lease Now
 #1408
 Floor 14
 842 sq. ft.
-Starting at $2,753
+Starting at $2,759
 Available Now
 View on Map
 Lease Now
 #1508
 Floor 15
 842 sq. ft.
-Starting at $2,920
+Starting at $2,927
 Available Now
 View on Map
 Lease Now
@@ -1759,7 +1759,7 @@ Check Availability
 #2911
 Floor 29
 837 sq. ft.
-Starting at $2,976
+Starting at $2,983
 Available Now
 View on Map
 Lease Now
@@ -1962,7 +1962,7 @@ Check Availability
 #1202
 Floor 12
 896 sq. ft.
-Starting at $3,087
+Starting at $3,094
 Available Now
 View on Map
 Lease Now
